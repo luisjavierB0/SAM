@@ -1,0 +1,94 @@
+{
+  "semilla_calibracion": 51001,
+  "semilla_monte_carlo": 52001,
+  "lecturas_por_bano": 20,
+  "coeficientes_afines": {
+    "RTD": {
+      "pendiente": 1.0007756980371256,
+      "intercepto_C": -0.02940046627672099
+    },
+    "NTC": {
+      "pendiente": 0.9899035760579137,
+      "intercepto_C": -0.36279209068198237
+    }
+  },
+  "validacion_vs_verdad_simulada": {
+    "RTD": {
+      "nominal": {
+        "sesgo_C": 0.043834687531491286,
+        "rmse_C": 0.15819420033592674,
+        "error_absoluto_max_C": 0.4651493630440555
+      },
+      "calibrado": {
+        "sesgo_C": -0.004924227192293114,
+        "rmse_C": 0.15201342926968162,
+        "error_absoluto_max_C": 0.4089602809158208
+      }
+    },
+    "NTC": {
+      "nominal": {
+        "sesgo_C": 0.13742702797643175,
+        "rmse_C": 0.32811700243073416,
+        "error_absoluto_max_C": 0.7484837031905727
+      },
+      "calibrado": {
+        "sesgo_C": 0.025658014311055823,
+        "rmse_C": 0.2921981119449168,
+        "error_absoluto_max_C": 0.6370616942387723
+      }
+    }
+  },
+  "condicion_estable": {
+    "escenario": "puerta cerrada",
+    "tiempo_s": 3600,
+    "aire_verdadero_C": -25.81174095335963
+  },
+  "covarianza_analitica_C2": [
+    [
+      0.023428323538445546,
+      0.0006282946169515519
+    ],
+    [
+      0.0006282946169515519,
+      0.12466914873372638
+    ]
+  ],
+  "comparacion": {
+    "RTD": {
+      "analitico": {
+        "sesgo_linealizado_C": -3.552713678800501e-15,
+        "desviacion_C": 0.15306313579188668,
+        "intervalo_error_95_C": [
+          -0.3000037461520979,
+          0.3000037461520979
+        ]
+      },
+      "monte_carlo": {
+        "sesgo_C": -0.0025555236794986415,
+        "desviacion_C": 0.14533520239305434,
+        "intervalo_error_percentil_95_C": [
+          -0.2744699886042608,
+          0.23516689533139323
+        ]
+      }
+    },
+    "NTC": {
+      "analitico": {
+        "sesgo_linealizado_C": 0.0,
+        "desviacion_C": 0.353085186228092,
+        "intervalo_error_95_C": [
+          -0.6920469650070603,
+          0.6920469650070603
+        ]
+      },
+      "monte_carlo": {
+        "sesgo_C": 0.053772469662474724,
+        "desviacion_C": 0.3651606316133384,
+        "intervalo_error_percentil_95_C": [
+          -0.5711142231841656,
+          0.6817510829166021
+        ]
+      }
+    }
+  }
+}
