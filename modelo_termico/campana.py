@@ -28,7 +28,7 @@ def preparar(semillas):
     return np.array(parametros),np.array(ambientes),puertas,instrumentos,np.array(coefs),np.array(ruidos)
 
 
-def simular(semillas, dt=1., registrar=True):
+def simular(semillas, dt=1., registrar=True, traza=False):
     parametros,ambiente,puertas,inst,coef,ruidos=preparar(semillas)
     # Un segundo evento dentro del mismo paso requiere dividir el paso adicionalmente.
     if any(c < math.ceil(b/dt)*dt for eventos in puertas for (_,b),(c,_) in zip(eventos,eventos[1:])):
@@ -41,6 +41,10 @@ def simular(semillas, dt=1., registrar=True):
     estable=np.empty((n,4321),dtype=bool) if registrar else None
     pared_error=np.empty((4,n,4321),dtype=np.float32) if registrar else None
     saturaciones=np.zeros((4,2),dtype=int); muestra=0
+    estados=np.empty((3,n,4321,3)) if traza else None
+    potencias=np.empty((3,n,4321)) if traza else None
+    puertas_muestra=np.empty((n,4321),dtype=int) if traza else None
+    energia=np.zeros((3,n))
     r0=np.array([i['r0'] for i in inst]); alfa=np.array([i['alpha'] for i in inst]);r25=np.array([i['r25'] for i in inst]); beta=np.array([i['beta'] for i in inst]); sesgos=np.array([i['sesgos_C'] for i in inst])
     def f(z,puerta,q):
         a,pr,w=z[:,:,0],z[:,:,1],z[:,:,2]
@@ -63,6 +67,11 @@ def simular(semillas, dt=1., registrar=True):
             lista=np.isnan(recuperacion)&(racha>=600)
             recuperacion[lista]=t-600+dt-21600
         if registrar and k % int(10/dt)==0:
+            if traza:
+                estados[:,:,muestra]=x
+                potencias[:,:,muestra]=np.where(on,250.,0.)
+                if 14400 <= t < 21600: potencias[2,:,muestra]=0
+                puertas_muestra[:,muestra]=(inicio<=t)&(t<fin)
             estable[:,muestra]=(t-ultimo_cierre>=600)&~((inicio<=t)&(t<fin))
             a=np.concatenate((x[:,:,0],x[0:1,:,0]),axis=0); w=np.concatenate((x[:,:,2],x[0:1,:,2]),axis=0)
             z=ruidos[:,muestra,:]; r=r0*(1+alfa*(a+sesgos[:,0]+.15*z[:,0]));v=3.3*r/(100+r)
@@ -97,11 +106,13 @@ def simular(semillas, dt=1., registrar=True):
         fraccion=np.clip(fraccion,0,1)
         q2=np.where((~on) & ~fallo,250.,0.)
         qmedia=np.where(cruza,q*fraccion+q2*(1-fraccion),q)
+        energia+=qmedia*dt
         # RK2 y evento de histéresis interpolado dentro del paso.
         x=x+dt*f(x+dt*f(x,d,qmedia)/2,d,qmedia)
         on=np.logical_xor(on,cruza)
     return {'errores':errores,'estable':estable,'pared_error':pared_error,'maximo':maximo,'fuera':fuera,
-            'recuperacion':recuperacion,'parametros':parametros,'ambiente':ambiente,'puertas':puertas,'saturaciones':saturaciones}
+            'recuperacion':recuperacion,'parametros':parametros,'ambiente':ambiente,'puertas':puertas,'saturaciones':saturaciones,
+            'estados':estados,'potencias':potencias,'puertas_muestra':puertas_muestra,'energia_frio_J':energia}
 
 
 def estadisticas(datos, limites):

@@ -54,3 +54,7 @@ Se ajustan dos rectas independientes con las medias de 20 lecturas por baño de 
 ## Campaña experimental E2
 
 `python modelo_termico/campana.py` ejecuta desarrollo y 800 trayectorias de prueba; luego `python modelo_termico/validar_banos_campana.py` evalúa los baños independientes y `python modelo_termico/graficar_campana.py` genera la comparación. `python modelo_termico/verificar_campana.py` comprueba emparejamiento y paso temporal. El diseño, supuestos y semillas están en `modelo_termico/DISENO_CAMPANA.md`; resultados y limitaciones en `modelo_termico/RESUMEN_CAMPANA.md` y `modelo_termico/resultados/campana`. Se requiere SciPy además de NumPy y Matplotlib.
+
+## Examen 3: primera versión
+
+La rama `examen-3` reutiliza el gemelo E2 y separa observaciones de verdad. Las instrucciones, supuestos y resultados preliminares, incluidas las coberturas deficientes del filtro de partículas, están en `examen_3/README.md`. El cierre técnico y pendientes de E2 están en `modelo_termico/AUDITORIA_E2.md`.
