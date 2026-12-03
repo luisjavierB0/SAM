@@ -46,7 +46,7 @@ def alarmas(verdad,lo,hi):
 def metricas(metodo,estim,verdad,mask,tiempo_ns,fallas=0):
     tp=verdad;valido=np.isfinite(estim['media']);err=estim['media'][valido]-tp[valido]
     out={'metodo':metodo,'muestras':int(len(err)),'sesgo_C':float(err.mean()),'rmse_C':float(np.sqrt(np.mean(err**2))),
-         'tiempo_us_muestra':float(tiempo_ns/len(tp)/1000),'fallas_numericas':fallas}
+         'tiempo_us_muestra':None if metodo=='RTD_ingenua' else float(tiempo_ns/len(tp)/1000),'fallas_numericas':fallas}
     if 'lo' not in estim:
         return out | {'ancho95_C':None,'cobertura95':None,'proporcion_estable_ancho_le2':None,'alarmas':None}
     lo=estim['lo'];hi=estim['hi'];valido &= np.isfinite(lo)&np.isfinite(hi)

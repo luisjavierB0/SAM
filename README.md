@@ -58,3 +58,7 @@ Se ajustan dos rectas independientes con las medias de 20 lecturas por baño de 
 ## Examen 3: primera versión
 
 La rama `examen-3` reutiliza el gemelo E2 y separa observaciones de verdad. Las instrucciones, supuestos y resultados preliminares, incluidas las coberturas deficientes del filtro de partículas, están en `examen_3/README.md`. El cierre técnico y pendientes de E2 están en `modelo_termico/AUDITORIA_E2.md`.
+
+## Campaña E3
+
+El diseño fijado antes de prueba, comandos y supuestos se encuentran en `examen_3/DISENO_CAMPANA.md`; la tabla única y el diagnóstico en `examen_3/RESUMEN_CAMPANA.md`. Se completaron cuatro escenarios con 101–105 y 201–205, pero la cobertura de intervalos sigue sin validarse. No ajustar con las semillas de prueba ya examinadas.

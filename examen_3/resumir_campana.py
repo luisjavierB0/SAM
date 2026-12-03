@@ -20,7 +20,7 @@ def main():
                 row={'grupo':grupo,'escenario':escenario,'metodo':metodo,'semillas':5,'muestras':int(n),
                      'sesgo_C':avg('sesgo_C'),'rmse_C':float(np.sqrt(np.average([x['rmse_C']**2 for x in filas],weights=pesos))),
                      'ancho95_C':None,'cobertura95':None,'proporcion_estable_ancho_le2':None,
-                     'tiempo_us_muestra':avg('tiempo_us_muestra'),'fallas_numericas':len([x for x in reporte['fallas'] if x['escenario']==escenario]),
+                     'tiempo_us_muestra':None if metodo=='RTD_ingenua' else avg('tiempo_us_muestra'),'fallas_numericas':len([x for x in reporte['fallas'] if x['escenario']==escenario]),
                      'falsas_alarmas_muestras':None,'tasa_falsas_alarmas':None,'omisiones_muestras':None,'tasa_omisiones':None,
                      'indeterminadas_muestras':None,'episodios_reales':None,'demora_media_s':None,'episodios_no_detectados':None,
                      'innov_rtd_media_C':None,'innov_ntc_media_C':None,'innov_pared_media_C':None,'Ppp_medio_C2':None,
