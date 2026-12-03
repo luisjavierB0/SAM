@@ -1,0 +1,92 @@
+Pruebas originales sin modificar y prueba nueva de optimización.
+
+> python modelo_termico/verificar.py
+cerrada: máximo |RK4 1 s - 0.5 s| [aire, producto, pared] °C = [6.99087721e-09 1.10631504e-11 5.29709610e-11]
+manual: máximo |RK4 1 s - 0.5 s| [aire, producto, pared] °C = [5.94721783e-09 9.78417347e-12 4.45368187e-11]
+aleatoria: máximo |RK4 1 s - 0.5 s| [aire, producto, pared] °C = [4.48377691e-09 7.83373366e-12 3.43725048e-11]
+Aumento del aire al cierre de la apertura manual: 5.067051 °C
+Pruebas físicas, histéresis, eventos y convergencia: aprobadas
+Código: 0
+
+> python modelo_termico/verificar_rtd.py
+Paso ADC: 5.03547722591e-05 V
+Máximo error de cuantización en -50 a -10 °C: 0.007593839 °C
+-40 °C: R=84.600000 ohm, V=1.512351029 V, ADC=30034, Trec=-39.998873271 °C, resolución=0.013506525 °C/código
+-25 °C: R=90.375000 ohm, V=1.566579120 V, ADC=31111, Trec=-24.997660949 °C, resolución=0.014364897 °C/código
+-15 °C: R=94.225000 ohm, V=1.600939632 V, ADC=31793, Trec=-15.003075284 °C, resolución=0.014951467 °C/código
+cerrada: 4321 muestras integradas correctamente
+manual: 4321 muestras integradas correctamente
+aleatoria: 4321 muestras integradas correctamente
+Validaciones RTD aprobadas
+Código: 0
+
+> python modelo_termico/verificar_ntc.py
+-40 °C: R=401859.72463 ohm; V=2.642445740 V; ADC=52477; Trec=-40.000565711 °C
+-25 °C: R=144316.93727 ohm; V=1.949295445 V; ADC=38711; Trec=-24.999768339 °C
+-15 °C: R=77898.10758 ohm; V=1.445005563 V; ADC=28696; Trec=-14.999480364 °C
+Error máximo de cuantización NTC (-50 a -10 °C): 0.001014073 °C
+cerrada: 4321 muestras y tres canales verificados
+manual: 4321 muestras y tres canales verificados
+aleatoria: 4321 muestras y tres canales verificados
+Validaciones NTC e integración aprobadas
+Código: 0
+
+> python modelo_termico/verificar_instrumentacion.py
+Ruido: medias [-0.00363678 -0.00886589 -0.00339808] desviaciones [0.14706041 0.35387428 0.19784527]
+Correlaciones entre canales: [ 0.00304924 -0.01114918  0.00552608]
+cerrada: 4321 muestras, reproducción exacta y entradas inalteradas
+manual: 4321 muestras, reproducción exacta y entradas inalteradas
+aleatoria: 4321 muestras, reproducción exacta y entradas inalteradas
+Tolerancias, sesgos, ruido, reconstrucción nominal y saturación: aprobados
+Código: 0
+
+> python modelo_termico/verificar_calibracion.py
+Baños, referencia común, aislamiento de validación y reconstrucción: aprobados
+Puerta cerrada ≥ 10 min, Jacobiano, covarianza y 100 realizaciones reproducibles: aprobados
+Sigmas analíticas: [0.15306314 0.35308519] Monte Carlo: [0.1453352  0.36516063]
+Código: 0
+
+> python modelo_termico/verificar_campana.py
+Ejecutando integración de 1 s y 0,5 s para dos semillas
+Diferencia máxima en la máxima Tp por escenario, °C: [1.48912838e-05 1.87040412e-06 2.61102099e-06]
+Parámetros, semillas, puertas, emparejamiento, intervalos y CSV: aprobados
+Código: 0
+
+> python examen_3/verificar.py
+Observabilidad nominal: rango 3, singulares: [2.40557889 1.72680385 0.00999204]
+nominal autovalor mínimo P: 0.0024176971057783972 remuestreos: 1153
+perdida autovalor mínimo P: 0.0024177192707323524 remuestreos: 1288
+Aislamiento de verdad, canales parciales, pérdida completa, pesos y Joseph: aprobados
+Código: 0
+
+> python examen_3/verificar_campana.py
+Estabilidad por eventos, intervalos, alarmas y convergencia comparativa: aprobadas
+La cobertura PF de 200/1000 en la prueba gaussiana permanece deficiente
+Código: 0
+
+> python examen_3/verificar_resultados.py
+Ejecuciones verificadas: 40 autovalor mínimo P: 0.0024176970496750925 error máximo de suma de pesos: 9.525713551283843e-14
+Escenarios, observaciones compartidas, ausencia, Neff, remuestreo, PSD y reproducibilidad: aprobados
+Código: 0
+
+> python examen_3/verificar_ab.py
+A/B: columnas observables, puerta oculta, aislamiento de verdad y 10 escenarios verificados
+Reproducción de ambos PF, estabilidad conservadora, 120 registros y 24 agregados: aprobados
+Código: 0
+
+> python examen_3/verificar_cierre.py
+Ejecuciones: 40 mínimo autovalor P: 0.0024176970496750925 error máximo suma pesos: 1.1302070390684094e-13
+Semillas, modos, ausencia, intervalos, PSD, remuestreo y reproducción: aprobados
+Código: 0
+
+> python examen_3/verificar_estres.py
+KF falsas= 0 omisiones= 26 indeterminadas= 181 demoras_s= [2070]
+PF200 falsas= 0 omisiones= 147 indeterminadas= 70 demoras_s= [2160]
+PF1000 falsas= 0 omisiones= 120 indeterminadas= 100 demoras_s= [2200]
+Estrés NO oficial: separación de verdad, excursión y alarmas comprobadas
+Código: 0
+
+> python examen_3/verificar_optimizacion.py
+Inicialización, propagación, Q por paso, verosimilitud, pesos, cuantiles y resampling: aprobados
+La telemetría no cambia resultados; puerta conocida conserva el modelo y la puerta oculta no consulta verdad
+Código: 0

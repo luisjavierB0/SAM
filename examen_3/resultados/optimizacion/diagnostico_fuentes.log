@@ -1,0 +1,107 @@
+{
+  "P0": [
+    [
+      0.01,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.01,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.01
+    ]
+  ],
+  "Q_por_10s_C2": [
+    [
+      0.0025000000000000005,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      2.5e-05,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0001
+    ]
+  ],
+  "R_C2": [
+    [
+      0.023409,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.12460899999999998,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.07075600000000001
+    ]
+  ],
+  "correlacion_instrumental_centrada": [
+    [
+      1.0,
+      0.006844195630482965,
+      0.006732904794704819
+    ],
+    [
+      0.006844195630482965,
+      1.0,
+      -0.01373577802160557
+    ],
+    [
+      0.006732904794704819,
+      -0.01373577802160557,
+      1.0
+    ]
+  ],
+  "var_puerta_media_C2": 0.0063613184687512465,
+  "Q_aire_oculta_C2": 0.008861318468751246,
+  "hipotesis": "delta de predicción puerta conocida menos cerrada sobre el mismo estado; media de varianzas por trayectoria; aproximación blanca pese a correlación temporal",
+  "por_trayectoria": [
+    {
+      "semilla": 101,
+      "varianza_puerta_C2": 0.009570105792267164,
+      "media_puerta_C": 0.010475226947247817,
+      "cov_puerta_y_residuo": -0.0017907043350139761
+    },
+    {
+      "semilla": 102,
+      "varianza_puerta_C2": 0.004306688865495083,
+      "media_puerta_C": 0.004799751567869892,
+      "cov_puerta_y_residuo": -4.913574877764436e-05
+    },
+    {
+      "semilla": 103,
+      "varianza_puerta_C2": 0.00530032780850492,
+      "media_puerta_C": 0.005664115114025306,
+      "cov_puerta_y_residuo": -0.0011498405973322263
+    },
+    {
+      "semilla": 104,
+      "varianza_puerta_C2": 0.0025550040253695455,
+      "media_puerta_C": 0.002776519656224268,
+      "cov_puerta_y_residuo": -0.000597395907689045
+    },
+    {
+      "semilla": 105,
+      "varianza_puerta_C2": 0.010074465852119519,
+      "media_puerta_C": 0.010968172638668793,
+      "cov_puerta_y_residuo": -0.0019253876901364384
+    }
+  ],
+  "q_teorica_puerta_C2": 0.007523507398353093
+}
+Semigrupo F/B y verosimilitud relativa: aprobados
