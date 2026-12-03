@@ -56,3 +56,7 @@ La comparación gaussiana converge de forma parcial al aumentar partículas, per
 ## Validación independiente de cierre
 
 `DISENO_CIERRE.md` congeló P0, Q, R, la corrección de cuantiles y las semillas antes de la evaluación 301–305. `RESUMEN_CIERRE.md` documenta la comparación por trayectoria, la subcobertura persistente, la prueba de estrés no oficial y los entregables pendientes. Los resultados están en `resultados/cierre`; los datos de estrés nunca se mezclan con los escenarios oficiales. Las semillas 301–305 ya se examinaron y no deben utilizarse como prueba independiente para futuros ajustes.
+
+## Último ciclo de optimización
+
+El candidato de puerta oculta fue congelado en `ef57aa6` y evaluado en 401–405. No superó la regla de adopción porque PF200 perdió cobertura y precisión durante la falla; la configuración original continúa como predeterminada. `PROTOCOLO_OPTIMIZACION.md` conserva el diseño previo a prueba y `RESUMEN_OPTIMIZACION.md` contiene diagnóstico, tablas y límites. El candidato se conserva solo para reproducir el análisis mediante `--modelo media_y_q`. Las semillas 401–405 ya fueron examinadas y no son un conjunto ciego para ajustes futuros.

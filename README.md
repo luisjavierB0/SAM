@@ -66,3 +66,7 @@ El diseño fijado antes de prueba, comandos y supuestos se encuentran en `examen
 ## Cierre técnico de incertidumbre E3
 
 La configuración quedó congelada en `examen_3/DISENO_CIERRE.md` antes de las semillas independientes 301–305. El resumen, diferencias antes/después, prueba de estrés no oficial y limitaciones están en `examen_3/RESUMEN_CIERRE.md` y `examen_3/resultados/cierre`. La subcobertura persiste: no presentar los intervalos como validados.
+
+## Optimización final E3
+
+La evaluación independiente 401–405 no aprobó la adopción del candidato; se conserva la configuración original. Véanse `examen_3/PROTOCOLO_OPTIMIZACION.md`, `examen_3/RESUMEN_OPTIMIZACION.md` y la tabla de resultados en `examen_3/resultados/optimizacion`. Los intervalos siguen sin cobertura validada en todos los escenarios.

@@ -1,0 +1,36 @@
+{
+  "KF": {
+    "delta_cobertura_por_escenario": [
+      0.6674915133162971,
+      0.6668895559555711,
+      0.6011877356285732
+    ],
+    "delta_cobertura_media": 0.6451896016334805,
+    "relacion_rmse": 0.15046067244380293,
+    "todos_anchos_le2": true,
+    "criterio_cumplido": true
+  },
+  "PF200": {
+    "delta_cobertura_por_escenario": [
+      0.20435993509937395,
+      0.10741904732831153,
+      -0.22471852916538337
+    ],
+    "delta_cobertura_media": 0.029020151087434037,
+    "relacion_rmse": 0.8967242700808904,
+    "todos_anchos_le2": true,
+    "criterio_cumplido": false
+  },
+  "PF1000": {
+    "delta_cobertura_por_escenario": [
+      0.2207711376254593,
+      0.2960943160759898,
+      0.14620659591481588
+    ],
+    "delta_cobertura_media": 0.221024016538755,
+    "relacion_rmse": 0.6269032083165454,
+    "todos_anchos_le2": true,
+    "criterio_cumplido": true
+  },
+  "adoptar": false
+}
