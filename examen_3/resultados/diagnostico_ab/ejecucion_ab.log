@@ -1,0 +1,21 @@
+Simulador oficial: nominal_101 muestras= 4321 Tproducto min/max= -25.0 -24.905341288462683 aperturas= 8
+Comparación verificada: 101 nominal
+Simulador oficial: puerta_oculta_101 muestras= 4321 Tproducto min/max= -25.0 -24.905341288462683 aperturas= 8
+Comparación verificada: 101 puerta_oculta
+Simulador oficial: nominal_102 muestras= 4321 Tproducto min/max= -25.0 -24.87574736542636 aperturas= 10
+Comparación verificada: 102 nominal
+Simulador oficial: puerta_oculta_102 muestras= 4321 Tproducto min/max= -25.0 -24.87574736542636 aperturas= 10
+Comparación verificada: 102 puerta_oculta
+Simulador oficial: nominal_103 muestras= 4321 Tproducto min/max= -25.0 -24.897766977467928 aperturas= 10
+Comparación verificada: 103 nominal
+Simulador oficial: puerta_oculta_103 muestras= 4321 Tproducto min/max= -25.0 -24.897766977467928 aperturas= 10
+Comparación verificada: 103 puerta_oculta
+Simulador oficial: nominal_104 muestras= 4321 Tproducto min/max= -25.0 -24.914856784994583 aperturas= 8
+Comparación verificada: 104 nominal
+Simulador oficial: puerta_oculta_104 muestras= 4321 Tproducto min/max= -25.0 -24.914856784994583 aperturas= 8
+Comparación verificada: 104 puerta_oculta
+Simulador oficial: nominal_105 muestras= 4321 Tproducto min/max= -25.0 -24.941099370414115 aperturas= 2
+Comparación verificada: 105 nominal
+Simulador oficial: puerta_oculta_105 muestras= 4321 Tproducto min/max= -25.0 -24.941099370414115 aperturas= 2
+Comparación verificada: 105 puerta_oculta
+Diagnóstico A/B completo: 24 filas; sin fallas

@@ -1,0 +1,311 @@
+{
+  "orden_canales": [
+    "RTD",
+    "NTC",
+    "pared"
+  ],
+  "resumen": {
+    "propio": {
+      "error_medio_C": [
+        -0.007769609068158942,
+        -0.017092488391316572,
+        -0.08693828682057064
+      ],
+      "rmse_lectura_C": [
+        0.15206584390520056,
+        0.35119899985636166,
+        0.25020512832672703
+      ],
+      "error_medio_min_C": [
+        -0.03163674066785271,
+        -0.04888588254061783,
+        -0.28724540078363336
+      ],
+      "error_medio_max_C": [
+        0.024006823169378806,
+        0.039344008321582885,
+        0.11886087620516135
+      ],
+      "eventos_media": 5.6,
+      "coincidencia_puerta_media": 0.9824114788243463,
+      "coincidencia_q_media": 0.701319139088174
+    },
+    "oficial": {
+      "error_medio_C": [
+        0.10249451902591737,
+        -0.021177233842848718,
+        0.05067829086502705
+      ],
+      "rmse_lectura_C": [
+        0.19035897409747396,
+        0.44098736680185935,
+        0.25926605153732973
+      ],
+      "error_medio_min_C": [
+        -0.010265515542903968,
+        -0.27391131656042694,
+        -0.2296142852545512
+      ],
+      "error_medio_max_C": [
+        0.16390320061156233,
+        0.41359437117962605,
+        0.2804327589034638
+      ],
+      "eventos_media": 7.6,
+      "coincidencia_puerta_media": 0.9824114788243463,
+      "coincidencia_q_media": 0.701319139088174
+    }
+  },
+  "detalles": [
+    {
+      "semilla": 101,
+      "fuente": "propio",
+      "error_medio_C": [
+        -0.024987881127475024,
+        0.009407479713595639,
+        0.11886087620516135
+      ],
+      "desviacion_error_C": [
+        0.1518733389781766,
+        0.35268387497144976,
+        0.19836949708921003
+      ],
+      "error_rmse_C": [
+        0.1539152536158165,
+        0.35280932008584953,
+        0.2312538978432256
+      ],
+      "eventos_observados": 8,
+      "tiempo_puerta_abierta_muestreado_s": 490,
+      "muestras_estables": 3798,
+      "T_amb_C": 24.154089733525026,
+      "coincidencia_puerta_entre_fuentes": 0.9789400601712567,
+      "coincidencia_q_entre_fuentes": 0.6607266836380468
+    },
+    {
+      "semilla": 101,
+      "fuente": "oficial",
+      "error_medio_C": [
+        -0.010265515542903968,
+        -0.2673066730874431,
+        0.2804327589034638
+      ],
+      "desviacion_error_C": [
+        0.15181163650008042,
+        0.35135838402991065,
+        0.19657815408107965
+      ],
+      "error_rmse_C": [
+        0.1521583181630047,
+        0.4414811111533392,
+        0.3424697109645366
+      ],
+      "eventos_observados": 8,
+      "tiempo_puerta_abierta_muestreado_s": 420,
+      "muestras_estables": 3739,
+      "T_amb_C": 24.154089733525026,
+      "coincidencia_puerta_entre_fuentes": 0.9789400601712567,
+      "coincidencia_q_entre_fuentes": 0.6607266836380468
+    },
+    {
+      "semilla": 102,
+      "fuente": "propio",
+      "error_medio_C": [
+        -0.0026444001014620205,
+        -0.04175409961847616,
+        -0.018972832321133264
+      ],
+      "desviacion_error_C": [
+        0.1513045989793766,
+        0.34622623139231923,
+        0.1975057560785548
+      ],
+      "error_rmse_C": [
+        0.15132770573892532,
+        0.3487348679714699,
+        0.19841494916071137
+      ],
+      "eventos_observados": 4,
+      "tiempo_puerta_abierta_muestreado_s": 230,
+      "muestras_estables": 4017,
+      "T_amb_C": 23.17288901580271,
+      "coincidencia_puerta_entre_fuentes": 0.9810229113631104,
+      "coincidencia_q_entre_fuentes": 0.6878037491321454
+    },
+    {
+      "semilla": 102,
+      "fuente": "oficial",
+      "error_medio_C": [
+        0.1342096614786552,
+        0.18626410699677648,
+        0.010063929909983149
+      ],
+      "desviacion_error_C": [
+        0.1499297365626809,
+        0.3478148748657817,
+        0.1998203048460135
+      ],
+      "error_rmse_C": [
+        0.2012241514827937,
+        0.3945497493766858,
+        0.2000735787503862
+      ],
+      "eventos_observados": 10,
+      "tiempo_puerta_abierta_muestreado_s": 590,
+      "muestras_estables": 3602,
+      "T_amb_C": 23.17288901580271,
+      "coincidencia_puerta_entre_fuentes": 0.9810229113631104,
+      "coincidencia_q_entre_fuentes": 0.6878037491321454
+    },
+    {
+      "semilla": 103,
+      "fuente": "propio",
+      "error_medio_C": [
+        0.024006823169378806,
+        -0.043573947832667416,
+        -0.13653493243875084
+      ],
+      "desviacion_error_C": [
+        0.15008414072656426,
+        0.356579231239283,
+        0.2015864381773738
+      ],
+      "error_rmse_C": [
+        0.151992028923615,
+        0.35923173172886985,
+        0.24347254431063617
+      ],
+      "eventos_observados": 5,
+      "tiempo_puerta_abierta_muestreado_s": 260,
+      "muestras_estables": 3935,
+      "T_amb_C": 24.528906537925238,
+      "coincidencia_puerta_entre_fuentes": 0.9798657718120806,
+      "coincidencia_q_entre_fuentes": 0.7438093034019903
+    },
+    {
+      "semilla": 103,
+      "fuente": "oficial",
+      "error_medio_C": [
+        0.10386735355154324,
+        0.41359437117962605,
+        -0.2296142852545512
+      ],
+      "desviacion_error_C": [
+        0.14928998951244984,
+        0.34746617025022347,
+        0.20093559498058444
+      ],
+      "error_rmse_C": [
+        0.18186788639676993,
+        0.5401787142602241,
+        0.305119375528922
+      ],
+      "eventos_observados": 10,
+      "tiempo_puerta_abierta_muestreado_s": 610,
+      "muestras_estables": 3600,
+      "T_amb_C": 24.528906537925238,
+      "coincidencia_puerta_entre_fuentes": 0.9798657718120806,
+      "coincidencia_q_entre_fuentes": 0.7438093034019903
+    },
+    {
+      "semilla": 104,
+      "fuente": "propio",
+      "error_medio_C": [
+        -0.03163674066785271,
+        0.039344008321582885,
+        -0.28724540078363336
+      ],
+      "desviacion_error_C": [
+        0.1493357233694667,
+        0.34413128090960265,
+        0.19536500667389295
+      ],
+      "error_rmse_C": [
+        0.15265006267396977,
+        0.34637304960301646,
+        0.3473865370218616
+      ],
+      "eventos_observados": 3,
+      "tiempo_puerta_abierta_muestreado_s": 130,
+      "muestras_estables": 4068,
+      "T_amb_C": 23.66677496149932,
+      "coincidencia_puerta_entre_fuentes": 0.9865771812080537,
+      "coincidencia_q_entre_fuentes": 0.7012265679240917
+    },
+    {
+      "semilla": 104,
+      "fuente": "oficial",
+      "error_medio_C": [
+        0.1207578950307301,
+        -0.27391131656042694,
+        0.09263585341213419
+      ],
+      "desviacion_error_C": [
+        0.15285090823173292,
+        0.3463557227840587,
+        0.20426041744124845
+      ],
+      "error_rmse_C": [
+        0.1947969952527976,
+        0.4415763762308108,
+        0.22428490691677755
+      ],
+      "eventos_observados": 8,
+      "tiempo_puerta_abierta_muestreado_s": 450,
+      "muestras_estables": 3736,
+      "T_amb_C": 23.66677496149932,
+      "coincidencia_puerta_entre_fuentes": 0.9865771812080537,
+      "coincidencia_q_entre_fuentes": 0.7012265679240917
+    },
+    {
+      "semilla": 105,
+      "fuente": "propio",
+      "error_medio_C": [
+        -0.0035858466133837654,
+        -0.04888588254061783,
+        -0.1107991447644971
+      ],
+      "desviacion_error_C": [
+        0.1504014280580135,
+        0.3454037102580901,
+        0.20212062080523627
+      ],
+      "error_rmse_C": [
+        0.15044416857367615,
+        0.34884602989260255,
+        0.2304977132972004
+      ],
+      "eventos_observados": 8,
+      "tiempo_puerta_abierta_muestreado_s": 510,
+      "muestras_estables": 3732,
+      "T_amb_C": 24.39321226375255,
+      "coincidencia_puerta_entre_fuentes": 0.9856514695672298,
+      "coincidencia_q_entre_fuentes": 0.7130293913445962
+    },
+    {
+      "semilla": 105,
+      "fuente": "oficial",
+      "error_medio_C": [
+        0.16390320061156233,
+        -0.16452665774277608,
+        0.09987319735410526
+      ],
+      "desviacion_error_C": [
+        0.1493576348804914,
+        0.35045225793332163,
+        0.20093017198554242
+      ],
+      "error_rmse_C": [
+        0.2217475191920038,
+        0.38715088298823674,
+        0.2243826855260262
+      ],
+      "eventos_observados": 2,
+      "tiempo_puerta_abierta_muestreado_s": 110,
+      "muestras_estables": 4130,
+      "T_amb_C": 24.39321226375255,
+      "coincidencia_puerta_entre_fuentes": 0.9856514695672298,
+      "coincidencia_q_entre_fuentes": 0.7130293913445962
+    }
+  ]
+}

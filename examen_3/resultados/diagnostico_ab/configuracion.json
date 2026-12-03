@@ -1,0 +1,74 @@
+{
+  "semillas": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "dt_oficial_s": 1,
+  "periodo_s": 10,
+  "P0": [
+    [
+      0.01,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.01,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.01
+    ]
+  ],
+  "Q": [
+    [
+      0.0025000000000000005,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      2.5e-05,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0001
+    ]
+  ],
+  "R": [
+    [
+      0.023409,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.12460899999999998,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.07075600000000001
+    ]
+  ],
+  "campos_observables": [
+    "t_s",
+    "q_frio_W",
+    "T_amb_C",
+    "T_RTD_C",
+    "T_NTC_C",
+    "T_pared_C",
+    "puerta_conocida"
+  ],
+  "estabilidad": "puerta cerrada al menos 600 s desde primer muestreo cerrado",
+  "metrica": "media de métricas por trayectoria; verdad solo después de filtrar",
+  "advertencia": "mismas semillas no garantizan iguales sorteos o eventos entre generadores"
+}
