@@ -1,0 +1,46 @@
+verificar.py codigo=0
+Observabilidad nominal: rango 3, singulares: [2.40557889 1.72680385 0.00999204]
+nominal autovalor mínimo P: 0.0024176971057783972 remuestreos: 1153
+perdida autovalor mínimo P: 0.0024177192707323524 remuestreos: 1288
+Aislamiento de verdad, canales parciales, pérdida completa, pesos y Joseph: aprobados
+
+verificar_resultados.py codigo=0
+Ejecuciones verificadas: 40 autovalor mínimo P: 0.0024176970496750925 error máximo de suma de pesos: 9.525713551283843e-14
+Escenarios, observaciones compartidas, ausencia, Neff, remuestreo, PSD y reproducibilidad: aprobados
+
+verificar_campana.py codigo=0
+Estabilidad por eventos, intervalos, alarmas y convergencia comparativa: aprobadas
+La cobertura PF de 200/1000 en la prueba gaussiana permanece deficiente
+
+verificar_cierre.py codigo=0
+Ejecuciones: 40 mínimo autovalor P: 0.0024176970496750925 error máximo suma pesos: 1.1302070390684094e-13
+Semillas, modos, ausencia, intervalos, PSD, remuestreo y reproducción: aprobados
+
+verificar_estres.py codigo=0
+KF falsas= 0 omisiones= 26 indeterminadas= 181 demoras_s= [2070]
+PF200 falsas= 0 omisiones= 147 indeterminadas= 70 demoras_s= [2160]
+PF1000 falsas= 0 omisiones= 120 indeterminadas= 100 demoras_s= [2200]
+Estrés NO oficial: separación de verdad, excursión y alarmas comprobadas
+
+verificar_ab.py codigo=0
+A/B: columnas observables, puerta oculta, aislamiento de verdad y 10 escenarios verificados
+Reproducción de ambos PF, estabilidad conservadora, 120 registros y 24 agregados: aprobados
+
+verificar_optimizacion.py codigo=0
+Inicialización, propagación, Q por paso, verosimilitud, pesos, cuantiles y resampling: aprobados
+La telemetría no cambia resultados; puerta conocida conserva el modelo y la puerta oculta no consulta verdad
+
+verificar_final_optimizacion.py codigo=0
+Ejecuciones emparejadas: 40 mínimo autovalor P: 0.0024176970496750925 error máximo suma pesos: 1.0813572259849025e-13
+Semillas, observables, puerta, datos ausentes, F/B/Q, PSD, Neff y reproducción: aprobados
+
+verificar_pf_integral.py codigo=0
+original 100 pasos; observaciones completas, parciales y ausentes; remuestreos: 26
+orden_tp 100 pasos; observaciones completas, parciales y ausentes; remuestreos: 24
+Covarianza ponderada, cuantiles antes de remuestrear y descendientes esperados: aprobados
+
+verificar_convergencia_pf.py codigo=0
+424 filas gaussianas, 20 trayectorias principales, 5 de referencia y 120 filas independientes: aprobadas
+Pesos/Neff, ancho estable, separacion de semillas y huellas congeladas: aprobados
+
+Fallidas: []
