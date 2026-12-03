@@ -1,0 +1,86 @@
+{
+  "utc": "2026-12-03T23:41:33.581945+00:00",
+  "semillas_desarrollo_gauss": [
+    2101,
+    2102,
+    2103,
+    2104,
+    2105,
+    2106,
+    2107,
+    2108,
+    2109,
+    2110,
+    2111,
+    2112,
+    2113,
+    2114,
+    2115,
+    2116,
+    2117,
+    2118,
+    2119,
+    2120
+  ],
+  "semillas_desarrollo_gemelo": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "semillas_independientes_pendientes": [
+    2201,
+    2202,
+    2203,
+    2204,
+    2205
+  ],
+  "decision": "original",
+  "criterios": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+  ],
+  "resultados": {
+    "gauss_200": {
+      "var_ratio_baseline": 0.21710704199080597,
+      "var_ratio_candidato": 0.2437295996670675,
+      "error_kf_baseline": 0.1256820052032564,
+      "error_kf_candidato": 0.11806154989828613
+    },
+    "gemelo_200_original": {
+      "rmse": 0.1613665410172746,
+      "cobertura": 0.4209442258736402
+    },
+    "gemelo_200_orden_tp": {
+      "rmse": 0.12263795996644015,
+      "cobertura": 0.4802129136773896
+    },
+    "gauss_1000": {
+      "var_ratio_baseline": 0.579854287898931,
+      "var_ratio_candidato": 0.6046229540990496,
+      "error_kf_baseline": 0.08082583794280238,
+      "error_kf_candidato": 0.08441186368912479
+    },
+    "gemelo_1000_original": {
+      "rmse": 0.10906263815060875,
+      "cobertura": 0.7258620689655173
+    },
+    "gemelo_1000_orden_tp": {
+      "rmse": 0.13335080123178464,
+      "cobertura": 0.5965285813469104
+    }
+  },
+  "sha256": {
+    "estimadores.py": "af7d3f9243217678c333880edf8351d511efbbfe2ffe315bda08651ee8281236",
+    "convergencia_pf.py": "0d6cec4cc645204c59f6311bfdf96abdb1f6b9d41c6e8b68dfa139b7eb43b94b",
+    "evaluar_convergencia_gemelo.py": "c58fd6c163908f96e81e69ecf7b1aa1a55724b520dffacf4f3ee88ed4c54c5c0",
+    "PROTOCOLO_CONVERGENCIA_PF.md": "94b422e1535884fad560826a42dd960dae32d1e92c18b6f65e6694f1195e4d48"
+  }
+}

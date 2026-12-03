@@ -1,0 +1,9 @@
+# Protocolo de convergencia y selección PF
+
+Se conservan F, Bd, x0, P0, Q, R, mediciones y resampling sistemático. El candidato experimental ordena las partículas por Tp antes del remuestreo y aplica los índices a todas las componentes y antecesores. Su justificación es reducir el ruido de remuestreo de la marginal de interés; no altera la distribución ponderada anterior ni inyecta dispersión. No presupone que mejore todos los estados ni todos los problemas.
+
+Control gaussiano: veinte trayectorias 2101–2120 para N=200 y 1000 en baseline y candidato; cinco de ellas también para N=5000 y 10000 en baseline. En una secuencia, cuatro semillas adicionales de PF miden variabilidad algorítmica condicional. Cada trayectoria es una unidad de resumen; cobertura temporal no produce miles de observaciones independientes. Generador consistente con Q y R, F y puerta conocida; x0 distribuido según P0.
+
+Gemelo: desarrollo 501–505, cuatro escenarios, señales existentes. No se activa el detector de puerta. Selección prevista: aceptar candidato para evaluación independiente solo si en ambos tamaños reduce la discrepancia media de varianza posterior respecto a KF y no aumenta más de 10 % el error medio PF−KF en el control gaussiano; además, en el gemelo el RMSE agregado no debe crecer más de 10 % para ninguno de los dos tamaños y la cobertura media en los cuatro escenarios no debe caer más de cinco puntos porcentuales. Esto no garantiza cobertura ni impide declarar riesgos por escenarios. De lo contrario se conserva baseline.
+
+Después de seleccionar y congelar configuración, evaluar una vez semillas 2201–2205, no usadas en diseño, en los cuatro escenarios. Si el candidato no se selecciona, evaluar el baseline solo. No ajustar después. Si el candidato no mejora de forma consistente en prueba, no se adopta. Persisten sesgos, parámetros y puerta oculta fuera de Q/R blancos; se reportan por separado. Tamaños 5000 y 10000 son únicamente diagnóstico.
