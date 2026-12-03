@@ -8,3 +8,4 @@
 
 Este registro resume observaciones conocidas; no pretende reconstruir commits ni atribuir contribuciones históricas individuales.
 - Campaña: se incorporó un integrador vectorizado RK2 con interpolación de eventos para hacer viables 800 trayectorias; las diferencias frente a RK4 y a 0,5 s se conservan en los registros de pruebas. Una inspección de eventos descubrió el caso potencial de dos aperturas en un paso: se añadió un rechazo explícito y se verificó que no aparece en las 900 semillas de esta campaña.
+- Cierre E3: la primera falla de estrés 4–12 h no produjo excursión; se probó una falla no oficial 0–12 h. El primer intento del script falló por colisión entre módulos llamados campana; se corrigió cargando explícitamente el módulo térmico y se conservó `estres_error_inicial.log`. Se corrigió además el cálculo de cuantiles ponderados y se verificó el efecto antes/después sin modificar Q/R para forzar cobertura.

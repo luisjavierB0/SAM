@@ -62,3 +62,7 @@ La rama `examen-3` reutiliza el gemelo E2 y separa observaciones de verdad. Las 
 ## Campaña E3
 
 El diseño fijado antes de prueba, comandos y supuestos se encuentran en `examen_3/DISENO_CAMPANA.md`; la tabla única y el diagnóstico en `examen_3/RESUMEN_CAMPANA.md`. Se completaron cuatro escenarios con 101–105 y 201–205, pero la cobertura de intervalos sigue sin validarse. No ajustar con las semillas de prueba ya examinadas.
+
+## Cierre técnico de incertidumbre E3
+
+La configuración quedó congelada en `examen_3/DISENO_CIERRE.md` antes de las semillas independientes 301–305. El resumen, diferencias antes/después, prueba de estrés no oficial y limitaciones están en `examen_3/RESUMEN_CIERRE.md` y `examen_3/resultados/cierre`. La subcobertura persiste: no presentar los intervalos como validados.

@@ -52,3 +52,7 @@ Pendiente: depurar e investigar la baja cobertura, evaluación controlada con 20
 Para regenerar: ejecutar `python examen_3/simulador.py --seed N` para N=101…105 y 201…205; después `python examen_3/consistencia.py`, `python examen_3/campana.py --grupo desarrollo`, `python examen_3/campana.py --grupo prueba`, `python examen_3/resumir_campana.py`, `python examen_3/diagnostico_innovaciones.py`, `python examen_3/graficar_campana.py`, `python examen_3/verificar_campana.py` y `python examen_3/verificar_resultados.py`. La medición de tiempo depende de la máquina y no será idéntica entre ejecuciones.
 
 La comparación gaussiana converge de forma parcial al aumentar partículas, pero no valida los intervalos con 200 ni 1000; tampoco se alcanzó cobertura satisfactoria para el gemelo. Las 201–205 ya se han examinado: no deben reutilizarse como prueba independiente para elegir parámetros en una iteración futura.
+
+## Validación independiente de cierre
+
+`DISENO_CIERRE.md` congeló P0, Q, R, la corrección de cuantiles y las semillas antes de la evaluación 301–305. `RESUMEN_CIERRE.md` documenta la comparación por trayectoria, la subcobertura persistente, la prueba de estrés no oficial y los entregables pendientes. Los resultados están en `resultados/cierre`; los datos de estrés nunca se mezclan con los escenarios oficiales. Las semillas 301–305 ya se examinaron y no deben utilizarse como prueba independiente para futuros ajustes.
