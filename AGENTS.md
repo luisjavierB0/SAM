@@ -11,3 +11,4 @@
 - WP-03: NTC ideal y pared ideal completan los tres canales; los códigos ADC extremos NTC producen temperatura inválida (NaN), no una temperatura finita.
 - WP-04: parámetros y sesgos instrumentales fijos por trayectoria, ruido independiente por muestra antes del divisor resistivo; reconstrucción nominal. Pared: Tw + sesgo + ruido. Calibración y referencia común por baño siguen pendientes.
 - Calibración: baños de ajuste -40, -30, -20, -10 °C; validación independiente -35, -25, -15 °C. Referencia común por baño σ=0,05 °C; no usar parámetros físicos reales en el ajuste. El Monte Carlo inicial de 100 es instrumental y condicionado a una trayectoria térmica nominal.
+- Campaña E2: diseño y semillas fijados en DISENO_CAMPANA.md; resultados y límites en RESUMEN_CAMPANA.md. Las 800 realizaciones no prueban probabilidad nula ni convergencia de eventos raros. E3 requiere exportar mediciones y verdad por separado.

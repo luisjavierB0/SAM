@@ -7,3 +7,4 @@
 - Calibración: 20 muestras por baño, referencias compartidas, baños de validación independientes y semillas en el resumen JSON. La comparación analítica usa una linealización sin cuantización explícita más un término uniforme equivalente; Monte Carlo usa el ADC cuantizado. Se trata de una primera comparación instrumental, no de la campaña térmica final.
 
 Este registro resume observaciones conocidas; no pretende reconstruir commits ni atribuir contribuciones históricas individuales.
+- Campaña: se incorporó un integrador vectorizado RK2 con interpolación de eventos para hacer viables 800 trayectorias; las diferencias frente a RK4 y a 0,5 s se conservan en los registros de pruebas. Una inspección de eventos descubrió el caso potencial de dos aperturas en un paso: se añadió un rechazo explícito y se verificó que no aparece en las 900 semillas de esta campaña.

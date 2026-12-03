@@ -50,3 +50,7 @@ Pendientes: variación de parámetros físicos de trayectorias, calibración y s
 Ejecutar `python modelo_termico/calibracion.py` y `python modelo_termico/verificar_calibracion.py`. Se generan baños, resultados calibrados para los tres escenarios, 100 errores Monte Carlo, resumen JSON y gráfica en `modelo_termico/resultados`. El detalle de fuentes, correlaciones, hipótesis y limitaciones está en `modelo_termico/presupuesto_incertidumbre.md`.
 
 Se ajustan dos rectas independientes con las medias de 20 lecturas por baño de calibración (-40, -30, -20, -10 °C) y una referencia ruidosa común por baño. Los baños -35, -25 y -15 °C se usan solamente para evaluar. La calibración no consulta los parámetros físicos verdaderos. La propagación local y las 100 realizaciones comparan errores calibrados de aire a la hora 1, con puerta cerrada, sobre una trayectoria térmica nominal fija: no es la campaña Monte Carlo térmica definitiva.
+
+## Campaña experimental E2
+
+`python modelo_termico/campana.py` ejecuta desarrollo y 800 trayectorias de prueba; luego `python modelo_termico/validar_banos_campana.py` evalúa los baños independientes y `python modelo_termico/graficar_campana.py` genera la comparación. `python modelo_termico/verificar_campana.py` comprueba emparejamiento y paso temporal. El diseño, supuestos y semillas están en `modelo_termico/DISENO_CAMPANA.md`; resultados y limitaciones en `modelo_termico/RESUMEN_CAMPANA.md` y `modelo_termico/resultados/campana`. Se requiere SciPy además de NumPy y Matplotlib.
