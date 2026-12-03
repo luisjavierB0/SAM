@@ -29,7 +29,8 @@ def discretizar(puerta, dt=10.):
 
 def percentiles(valores,pesos):
     orden=np.argsort(valores);v=valores[orden];w=np.cumsum(pesos[orden]);w[-1]=1.
-    return np.interp([.025,.975],w,v)
+    # Inversa de la CDF empírica ponderada; no interpolar masa entre partículas.
+    return v[np.searchsorted(w,[.025,.975],side='left')]
 
 
 def remuestrear(pesos,rng):

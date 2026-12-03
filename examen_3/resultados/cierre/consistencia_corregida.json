@@ -1,0 +1,197 @@
+{
+  "200": {
+    "z_rms": 0.6078249647825293,
+    "rmse_diferencia": 0.07166453056794157,
+    "razon_ancho": 0.4967947827714074,
+    "kf_cobertura": 0.9511111111111111,
+    "pf_cobertura": 0.5875,
+    "neff_medio": 124.64925382171987,
+    "remuestreos": 159.16666666666666,
+    "trayectorias": [
+      {
+        "z_rms": 0.4313414580078564,
+        "rmse_diferencia": 0.05287532054832488,
+        "razon_ancho": 0.4689880465483924,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.9083333333333333,
+        "neff_medio": 125.40828502992095,
+        "remuestreos": 155
+      },
+      {
+        "z_rms": 0.5854374574893301,
+        "rmse_diferencia": 0.06771795513970166,
+        "razon_ancho": 0.5252585561186087,
+        "kf_cobertura": 0.99,
+        "pf_cobertura": 0.87,
+        "neff_medio": 123.7329977482596,
+        "remuestreos": 157
+      },
+      {
+        "z_rms": 1.1664766869257863,
+        "rmse_diferencia": 0.13897944468886245,
+        "razon_ancho": 0.6386171731702872,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.3516666666666667,
+        "neff_medio": 125.10053371028867,
+        "remuestreos": 163
+      },
+      {
+        "z_rms": 0.8392320056259647,
+        "rmse_diferencia": 0.09848177489200398,
+        "razon_ancho": 0.46092178191456024,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.48833333333333334,
+        "neff_medio": 123.1009386473946,
+        "remuestreos": 172
+      },
+      {
+        "z_rms": 0.3910291011968808,
+        "rmse_diferencia": 0.0456788595835423,
+        "razon_ancho": 0.49395451990734957,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.9066666666666666,
+        "neff_medio": 125.12889130638825,
+        "remuestreos": 155
+      },
+      {
+        "z_rms": 0.23343307944935784,
+        "rmse_diferencia": 0.026253828555214142,
+        "razon_ancho": 0.393028618969246,
+        "kf_cobertura": 0.7166666666666667,
+        "pf_cobertura": 0.0,
+        "neff_medio": 125.42387648806714,
+        "remuestreos": 153
+      }
+    ]
+  },
+  "1000": {
+    "z_rms": 0.5501604876450025,
+    "rmse_diferencia": 0.06617106599813719,
+    "razon_ancho": 0.7655156531137367,
+    "kf_cobertura": 0.9511111111111111,
+    "pf_cobertura": 0.731388888888889,
+    "neff_medio": 621.2855973865989,
+    "remuestreos": 161.5,
+    "trayectorias": [
+      {
+        "z_rms": 0.6568665556761356,
+        "rmse_diferencia": 0.07744550772513907,
+        "razon_ancho": 0.6806983681351574,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.91,
+        "neff_medio": 630.386802719094,
+        "remuestreos": 158
+      },
+      {
+        "z_rms": 0.2779179486279415,
+        "rmse_diferencia": 0.033245132762291824,
+        "razon_ancho": 0.8713546905759402,
+        "kf_cobertura": 0.99,
+        "pf_cobertura": 0.9133333333333333,
+        "neff_medio": 618.6755759760341,
+        "remuestreos": 163
+      },
+      {
+        "z_rms": 0.776266096291099,
+        "rmse_diferencia": 0.09336080444980788,
+        "razon_ancho": 0.8926712117677107,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.895,
+        "neff_medio": 620.5338541834535,
+        "remuestreos": 164
+      },
+      {
+        "z_rms": 0.5496138097128753,
+        "rmse_diferencia": 0.06669742579136599,
+        "razon_ancho": 0.7491719007892799,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.9383333333333334,
+        "neff_medio": 613.7363386946704,
+        "remuestreos": 169
+      },
+      {
+        "z_rms": 0.8242546105329474,
+        "rmse_diferencia": 0.10150779582925828,
+        "razon_ancho": 0.7149812232552074,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.7266666666666667,
+        "neff_medio": 622.3267690980285,
+        "remuestreos": 156
+      },
+      {
+        "z_rms": 0.21604390502901633,
+        "rmse_diferencia": 0.02476972943096007,
+        "razon_ancho": 0.6842165241591249,
+        "kf_cobertura": 0.7166666666666667,
+        "pf_cobertura": 0.005,
+        "neff_medio": 622.0542436483125,
+        "remuestreos": 159
+      }
+    ]
+  },
+  "5000": {
+    "z_rms": 0.21039780079442624,
+    "rmse_diferencia": 0.025309354881738005,
+    "razon_ancho": 0.9330238706090151,
+    "kf_cobertura": 0.9511111111111111,
+    "pf_cobertura": 0.936111111111111,
+    "neff_medio": 3094.475363002906,
+    "remuestreos": 160.83333333333334,
+    "trayectorias": [
+      {
+        "z_rms": 0.10746889628959876,
+        "rmse_diferencia": 0.012663186204556792,
+        "razon_ancho": 0.9024292183954704,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 1.0,
+        "neff_medio": 3125.047664173738,
+        "remuestreos": 157
+      },
+      {
+        "z_rms": 0.13112320133857508,
+        "rmse_diferencia": 0.01538489697213871,
+        "razon_ancho": 0.9806477278319881,
+        "kf_cobertura": 0.99,
+        "pf_cobertura": 0.985,
+        "neff_medio": 3082.141279318775,
+        "remuestreos": 160
+      },
+      {
+        "z_rms": 0.12020179056251053,
+        "rmse_diferencia": 0.014462903549820019,
+        "razon_ancho": 0.9166302240070076,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 1.0,
+        "neff_medio": 3106.3865140032385,
+        "remuestreos": 161
+      },
+      {
+        "z_rms": 0.20550343642434105,
+        "rmse_diferencia": 0.024077932641413995,
+        "razon_ancho": 0.8264352170071753,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 1.0,
+        "neff_medio": 3058.154761897448,
+        "remuestreos": 171
+      },
+      {
+        "z_rms": 0.390243322009132,
+        "rmse_diferencia": 0.04776860250256113,
+        "razon_ancho": 0.9925936681395224,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 1.0,
+        "neff_medio": 3098.516574485199,
+        "remuestreos": 159
+      },
+      {
+        "z_rms": 0.30784615814240013,
+        "rmse_diferencia": 0.037498607419937366,
+        "razon_ancho": 0.9794071682729268,
+        "kf_cobertura": 0.7166666666666667,
+        "pf_cobertura": 0.6316666666666667,
+        "neff_medio": 3096.605384139034,
+        "remuestreos": 157
+      }
+    ]
+  }
+}

@@ -28,7 +28,8 @@ def preparar(semillas):
     return np.array(parametros),np.array(ambientes),puertas,instrumentos,np.array(coefs),np.array(ruidos)
 
 
-def simular(semillas, dt=1., registrar=True, traza=False):
+def simular(semillas, dt=1., registrar=True, traza=False, inicio_falla=14400., fin_falla=21600.):
+    if not 0 <= inicio_falla <= fin_falla <= 43200: raise ValueError('Ventana de falla fuera del horizonte')
     parametros,ambiente,puertas,inst,coef,ruidos=preparar(semillas)
     # Un segundo evento dentro del mismo paso requiere dividir el paso adicionalmente.
     if any(c < math.ceil(b/dt)*dt for eventos in puertas for (_,b),(c,_) in zip(eventos,eventos[1:])):
@@ -70,7 +71,7 @@ def simular(semillas, dt=1., registrar=True, traza=False):
             if traza:
                 estados[:,:,muestra]=x
                 potencias[:,:,muestra]=np.where(on,250.,0.)
-                if 14400 <= t < 21600: potencias[2,:,muestra]=0
+                if inicio_falla <= t < fin_falla: potencias[2,:,muestra]=0
                 puertas_muestra[:,muestra]=(inicio<=t)&(t<fin)
             estable[:,muestra]=(t-ultimo_cierre>=600)&~((inicio<=t)&(t<fin))
             a=np.concatenate((x[:,:,0],x[0:1,:,0]),axis=0); w=np.concatenate((x[:,:,2],x[0:1,:,2]),axis=0)
@@ -97,7 +98,7 @@ def simular(semillas, dt=1., registrar=True, traza=False):
         # Fracción real de apertura en el paso: preserva tiempos continuos de eventos.
         d=np.maximum(0,np.minimum(t+dt,fin)-np.maximum(t,inicio))/dt
         d=np.broadcast_to(d,(3,n))
-        fallo=np.array([[False],[False],[14400<=t<21600]])
+        fallo=np.array([[False],[False],[inicio_falla<=t<fin_falla]])
         q=np.where(on & ~fallo,250.,0.)
         dx=f(x,d,q); pred=x+dt*dx
         umbral=np.where(on,-26.,-24.)

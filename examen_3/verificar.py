@@ -3,7 +3,7 @@ import csv
 from pathlib import Path
 import numpy as np
 from scipy.linalg import expm
-from estimadores import H,Q,P0,X0,discretizar,filtrar,remuestrear
+from estimadores import H,Q,P0,X0,discretizar,filtrar,remuestrear,percentiles
 
 ROOT=Path(__file__).resolve().parent
 
@@ -26,6 +26,8 @@ def main():
     F20,B20=discretizar(0,20.)
     assert np.allclose(F20,F@F,atol=1e-12)
     assert np.allclose(B20,(np.eye(3)+F)@B,atol=1e-12)
+    assert np.array_equal(percentiles(np.array([0.,1.,2.]),np.array([.01,.98,.01])),[1.,1.])
+    assert np.array_equal(percentiles(np.array([2.,0.,1.]),np.array([.2,.2,.6])),[0.,2.])
     rng=np.random.default_rng(1)
     assert np.all(remuestrear(np.array([0.,0.,1.,0.]),rng)==2)
     for caso in ('nominal','puerta_oculta','perdida','falla'):

@@ -23,7 +23,7 @@ def crear(semilla, n=600):
     return filas,np.array(verdad)
 
 
-def main():
+def main(destino=None):
     resultados={};muestras={200:[],1000:[],5000:[]}
     for seed in range(50,56):
         datos,verdad=crear(seed)
@@ -40,7 +40,7 @@ def main():
     for n,filas in muestras.items():
         resultados[str(n)]={k:float(np.mean([x[k] for x in filas])) for k in filas[0]}
         resultados[str(n)]['trayectorias']=filas
-    out=ROOT/'resultados'/'consistencia_gaussiana.json'
+    out=Path(destino) if destino is not None else ROOT/'resultados'/'consistencia_gaussiana.json'
     with out.open('w',encoding='utf-8') as f:json.dump(resultados,f,ensure_ascii=False,indent=2)
     print(json.dumps({k:{a:b for a,b in v.items() if a!='trayectorias'} for k,v in resultados.items()},indent=2),flush=True)
 
