@@ -1,0 +1,14 @@
+Grupos de 2 a 3 personas. Plazo máximo: 9 de diciembre de 2026, 8:00 a. m., hora de Colombia.
+
+ENTREGABLES
+1. Informe PDF de máximo 5 páginas, sin código: metodología, experimentos, resultados y conclusiones, con gráficas y tablas pertinentes. El límite incluye figuras, tablas y referencias.
+2. Un único repositorio de GitHub para ambos exámenes, con ramas examen-2 y examen-3. Incluir enlace a la rama de esta entrega y el identificador del commit entregado. Conservar código, configuración, semillas, datos o generador e instrucciones de ejecución. Todos deben tener contribuciones identificables.
+3. Un video por grupo y examen, máximo 10 minutos: mostrar desarrollo, decisiones, cambios de código, pruebas intermedias, errores, correcciones y resultados. Todos deben aparecer en cámara y participar con su voz real, explicando sus aportes. No se permiten avatares ni voces sintéticas. Subirlo a YouTube desde una cuenta institucional con visibilidad No listado. Incluir enlace en informe y Classroom y comprobar que el docente pueda abrirlo.
+
+Cada integrante entrega el mismo informe y los enlaces del grupo, identificando a sus compañeros. Se permite IA declarada y verificada.
+
+Los enunciados contienen el contexto, diagramas y pasos técnicos. La separata explica el modelo térmico, la gráfica y el Simulador de referencia para el examen 3. Todo es simulado y no requiere laboratorio.
+
+En este examen pueden utilizar su solución del examen 2 o el Simulador de referencia para el examen 3. La referencia permite avanzar aunque su gemelo esté incompleto o presente dificultades; elegirla no tiene penalización. No es obligatorio usar ambos simuladores. Comparen Kalman lineal y partículas sobre las mismas señales del simulador elegido. El ZIP de referencia genera mediciones y una verdad simulada separada para evaluación; no contiene los filtros resueltos.
+
+Rama de entrega: examen-3. Puntaje: 100. Peso E3: 34 %.
