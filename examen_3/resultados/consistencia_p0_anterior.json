@@ -1,0 +1,197 @@
+{
+  "200": {
+    "z_rms": 1.9161568426562507,
+    "rmse_diferencia": 0.8863609922578958,
+    "razon_ancho": 0.14520050713644692,
+    "kf_cobertura": 0.9863888888888889,
+    "pf_cobertura": 0.18888888888888888,
+    "neff_medio": 124.13349811646033,
+    "remuestreos": 164.5,
+    "trayectorias": [
+      {
+        "z_rms": 2.21534458021203,
+        "rmse_diferencia": 0.9613241294282103,
+        "razon_ancho": 0.1262989085652332,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.07833333333333334,
+        "neff_medio": 124.99381636590934,
+        "remuestreos": 156
+      },
+      {
+        "z_rms": 3.0300184141944833,
+        "rmse_diferencia": 1.3245705234278347,
+        "razon_ancho": 0.19917230627439403,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.02666666666666667,
+        "neff_medio": 123.55462868270365,
+        "remuestreos": 175
+      },
+      {
+        "z_rms": 0.6871983205731249,
+        "rmse_diferencia": 0.4061931152147052,
+        "razon_ancho": 0.13959448568484423,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.03166666666666667,
+        "neff_medio": 124.38441187457619,
+        "remuestreos": 168
+      },
+      {
+        "z_rms": 2.2387206552561763,
+        "rmse_diferencia": 1.0917982106432758,
+        "razon_ancho": 0.13967045488503194,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.06333333333333334,
+        "neff_medio": 123.70894026964423,
+        "remuestreos": 172
+      },
+      {
+        "z_rms": 0.5513617916290428,
+        "rmse_diferencia": 0.2604087780537989,
+        "razon_ancho": 0.14688397342633958,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.9333333333333333,
+        "neff_medio": 124.22460067765012,
+        "remuestreos": 158
+      },
+      {
+        "z_rms": 2.7742972940726487,
+        "rmse_diferencia": 1.27387119677955,
+        "razon_ancho": 0.11958291398283834,
+        "kf_cobertura": 0.9183333333333333,
+        "pf_cobertura": 0.0,
+        "neff_medio": 123.93459082827843,
+        "remuestreos": 158
+      }
+    ]
+  },
+  "1000": {
+    "z_rms": 1.2146549551357262,
+    "rmse_diferencia": 0.5511302100638151,
+    "razon_ancho": 0.49990300131393894,
+    "kf_cobertura": 0.9863888888888889,
+    "pf_cobertura": 0.5836111111111112,
+    "neff_medio": 618.4121977249156,
+    "remuestreos": 164.5,
+    "trayectorias": [
+      {
+        "z_rms": 0.6815460197405616,
+        "rmse_diferencia": 0.34880969953247265,
+        "razon_ancho": 0.8693710488960967,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.9983333333333333,
+        "neff_medio": 622.1134870537368,
+        "remuestreos": 158
+      },
+      {
+        "z_rms": 1.772925768982672,
+        "rmse_diferencia": 0.7281386210809556,
+        "razon_ancho": 0.5438907782477171,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.2,
+        "neff_medio": 614.2691430462355,
+        "remuestreos": 171
+      },
+      {
+        "z_rms": 0.6217780065290403,
+        "rmse_diferencia": 0.3447823749078632,
+        "razon_ancho": 0.5547083636610906,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 1.0,
+        "neff_medio": 623.031482923158,
+        "remuestreos": 163
+      },
+      {
+        "z_rms": 1.7965332545144848,
+        "rmse_diferencia": 0.779829498953847,
+        "razon_ancho": 0.4603797579050456,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.24,
+        "neff_medio": 612.1955751278537,
+        "remuestreos": 173
+      },
+      {
+        "z_rms": 0.9202234211883102,
+        "rmse_diferencia": 0.4185233617257006,
+        "razon_ancho": 0.3170874210463135,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.9466666666666667,
+        "neff_medio": 617.6176289045444,
+        "remuestreos": 162
+      },
+      {
+        "z_rms": 1.4949232598592874,
+        "rmse_diferencia": 0.686697704182052,
+        "razon_ancho": 0.2539806381273697,
+        "kf_cobertura": 0.9183333333333333,
+        "pf_cobertura": 0.11666666666666667,
+        "neff_medio": 621.2458692939654,
+        "remuestreos": 160
+      }
+    ]
+  },
+  "5000": {
+    "z_rms": 0.4378134386669934,
+    "rmse_diferencia": 0.20513443694601483,
+    "razon_ancho": 0.7924232112761476,
+    "kf_cobertura": 0.9863888888888889,
+    "pf_cobertura": 0.8949999999999999,
+    "neff_medio": 3088.857305990526,
+    "remuestreos": 165.83333333333334,
+    "trayectorias": [
+      {
+        "z_rms": 0.4042654747985427,
+        "rmse_diferencia": 0.16731593423114569,
+        "razon_ancho": 0.9235444665180346,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 1.0,
+        "neff_medio": 3124.8668569484403,
+        "remuestreos": 160
+      },
+      {
+        "z_rms": 0.2531401862091846,
+        "rmse_diferencia": 0.1150551934510333,
+        "razon_ancho": 0.6388884033074631,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.57,
+        "neff_medio": 3087.6842603987725,
+        "remuestreos": 169
+      },
+      {
+        "z_rms": 0.31295578849444433,
+        "rmse_diferencia": 0.15771163215993578,
+        "razon_ancho": 1.0662903270697879,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 1.0,
+        "neff_medio": 3096.793333879327,
+        "remuestreos": 169
+      },
+      {
+        "z_rms": 0.32495683337128506,
+        "rmse_diferencia": 0.1866154332717821,
+        "razon_ancho": 0.751182633090404,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 1.0,
+        "neff_medio": 3053.3205305867905,
+        "remuestreos": 173
+      },
+      {
+        "z_rms": 1.1049090871462124,
+        "rmse_diferencia": 0.5022027591259253,
+        "razon_ancho": 0.6872254824023888,
+        "kf_cobertura": 1.0,
+        "pf_cobertura": 0.86,
+        "neff_medio": 3079.82713626339,
+        "remuestreos": 164
+      },
+      {
+        "z_rms": 0.2266532619822913,
+        "rmse_diferencia": 0.10190566943626686,
+        "razon_ancho": 0.6874079552688064,
+        "kf_cobertura": 0.9183333333333333,
+        "pf_cobertura": 0.94,
+        "neff_medio": 3090.6517178664367,
+        "remuestreos": 160
+      }
+    ]
+  }
+}

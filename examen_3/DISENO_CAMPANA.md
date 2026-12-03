@@ -1,0 +1,9 @@
+# Configuración E3 fijada antes de prueba
+
+- Gemelo propio, muestras cada 10 s, entrada qc y puerta retenidas entre muestras. Las semillas de desarrollo son 101–105 y las de prueba 201–205. No se usa prueba para ajustar.
+- Se mantiene Q=diag(0,05²; 0,005²; 0,01²) °C² por paso de 10 s y R=diag(0,153²; 0,353²; 0,266²) °C². Son aproximaciones; los errores reales son temporalmente correlacionados y la puerta puede estar oculta.
+- P0 previo era diag(1,1,1) °C². Se fija P0=diag(0,01;0,01;0,01) °C²: la separata fija el estado inicial exactamente; se usa desviación 0,1 °C como margen conservador, no como dato observado adicional. Esto se decidió con el enunciado y desarrollo semilla 101, sin mirar prueba. Se conserva el valor anterior en `P0_ANTERIOR` y evidencia `diagnostico_p0.log`.
+- La prueba gaussiana independiente muestra convergencia parcial al aumentar N, pero los PF de 200 y 1000 no cumplen una prueba de calibración de intervalos; la campaña debe considerarse exploratoria si esto persiste. No se recortan ni inflan intervalos para ocultarlo.
+- Comparar KF, PF 200 y PF 1000 sobre exactamente el mismo archivo observable; incluir lectura individual RTD como aproximación ingenua de Tp, sin intervalo de incertidumbre de Tp.
+- Intervalos KF: media ±1,96 desviaciones; PF: percentiles ponderados antes de remuestrear. Operación estable: puerta cerrada por al menos 600 s, determinada posteriormente con eventos verdaderos exclusivamente para evaluación.
+- Alarmas: dentro si intervalo completo está en [-50,-15], fuera confirmado si intervalo completo está por encima o por debajo, indeterminado si cruza un límite. Falsa alarma = fuera confirmado con verdad dentro. Omisión = dentro con verdad fuera; indeterminados se cuentan aparte. Demora por episodio real: tiempo desde inicio hasta primer fuera confirmado del lado correcto; episodios sin detección se marcan censurados. Sin excursiones verdaderas, tasas de omisión y demora no son estimables.

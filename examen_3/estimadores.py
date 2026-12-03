@@ -2,6 +2,7 @@
 import argparse
 import csv
 import math
+import time
 from functools import lru_cache
 from pathlib import Path
 
@@ -9,7 +10,7 @@ import numpy as np
 from scipy.linalg import expm
 from scipy.special import logsumexp
 
-X0=np.array([-25.,-25.,-20.45]); P0=np.diag([1.,1.,1.])
+X0=np.array([-25.,-25.,-20.45]); P0_ANTERIOR=np.diag([1.,1.,1.]); P0=np.diag([.01,.01,.01])
 Q=np.diag(np.array([.05,.005,.01])**2)
 R=np.diag(np.array([.153,.353,.266])**2)
 H=np.array([[1.,0,0],[1.,0,0],[0,0,1.]])
@@ -37,24 +38,31 @@ def remuestrear(pesos,rng):
     return np.searchsorted(acumulado,pos,side='right')
 
 
-def filtrar(mediciones,n=200,semilla=900101):
+def filtrar(mediciones,n=200,semilla=900101,tiempos=None):
     if n<2: raise ValueError('Se requieren al menos dos partículas')
     rng=np.random.default_rng(semilla);x=X0.copy();P=P0.copy()
     particulas=rng.multivariate_normal(X0,P0,n);pesos=np.full(n,1/n);salida=[]
     for k,fila in enumerate(mediciones):
+        t0=time.perf_counter_ns()
         if k:
             anterior=mediciones[k-1]; dt=float(fila['t_s'])-float(anterior['t_s'])
             if dt != 10: raise ValueError('Se esperan muestras cada 10 s')
             puerta=int(anterior['puerta_conocida']) if anterior['puerta_conocida']!='' else 0
             F,B=discretizar(puerta,dt);u=np.array([float(anterior['q_frio_W']),float(anterior['T_amb_C'])])
             x=F@x+B@u;P=F@P@F.T+Q
+            if tiempos is not None: tiempos['kf_ns']+=time.perf_counter_ns()-t0
+            t0=time.perf_counter_ns()
             particulas=particulas@F.T+B@u+rng.multivariate_normal(np.zeros(3),Q,n)
+            if tiempos is not None: tiempos['pf_ns']+=time.perf_counter_ns()-t0
         z=np.array([float(fila[c]) if fila[c]!='' else np.nan for c in ('T_RTD_C','T_NTC_C','T_pared_C')])
         disponibles=np.isfinite(z);innov=np.full(3,np.nan);remuestreo=False
+        t0=time.perf_counter_ns()
         if disponibles.any():
             h=H[disponibles];r=R[np.ix_(disponibles,disponibles)];e=z[disponibles]-h@x;innov[disponibles]=e
             S=h@P@h.T+r;K=np.linalg.solve(S,h@P).T
             x=x+K@e; I=np.eye(3)-K@h;P=I@P@I.T+K@r@K.T;P=(P+P.T)/2
+            if tiempos is not None: tiempos['kf_ns']+=time.perf_counter_ns()-t0
+            t0=time.perf_counter_ns()
             error=z[disponibles]-particulas@h.T
             logprev=np.full(n,-np.inf); np.log(pesos,out=logprev,where=pesos>0)
             logw=logprev-.5*np.sum(error**2/np.diag(r),axis=1)
@@ -66,6 +74,7 @@ def filtrar(mediciones,n=200,semilla=900101):
         suma=pesos.sum()
         if disponibles.any() and neff<n/2:
             particulas=particulas[remuestrear(pesos,rng)];pesos.fill(1/n);remuestreo=True
+        if tiempos is not None: tiempos['pf_ns']+=time.perf_counter_ns()-t0
         salida.append([float(fila['t_s']),int(disponibles.sum()),*x,*P[np.triu_indices(3)],*innov,
                        *media,bajo,alto,neff,suma,int(remuestreo)])
     return np.asarray(salida)

@@ -1,0 +1,35 @@
+Consistencia: trayectoria 50
+Consistencia: trayectoria 51
+Consistencia: trayectoria 52
+Consistencia: trayectoria 53
+Consistencia: trayectoria 54
+Consistencia: trayectoria 55
+{
+  "200": {
+    "z_rms": 0.6078249647825293,
+    "rmse_diferencia": 0.07166453056794157,
+    "razon_ancho": 0.49695912601856435,
+    "kf_cobertura": 0.9511111111111111,
+    "pf_cobertura": 0.5908333333333333,
+    "neff_medio": 124.64925382171987,
+    "remuestreos": 159.16666666666666
+  },
+  "1000": {
+    "z_rms": 0.5501604876450025,
+    "rmse_diferencia": 0.06617106599813719,
+    "razon_ancho": 0.7656018495089721,
+    "kf_cobertura": 0.9511111111111111,
+    "pf_cobertura": 0.7330555555555556,
+    "neff_medio": 621.2855973865989,
+    "remuestreos": 161.5
+  },
+  "5000": {
+    "z_rms": 0.21039780079442624,
+    "rmse_diferencia": 0.025309354881738005,
+    "razon_ancho": 0.9330205167839659,
+    "kf_cobertura": 0.9511111111111111,
+    "pf_cobertura": 0.936111111111111,
+    "neff_medio": 3094.475363002906,
+    "remuestreos": 160.83333333333334
+  }
+}
