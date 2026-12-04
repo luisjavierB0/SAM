@@ -1,5 +1,7 @@
 # E3: primera implementación funcional
 
+**Investigación avanzada:** se compararon cuatro remuestreos y tres umbrales ESS, y se evaluó una puerta probabilística con semillas independientes. La configuración oficial sigue siendo la original; los candidatos quedan como experimentos por sus deterioros en PF1000 o el control gaussiano. Ver `RESUMEN_REMUESTREO_AVANZADO.md`, `PROTOCOLO_REMUESTREO_AVANZADO.md` y `resultados/remuestreo_avanzado/`. Las coberturas permanecen limitadas y 3201–3205 ya no son ciegas.
+
 **Estado actualizado:** el PF bootstrap y el KF originales se conservan tras la auditoría de convergencia. El ordenamiento por Tp se investigó y no se adoptó; la selección se congeló en `a454640` antes de la prueba independiente 2201–2205. Los resultados, comandos, limitaciones y configuración están en `RESUMEN_CONVERGENCIA_PF.md` y `resultados/convergencia_pf/`. La meta de ancho estable se cumple en la campaña, pero los intervalos presentan subcobertura. Los apartados históricos que aparecen abajo conservan su contexto y no reemplazan este estado.
 
 **Actualización de campaña:** la configuración actual y sus límites se documentan en `DISENO_CAMPANA.md` y el resumen final de la campaña. Los resultados de la tabla histórica al final de este archivo corresponden al P0 anterior, no a la configuración actual.
