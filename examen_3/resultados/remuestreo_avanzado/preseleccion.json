@@ -1,0 +1,238 @@
+{
+  "ranking": [
+    {
+      "metodo": "estratificado",
+      "umbral": 0.5,
+      "score": 3.7042221257848893,
+      "cumple": false,
+      "condiciones": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "metodo": "estratificado",
+      "umbral": 0.75,
+      "score": 3.9771330101886315,
+      "cumple": false,
+      "condiciones": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "metodo": "residual_estratificado",
+      "umbral": 0.5,
+      "score": 3.9965527017898883,
+      "cumple": false,
+      "condiciones": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "metodo": "residual_estratificado",
+      "umbral": 0.25,
+      "score": 4.045373547635239,
+      "cumple": false,
+      "condiciones": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "metodo": "sistematico",
+      "umbral": 0.75,
+      "score": 4.060689702742943,
+      "cumple": false,
+      "condiciones": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "metodo": "sistematico",
+      "umbral": 0.25,
+      "score": 4.072441578197985,
+      "cumple": false,
+      "condiciones": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "metodo": "residual_estratificado",
+      "umbral": 0.75,
+      "score": 4.1087537892598505,
+      "cumple": false,
+      "condiciones": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "metodo": "residual",
+      "umbral": 0.75,
+      "score": 4.168783531983687,
+      "cumple": false,
+      "condiciones": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "metodo": "residual",
+      "umbral": 0.5,
+      "score": 4.188497442691066,
+      "cumple": false,
+      "condiciones": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "metodo": "estratificado",
+      "umbral": 0.25,
+      "score": 4.270015451813991,
+      "cumple": false,
+      "condiciones": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "metodo": "residual",
+      "umbral": 0.25,
+      "score": 4.400947539386973,
+      "cumple": false,
+      "condiciones": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ]
+    }
+  ],
+  "preseleccion": [
+    {
+      "metodo": "estratificado",
+      "umbral": 0.5,
+      "score": 3.7042221257848893,
+      "cumple": false,
+      "condiciones": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "metodo": "estratificado",
+      "umbral": 0.75,
+      "score": 3.9771330101886315,
+      "cumple": false,
+      "condiciones": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    }
+  ],
+  "hay_candidato_elegible": false,
+  "criterio": "previamente escrito en PROTOCOLO_REMUESTREO_AVANZADO.md",
+  "semillas": [
+    3101,
+    3102,
+    3103,
+    3104,
+    3105,
+    3106,
+    3107,
+    3108,
+    3109,
+    3110,
+    3111,
+    3112,
+    3113,
+    3114,
+    3115,
+    3116,
+    3117,
+    3118,
+    3119,
+    3120
+  ]
+}

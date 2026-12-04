@@ -1,0 +1,179 @@
+{
+  "fecha_utc": "2026-12-04T00:12:30.642324+00:00",
+  "baseline_git": "064404b",
+  "semillas_dev_gauss": [
+    3101,
+    3102,
+    3103,
+    3104,
+    3105,
+    3106,
+    3107,
+    3108,
+    3109,
+    3110,
+    3111,
+    3112,
+    3113,
+    3114,
+    3115,
+    3116,
+    3117,
+    3118,
+    3119,
+    3120
+  ],
+  "semillas_dev_gemelo": [
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "semillas_independientes_pendientes": [
+    3201,
+    3202,
+    3203,
+    3204,
+    3205
+  ],
+  "configuracion_oficial": "sistematico_ess_0.5_modo_original",
+  "pf_candidato": {
+    "metodo": "estratificado",
+    "umbral": 0.75
+  },
+  "pf_elegible_adopcion": false,
+  "puerta_prob_kf_criterios": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "puerta_prob_kf_elegible": true,
+  "puerta_prob_pf_criterios": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+  ],
+  "puerta_prob_elegible_conjunta": false,
+  "informacion": "PF estratificado y puerta probabilistica se evaluan solo como exploratorios no elegibles para adopcion conjunta; baseline congelado",
+  "resumen_desarrollo": {
+    "KF_puerta_oculta": {
+      "original": {
+        "rmse": 0.42257227504523803,
+        "cobertura": 0.5993982874334645,
+        "nis": 4.610584828860759
+      },
+      "probabilistico": {
+        "rmse": 0.1246064518219169,
+        "cobertura": 0.8710020828511919,
+        "nis": 2.8754774676790857
+      }
+    },
+    "KF_perdida": {
+      "original": {
+        "rmse": 0.4217080256611883,
+        "cobertura": 0.5993057162693821,
+        "nis": 4.636199389212215
+      },
+      "probabilistico": {
+        "rmse": 0.12395768973928918,
+        "cobertura": 0.8802591992594306,
+        "nis": 2.876797005007681
+      }
+    },
+    "KF_falla": {
+      "original": {
+        "rmse": 0.4158341527829193,
+        "cobertura": 0.560888683175191,
+        "nis": 4.575001678748485
+      },
+      "probabilistico": {
+        "rmse": 0.14170376398965454,
+        "cobertura": 0.8685026614209674,
+        "nis": 2.8567495137440218
+      }
+    },
+    "PF200_puerta_oculta": {
+      "original": {
+        "rmse": 0.12847710975268095,
+        "cobertura": 0.5074341677301649
+      },
+      "probabilistico": {
+        "rmse": 0.10596417282773488,
+        "cobertura": 0.5002110118391812
+      }
+    },
+    "PF200_perdida": {
+      "original": {
+        "rmse": 0.13310641648064037,
+        "cobertura": 0.4884075712337082
+      },
+      "probabilistico": {
+        "rmse": 0.11096144262413879,
+        "cobertura": 0.48814010819381115
+      }
+    },
+    "PF200_falla": {
+      "original": {
+        "rmse": 0.2157504559639582,
+        "cobertura": 0.3220224162352034
+      },
+      "probabilistico": {
+        "rmse": 0.14252275124994532,
+        "cobertura": 0.45015117170383767
+      }
+    },
+    "PF1000_puerta_oculta": {
+      "original": {
+        "rmse": 0.09392748458835838,
+        "cobertura": 0.8380190986120877
+      },
+      "probabilistico": {
+        "rmse": 0.1346216891725893,
+        "cobertura": 0.6502404871018082
+      }
+    },
+    "PF1000_perdida": {
+      "original": {
+        "rmse": 0.10677330050076839,
+        "cobertura": 0.7277856076166833
+      },
+      "probabilistico": {
+        "rmse": 0.12180535435867619,
+        "cobertura": 0.695353034992517
+      }
+    },
+    "PF1000_falla": {
+      "original": {
+        "rmse": 0.16798236202641412,
+        "cobertura": 0.640195336037897
+      },
+      "probabilistico": {
+        "rmse": 0.11623816361531067,
+        "cobertura": 0.7248952314243391
+      }
+    }
+  },
+  "sha256": {
+    "estimadores.py": "af7d3f9243217678c333880edf8351d511efbbfe2ffe315bda08651ee8281236",
+    "estudio_remuestreo.py": "bce091467b26e2e1fb55e57c18b31ba53bceaa231fc643821e7f2f65add8926a",
+    "gauss_remuestreo_avanzado.py": "1a83cc2e346df5b6096de4f1bbe60e17716618a3ad75518a65c9453b6cd2f6fd",
+    "evaluar_remuestreo_gemelo.py": "73f02b239a4d1d0c8ed085fdc7b234c683b71d6d6bb17a1f4590eabef5033420",
+    "puerta_probabilistica_experimental.py": "4c63edd3566fb5a707c7aa7dc243f6d11748c33564ea41404caacb20e47d2b46",
+    "evaluar_puerta_probabilistica.py": "2f5761ce701112ff41555a173cdf9460499bdab37fcff04963bb25ce2a413948",
+    "evaluar_puerta_prob_pf.py": "4812e7009a31e3ea4e07e0d1a7a80c3371e75c5b0e0ddcfdf9958b841858fdb9",
+    "PROTOCOLO_REMUESTREO_AVANZADO.md": "31de85a2cc94a0ec6c45507913acee6a706a19fe49c46cd1b10c7e21aa69cc95"
+  }
+}

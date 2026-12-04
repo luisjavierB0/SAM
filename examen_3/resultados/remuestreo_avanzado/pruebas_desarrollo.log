@@ -1,0 +1,9 @@
+verificar_remuestreo_avanzado.py codigo=0
+sistematico esperanza de descendientes, casos extremos y pesos previos: aprobados
+estratificado esperanza de descendientes, casos extremos y pesos previos: aprobados
+residual esperanza de descendientes, casos extremos y pesos previos: aprobados
+residual_estratificado esperanza de descendientes, casos extremos y pesos previos: aprobados
+
+verificar_puerta_probabilistica.py codigo=0
+Extremos fisicos, prefijos causales, aislamiento de verdad y perdida: aprobados
+
