@@ -1,0 +1,18 @@
+verificar.py codigo=0
+Observabilidad nominal: rango 3, singulares: [2.40557889 1.72680385 0.00999204]
+nominal autovalor m�nimo P: 0.0024176971057783972 remuestreos: 1153
+perdida autovalor m�nimo P: 0.0024177192707323524 remuestreos: 1288
+Aislamiento de verdad, canales parciales, p�rdida completa, pesos y Joseph: aprobados
+
+verificar_ab.py codigo=0
+A/B: columnas observables, puerta oculta, aislamiento de verdad y 10 escenarios verificados
+Reproducci�n de ambos PF, estabilidad conservadora, 120 registros y 24 agregados: aprobados
+
+verificar_optimizacion.py codigo=0
+Inicializaci�n, propagaci�n, Q por paso, verosimilitud, pesos, cuantiles y resampling: aprobados
+La telemetr�a no cambia resultados; puerta conocida conserva el modelo y la puerta oculta no consulta verdad
+
+validar_comparacion_controlada.py codigo=0
+Emparejamiento de ruido, sesgo fijo, entrada, mascara y puertas: aprobado
+720 filas unicas, semillas, limites, igualdad nominal y huella del estimador: aprobados
+

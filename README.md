@@ -1,3 +1,11 @@
+# SAM 2026-2: índice de cierre E2/E3
+
+Los documentos de cierre son [CIERRE_TECNICO_E2_E3.md](CIERRE_TECNICO_E2_E3.md), [MATRIZ_CUMPLIMIENTO_E2_E3.md](MATRIZ_CUMPLIMIENTO_E2_E3.md), [RESULTADOS_DEFINITIVOS.md](RESULTADOS_DEFINITIVOS.md) y [REPRODUCIBILIDAD.md](REPRODUCIBILIDAD.md). Las síntesis para informes y evidencia de sustentación están en `PREPARACION_INFORME_E2.md`, `PREPARACION_INFORME_E3.md` y `EVIDENCIAS_SUSTENTACION.md`.
+
+Rama `examen-2`: gemelo y campaña instrumentada; rama `examen-3`: estimadores y evaluación. Resultados simulados, sin validación física. El predictivo robusto E3 es una ampliación externa de la posterior, no una posterior distinta; PF-200 mantiene subcobertura y hay variabilidad. La auditoría de límites de archivo del manifiesto histórico y verificación en clon están en el índice de reproducibilidad. Las secciones siguientes son la bitácora histórica: sus menciones a funcionalidades «pendientes» reflejan el momento en que se escribieron, no el cierre actual.
+
+---
+
 # Primer desarrollo: congelador nominal
 
 Los originales de `EXAMEN 2` y `EXAMEN 3` son copias de los documentos suministrados. Resultados simulados, no mediciones experimentales.

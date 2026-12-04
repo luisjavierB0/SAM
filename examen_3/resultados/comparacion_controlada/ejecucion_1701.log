@@ -1,0 +1,25 @@
+1701 nominal A_referencia
+1701 nominal B_fijo_puerta
+1701 nominal B_fijo_modo_oficial
+1701 nominal C_sesgos
+1701 nominal E_parametros
+1701 nominal D_completo
+1701 puerta_oculta A_referencia
+1701 puerta_oculta B_fijo_puerta
+1701 puerta_oculta B_fijo_modo_oficial
+1701 puerta_oculta C_sesgos
+1701 puerta_oculta E_parametros
+1701 puerta_oculta D_completo
+1701 perdida A_referencia
+1701 perdida B_fijo_puerta
+1701 perdida B_fijo_modo_oficial
+1701 perdida C_sesgos
+1701 perdida E_parametros
+1701 perdida D_completo
+1701 falla A_referencia
+1701 falla B_fijo_puerta
+1701 falla B_fijo_modo_oficial
+1701 falla C_sesgos
+1701 falla E_parametros
+1701 falla D_completo
+Comparacion completa 144 filas; estimadores intactos

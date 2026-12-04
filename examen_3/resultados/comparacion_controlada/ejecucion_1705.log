@@ -1,0 +1,25 @@
+1705 nominal A_referencia
+1705 nominal B_fijo_puerta
+1705 nominal B_fijo_modo_oficial
+1705 nominal C_sesgos
+1705 nominal E_parametros
+1705 nominal D_completo
+1705 puerta_oculta A_referencia
+1705 puerta_oculta B_fijo_puerta
+1705 puerta_oculta B_fijo_modo_oficial
+1705 puerta_oculta C_sesgos
+1705 puerta_oculta E_parametros
+1705 puerta_oculta D_completo
+1705 perdida A_referencia
+1705 perdida B_fijo_puerta
+1705 perdida B_fijo_modo_oficial
+1705 perdida C_sesgos
+1705 perdida E_parametros
+1705 perdida D_completo
+1705 falla A_referencia
+1705 falla B_fijo_puerta
+1705 falla B_fijo_modo_oficial
+1705 falla C_sesgos
+1705 falla E_parametros
+1705 falla D_completo
+Comparacion completa 144 filas; estimadores intactos

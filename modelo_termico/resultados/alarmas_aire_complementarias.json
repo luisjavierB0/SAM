@@ -1,0 +1,80 @@
+[
+  {
+    "escenario": "cerrada",
+    "canal": "RTD",
+    "muestras": 4321,
+    "aire_real_fuera": 0,
+    "dentro": 4321,
+    "fuera_confirmado": 0,
+    "indeterminado": 0,
+    "falsas_confirmaciones": 0,
+    "omisiones": 0,
+    "tasa_omisiones": null,
+    "demora_s": null
+  },
+  {
+    "escenario": "cerrada",
+    "canal": "NTC",
+    "muestras": 4321,
+    "aire_real_fuera": 0,
+    "dentro": 4321,
+    "fuera_confirmado": 0,
+    "indeterminado": 0,
+    "falsas_confirmaciones": 0,
+    "omisiones": 0,
+    "tasa_omisiones": null,
+    "demora_s": null
+  },
+  {
+    "escenario": "manual",
+    "canal": "RTD",
+    "muestras": 4321,
+    "aire_real_fuera": 0,
+    "dentro": 4321,
+    "fuera_confirmado": 0,
+    "indeterminado": 0,
+    "falsas_confirmaciones": 0,
+    "omisiones": 0,
+    "tasa_omisiones": null,
+    "demora_s": null
+  },
+  {
+    "escenario": "manual",
+    "canal": "NTC",
+    "muestras": 4321,
+    "aire_real_fuera": 0,
+    "dentro": 4321,
+    "fuera_confirmado": 0,
+    "indeterminado": 0,
+    "falsas_confirmaciones": 0,
+    "omisiones": 0,
+    "tasa_omisiones": null,
+    "demora_s": null
+  },
+  {
+    "escenario": "aleatoria",
+    "canal": "RTD",
+    "muestras": 4321,
+    "aire_real_fuera": 0,
+    "dentro": 4321,
+    "fuera_confirmado": 0,
+    "indeterminado": 0,
+    "falsas_confirmaciones": 0,
+    "omisiones": 0,
+    "tasa_omisiones": null,
+    "demora_s": null
+  },
+  {
+    "escenario": "aleatoria",
+    "canal": "NTC",
+    "muestras": 4321,
+    "aire_real_fuera": 0,
+    "dentro": 4321,
+    "fuera_confirmado": 0,
+    "indeterminado": 0,
+    "falsas_confirmaciones": 0,
+    "omisiones": 0,
+    "tasa_omisiones": null,
+    "demora_s": null
+  }
+]

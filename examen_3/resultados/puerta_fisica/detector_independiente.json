@@ -1,0 +1,390 @@
+[
+  {
+    "eventos": 7,
+    "omitidos": 0,
+    "demoras_s": [
+      3.266105648096527,
+      4.837239268972553,
+      2.0759734109851706,
+      2.137055864855938,
+      4.134374902947457,
+      3.180295509919233,
+      2.079848371737171
+    ],
+    "fp_eventos": 0,
+    "tp_muestras": 39,
+    "fn_muestras": 0,
+    "fp_muestras": 0,
+    "tn_muestras": 4282,
+    "seed": 601,
+    "escenario": "nominal"
+  },
+  {
+    "eventos": 7,
+    "omitidos": 0,
+    "demoras_s": [
+      13.266105648096527,
+      14.837239268972553,
+      12.07597341098517,
+      12.137055864855938,
+      4.134374902947457,
+      3.180295509919233,
+      12.079848371737171
+    ],
+    "fp_eventos": 9,
+    "tp_muestras": 34,
+    "fn_muestras": 5,
+    "fp_muestras": 14,
+    "tn_muestras": 4268,
+    "seed": 601,
+    "escenario": "puerta_oculta"
+  },
+  {
+    "eventos": 7,
+    "omitidos": 0,
+    "demoras_s": [
+      13.266105648096527,
+      14.837239268972553,
+      12.07597341098517,
+      12.137055864855938,
+      4.134374902947457,
+      3.180295509919233,
+      12.079848371737171
+    ],
+    "fp_eventos": 9,
+    "tp_muestras": 34,
+    "fn_muestras": 5,
+    "fp_muestras": 14,
+    "tn_muestras": 4268,
+    "seed": 601,
+    "escenario": "perdida"
+  },
+  {
+    "eventos": 7,
+    "omitidos": 0,
+    "demoras_s": [
+      13.266105648096527,
+      14.837239268972553,
+      12.07597341098517,
+      12.137055864855938,
+      14.134374902947457,
+      3.180295509919233,
+      12.079848371737171
+    ],
+    "fp_eventos": 10,
+    "tp_muestras": 33,
+    "fn_muestras": 6,
+    "fp_muestras": 15,
+    "tn_muestras": 4267,
+    "seed": 601,
+    "escenario": "falla"
+  },
+  {
+    "eventos": 8,
+    "omitidos": 0,
+    "demoras_s": [
+      4.030760112567343,
+      3.2305270465049034,
+      1.4145064646691026,
+      7.492419360918575,
+      0.8979520198627142,
+      3.3699586569564417,
+      1.3414705049945042,
+      1.482757942416356
+    ],
+    "fp_eventos": 0,
+    "tp_muestras": 30,
+    "fn_muestras": 0,
+    "fp_muestras": 0,
+    "tn_muestras": 4291,
+    "seed": 602,
+    "escenario": "nominal"
+  },
+  {
+    "eventos": 8,
+    "omitidos": 0,
+    "demoras_s": [
+      14.030760112567343,
+      13.230527046504903,
+      11.414506464669103,
+      7.492419360918575,
+      10.897952019862714,
+      13.369958656956442,
+      11.341470504994504,
+      11.482757942416356
+    ],
+    "fp_eventos": 5,
+    "tp_muestras": 23,
+    "fn_muestras": 7,
+    "fp_muestras": 12,
+    "tn_muestras": 4279,
+    "seed": 602,
+    "escenario": "puerta_oculta"
+  },
+  {
+    "eventos": 8,
+    "omitidos": 0,
+    "demoras_s": [
+      14.030760112567343,
+      13.230527046504903,
+      11.414506464669103,
+      7.492419360918575,
+      10.897952019862714,
+      13.369958656956442,
+      11.341470504994504,
+      11.482757942416356
+    ],
+    "fp_eventos": 5,
+    "tp_muestras": 23,
+    "fn_muestras": 7,
+    "fp_muestras": 12,
+    "tn_muestras": 4279,
+    "seed": 602,
+    "escenario": "perdida"
+  },
+  {
+    "eventos": 8,
+    "omitidos": 0,
+    "demoras_s": [
+      14.030760112567343,
+      13.230527046504903,
+      11.414506464669103,
+      7.492419360918575,
+      10.897952019862714,
+      13.369958656956442,
+      11.341470504994504,
+      11.482757942416356
+    ],
+    "fp_eventos": 6,
+    "tp_muestras": 23,
+    "fn_muestras": 7,
+    "fp_muestras": 13,
+    "tn_muestras": 4278,
+    "seed": 602,
+    "escenario": "falla"
+  },
+  {
+    "eventos": 3,
+    "omitidos": 0,
+    "demoras_s": [
+      5.865995582607866,
+      1.1501765973953297,
+      3.415563032584032
+    ],
+    "fp_eventos": 0,
+    "tp_muestras": 16,
+    "fn_muestras": 0,
+    "fp_muestras": 0,
+    "tn_muestras": 4305,
+    "seed": 603,
+    "escenario": "nominal"
+  },
+  {
+    "eventos": 3,
+    "omitidos": 0,
+    "demoras_s": [
+      5.865995582607866,
+      11.15017659739533,
+      3.415563032584032
+    ],
+    "fp_eventos": 13,
+    "tp_muestras": 15,
+    "fn_muestras": 1,
+    "fp_muestras": 14,
+    "tn_muestras": 4291,
+    "seed": 603,
+    "escenario": "puerta_oculta"
+  },
+  {
+    "eventos": 3,
+    "omitidos": 0,
+    "demoras_s": [
+      5.865995582607866,
+      11.15017659739533,
+      3.415563032584032
+    ],
+    "fp_eventos": 13,
+    "tp_muestras": 15,
+    "fn_muestras": 1,
+    "fp_muestras": 14,
+    "tn_muestras": 4291,
+    "seed": 603,
+    "escenario": "perdida"
+  },
+  {
+    "eventos": 3,
+    "omitidos": 0,
+    "demoras_s": [
+      5.865995582607866,
+      11.15017659739533,
+      3.415563032584032
+    ],
+    "fp_eventos": 10,
+    "tp_muestras": 15,
+    "fn_muestras": 1,
+    "fp_muestras": 11,
+    "tn_muestras": 4294,
+    "seed": 603,
+    "escenario": "falla"
+  },
+  {
+    "eventos": 6,
+    "omitidos": 0,
+    "demoras_s": [
+      9.580297634996896,
+      9.47880500654719,
+      7.680155587289846,
+      2.1017306733410805,
+      7.218673096762359,
+      8.615669804399658
+    ],
+    "fp_eventos": 0,
+    "tp_muestras": 24,
+    "fn_muestras": 0,
+    "fp_muestras": 0,
+    "tn_muestras": 4297,
+    "seed": 604,
+    "escenario": "nominal"
+  },
+  {
+    "eventos": 6,
+    "omitidos": 0,
+    "demoras_s": [
+      9.580297634996896,
+      9.47880500654719,
+      7.680155587289846,
+      12.10173067334108,
+      7.218673096762359,
+      8.615669804399658
+    ],
+    "fp_eventos": 12,
+    "tp_muestras": 23,
+    "fn_muestras": 1,
+    "fp_muestras": 18,
+    "tn_muestras": 4279,
+    "seed": 604,
+    "escenario": "puerta_oculta"
+  },
+  {
+    "eventos": 6,
+    "omitidos": 0,
+    "demoras_s": [
+      9.580297634996896,
+      9.47880500654719,
+      7.680155587289846,
+      12.10173067334108,
+      7.218673096762359,
+      8.615669804399658
+    ],
+    "fp_eventos": 12,
+    "tp_muestras": 23,
+    "fn_muestras": 1,
+    "fp_muestras": 18,
+    "tn_muestras": 4279,
+    "seed": 604,
+    "escenario": "perdida"
+  },
+  {
+    "eventos": 6,
+    "omitidos": 0,
+    "demoras_s": [
+      9.580297634996896,
+      9.47880500654719,
+      7.680155587289846,
+      12.10173067334108,
+      7.218673096762359,
+      8.615669804399658
+    ],
+    "fp_eventos": 6,
+    "tp_muestras": 23,
+    "fn_muestras": 1,
+    "fp_muestras": 12,
+    "tn_muestras": 4285,
+    "seed": 604,
+    "escenario": "falla"
+  },
+  {
+    "eventos": 8,
+    "omitidos": 0,
+    "demoras_s": [
+      1.2277354553625628,
+      8.45840422368201,
+      7.876637956716877,
+      6.417600507145835,
+      8.371006650198979,
+      0.37073209810478147,
+      2.3388589007226983,
+      5.3676691389409825
+    ],
+    "fp_eventos": 0,
+    "tp_muestras": 32,
+    "fn_muestras": 0,
+    "fp_muestras": 0,
+    "tn_muestras": 4289,
+    "seed": 605,
+    "escenario": "nominal"
+  },
+  {
+    "eventos": 8,
+    "omitidos": 0,
+    "demoras_s": [
+      11.227735455362563,
+      8.45840422368201,
+      7.876637956716877,
+      6.417600507145835,
+      8.371006650198979,
+      10.370732098104781,
+      12.338858900722698,
+      15.367669138940983
+    ],
+    "fp_eventos": 12,
+    "tp_muestras": 28,
+    "fn_muestras": 4,
+    "fp_muestras": 20,
+    "tn_muestras": 4269,
+    "seed": 605,
+    "escenario": "puerta_oculta"
+  },
+  {
+    "eventos": 8,
+    "omitidos": 0,
+    "demoras_s": [
+      11.227735455362563,
+      8.45840422368201,
+      7.876637956716877,
+      6.417600507145835,
+      8.371006650198979,
+      10.370732098104781,
+      12.338858900722698,
+      15.367669138940983
+    ],
+    "fp_eventos": 12,
+    "tp_muestras": 28,
+    "fn_muestras": 4,
+    "fp_muestras": 20,
+    "tn_muestras": 4269,
+    "seed": 605,
+    "escenario": "perdida"
+  },
+  {
+    "eventos": 8,
+    "omitidos": 0,
+    "demoras_s": [
+      11.227735455362563,
+      8.45840422368201,
+      7.876637956716877,
+      6.417600507145835,
+      8.371006650198979,
+      10.370732098104781,
+      12.338858900722698,
+      15.367669138940983
+    ],
+    "fp_eventos": 7,
+    "tp_muestras": 28,
+    "fn_muestras": 4,
+    "fp_muestras": 15,
+    "tn_muestras": 4274,
+    "seed": 605,
+    "escenario": "falla"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "semillas": [
+    1701,
+    1702,
+    1703,
+    1704,
+    1705
+  ],
+  "P0": [
+    [
+      0.01,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.01,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.01
+    ]
+  ],
+  "Q": [
+    [
+      0.0025000000000000005,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      2.5e-05,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0001
+    ]
+  ],
+  "R": [
+    [
+      0.023409,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.12460899999999998,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.07075600000000001
+    ]
+  ],
+  "hash_estimadores": "af7d3f9243217678c333880edf8351d511efbbfe2ffe315bda08651ee8281236",
+  "condiciones": [
+    "A_referencia",
+    "B_fijo_puerta",
+    "B_fijo_modo_oficial",
+    "C_sesgos",
+    "E_parametros",
+    "D_completo"
+  ],
+  "referencia_puerta": "nominal conocida, demas oculta",
+  "control": "C vs B_mismo_modo sesgos; E vs C parametros termicos",
+  "advertencia": "B sin ruido de proceso Q; G es el control gaussiano exacto; simuladores no comparten sorteos",
+  "nota": "Referencia y gemelo comparten parametros termicos y ambiente para igual semilla; difieren puerta, sensores, integracion y control."
+}

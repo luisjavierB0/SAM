@@ -1,0 +1,47 @@
+[
+  {
+    "semilla": 1701,
+    "coincidencia_puerta": 0.9891228882203194,
+    "coincidencia_potencia": 0.6776209210830826,
+    "aperturas_referencia": 4,
+    "aperturas_propias": 5,
+    "ambiente_referencia": 26.954506474857276,
+    "ambiente_propio": 26.954506474857276
+  },
+  {
+    "semilla": 1702,
+    "coincidencia_puerta": 0.9872714649386716,
+    "coincidencia_potencia": 0.7042351307567692,
+    "aperturas_referencia": 3,
+    "aperturas_propias": 7,
+    "ambiente_referencia": 24.321914706328357,
+    "ambiente_propio": 24.321914706328357
+  },
+  {
+    "semilla": 1703,
+    "coincidencia_puerta": 0.9858828974774357,
+    "coincidencia_potencia": 0.7171950937283036,
+    "aperturas_referencia": 6,
+    "aperturas_propias": 4,
+    "ambiente_referencia": 24.180502740156165,
+    "ambiente_propio": 24.180502740156165
+  },
+  {
+    "semilla": 1704,
+    "coincidencia_puerta": 0.9856514695672298,
+    "coincidencia_potencia": 0.7482064336959037,
+    "aperturas_referencia": 5,
+    "aperturas_propias": 7,
+    "ambiente_referencia": 26.686155484674664,
+    "ambiente_propio": 26.686155484674664
+  },
+  {
+    "semilla": 1705,
+    "coincidencia_puerta": 0.984262902105994,
+    "coincidencia_potencia": 0.7084008331404767,
+    "aperturas_referencia": 8,
+    "aperturas_propias": 6,
+    "ambiente_referencia": 25.23209085589058,
+    "ambiente_propio": 25.23209085589058
+  }
+]

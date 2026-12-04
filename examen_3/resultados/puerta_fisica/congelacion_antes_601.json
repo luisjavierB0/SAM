@@ -1,0 +1,31 @@
+{
+  "fecha_utc": "2026-12-03T21:46:37.067189+00:00",
+  "protocolo": "Candidato seleccionado con 501-505; 601-605 aun sin generar ni consultar",
+  "criterios_desarrollo": {
+    "KF_rmse_original": 0.4200381511631154,
+    "KF_rmse_detector": 0.10090514587534875,
+    "KF_cobertura_original": 0.5865308956260125,
+    "KF_cobertura_detector": 0.9691120882511765,
+    "PF200_rmse_original": 0.12111455779147784,
+    "PF200_rmse_detector": 0.11014833251305421,
+    "PF200_cobertura_original": 0.5347064722672221,
+    "PF200_cobertura_detector": 0.5150042428450204,
+    "PF1000_rmse_original": 0.13556637699562704,
+    "PF1000_rmse_detector": 0.11283278419843952,
+    "PF1000_cobertura_original": 0.559932114479673,
+    "PF1000_cobertura_detector": 0.6413484532901335,
+    "KF_rmse_puerta_original": 0.42257227504523803,
+    "KF_rmse_puerta_detector": 0.09371207429784949,
+    "KF_cobertura_puerta_original": 0.5993982874334645,
+    "KF_cobertura_puerta_detector": 0.9619995371441796,
+    "max_ancho_estable_C": 0.6521673706311049
+  },
+  "sha256": {
+    "examen_3\\detector_puerta_fisica.py": "006d3e862d245fa51440ca1bb27abcd36fc9bcbf980591f76e23cd00d55f576a",
+    "examen_3\\estimadores.py": "af7d3f9243217678c333880edf8351d511efbbfe2ffe315bda08651ee8281236",
+    "examen_3\\simulador.py": "0383cd59908ef0bb74881bd8750d1ce7dc64467a60e9d9d58ba0194507d9ce9e",
+    "examen_3\\evaluar_puerta_fisica.py": "ed27e43f95bc0ce0453fe4887bb3ffe35fb7ea42f014e5814451ffb0d9d87b5e",
+    "examen_3\\PROTOCOLO_PUERTA_FISICA.md": "23cca01abaebbc1346c253a68dcf2ae6ae9812d86afbb6af770f202fd2c1f4f6",
+    "modelo_termico\\campana.py": "a666443250dfcc0396fd8abb7d552f73827f56478aa97f486f99968d7ab476a3"
+  }
+}

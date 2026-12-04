@@ -1,0 +1,15 @@
+# Preparación del informe E2: síntesis técnica, no PDF final
+
+**Problema.** Gemelo virtual de congelador para medicamento, separar medición de Ta, Tw y verdad de Tp; operación de 12 h con adquisición cada 10 s. Intervalo de almacenamiento [−50,−15] °C; control del aire [−26,−24] °C; ancho total 2 °C es meta académica, no certificación del equipo.
+
+**Modelo.** Tres balances de energía de la separata pp.3–4: Ca dTa/dt = Gaw(Tw−Ta)+Gap(Tp−Ta)+(Gs+Gd d)(Te−Ta)−qc; Cp dTp/dt = Gap(Ta−Tp); Cw dTw/dt = Gwe(Te−Tw)+Gaw(Ta−Tw). Capacidades J/K, conductancias W/K, qc W térmicos; termostato con histéresis, puerta manual y aleatoria. `modelo_termico/congelador.py`, `campana.py`, `verificar.py`, `verificar_campana.py`. RK4 con eventos en versión inicial; campaña RK2 paso 1 s, con contraste 0,5 s en dos semillas.
+
+**Cadena y calibración.** Pt100 y NTC según separata p.5; divisor 3,3 V y ADC 16 bits; parámetros y sesgos fijos, ruido por muestra previo a conversión; pared Tw+bw+vw. Rectas afines ajustadas con baños −40,−30,−20,−10 °C, 20 lecturas por baño y error de referencia común σ=0,05 °C; validación −35,−25,−15 °C, no ajuste. `rtd.py`, `ntc.py`, `instrumentacion.py`, `calibracion.py`, `resultados/banos_calibracion_validacion.csv`.
+
+**Incertidumbre.** Fuentes, unidades, distribución y correlaciones en `modelo_termico/presupuesto_incertidumbre.md`; Jacobiano local y MC 100 en aire conocido y puerta cerrada, σ analítica/MC RTD 0,1531/0,1453 °C y NTC 0,3531/0,3652 °C (`resultados/resumen_calibracion_incertidumbre.json`). Evaluación condicionada, no incertidumbre total del sistema térmico. Campaña posterior 100/200/400/800 con semillas separadas y escenarios emparejados.
+
+**Resultados.** Usar la tabla E2 de `RESULTADOS_DEFINITIVOS.md` y `metricas.json`: nominal RTD RMSE 0,1530 °C, ancho 0,5999 °C, cobertura 95,00 %; NTC 0,3535 °C, 1,3854 °C, 94,99 %. Mejora NTC de cuatro lecturas independientes: RMSE 0,1814 °C, ancho 0,7091 °C, cobertura 94,93 %. Reportar sello duplicado, falla 4–6 h, 0/800 excursiones y recuperación no observada; límite superior de probabilidad estimado 0,460 %, no ausencia de riesgo. La convergencia de percentil es observada, no general. Referir `AUDITORIA_E2.md`, `RESUMEN_CAMPANA.md`, `convergencia.csv`.
+
+**Figuras recomendadas.** `modelo_termico/resultados/campana/comparacion_escenarios.png`, `convergencia.png`, y si cabe `incertidumbre_analitica_monte_carlo.png`; seleccionar por legibilidad en el máximo de cinco páginas. Tablas y figuras deben distinguir Ta medida, Tw medida y Tp simulada.
+
+**Referencias verificables.** Enunciado y separata originales en `EXAMEN 2/`; JCGM 100:2008, guía GUM, [NIST: Measurement Uncertainty](https://www.nist.gov/itl/sed/topic-areas/measurement-uncertainty); [CDC Pink Book, capítulo 5](https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-5-vaccine-storage-and-handling.html), contexto de almacenamiento, no norma ni validación de este modelo. Declarar IA, métodos de verificación, integrantes reales y enlaces cuando existan.
