@@ -42,3 +42,9 @@ Ejecutando integraci�n de 1 s y 0,5 s para dos semillas
 Diferencia m�xima en la m�xima Tp por escenario, �C: [1.48912838e-05 1.87040412e-06 2.61102099e-06]
 Par�metros, semillas, puertas, emparejamiento, intervalos y CSV: aprobados
 CODIGO 0
+
+REPETICION UTF-8 modelo_termico/verificar_calibracion.py
+Baños, referencia común, aislamiento de validación y reconstrucción: aprobados
+Puerta cerrada ≥ 10 min, Jacobiano, covarianza y 100 realizaciones reproducibles: aprobados
+Sigmas analíticas: [0.15306314 0.35308519] Monte Carlo: [0.1453352  0.36516063]
+CODIGO 0
