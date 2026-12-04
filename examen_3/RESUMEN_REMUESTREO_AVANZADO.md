@@ -22,7 +22,7 @@ El control gaussiano exactamente conocido usa 20 trayectorias independientes 310
 | residual_estratificado | 1000 | 0.536 ± 0.115 | 0.095 | 57.7 ± 20.6 % |
 
 Con N=5000, razón de varianza media 0.866, cobertura 88.4 % y RMS PF−KF 0.063 °C, en solo cinco trayectorias. KF cubrió en promedio 93,3 % de las 20 trayectorias principales. No se infiere cobertura poblacional exacta de esas cinco o veinte realizaciones.
-En una misma medición física, tres réplicas independientes del PF sobre cada una de tres trayectorias dieron una desviación media de cobertura de 13,1 puntos para PF200 y 8,0 para PF1000 con sistemático/0,50. Es una descripción condicional con solo tres trayectorias y tres réplicas, no una descomposición precisa de varianza. Las diferencias entre trayectorias también son amplias.
+Sobre una misma secuencia simulada de mediciones, tres réplicas independientes del PF sobre cada una de tres trayectorias dieron una desviación media de cobertura de 13,1 puntos para PF200 y 8,0 para PF1000 con sistemático/0,50. Es una descripción condicional con solo tres trayectorias y tres réplicas, no una descomposición precisa de varianza. Las diferencias entre trayectorias también son amplias.
 
 La media de ancestros iniciales finales fue aproximadamente uno para N=200 y N=1000 en este control; eso no implica partículas actuales idénticas, que reciben Q. El Neff medio sistemático/0,50 fue 125/200 y 623/1000, con remuestreo alrededor de 27 % de los pasos. Neff actual no cuantifica por sí solo la diversidad histórica de Tp.
 
