@@ -1,0 +1,9 @@
+Incidentes de prueba corregidos: el cuantil ponderado inicial esperaba cero para probabilidad 0,5, pero la CDF en cero era 0,375; se corrigio la asercion. Un conflicto entre modulos campana de E2/E3 se resolvio en el script de prueba con importacion aislada; no se modificaron modelos ni filtros.
+
+verificar_balance_intervalos.py codigo=0
+Cuantil ponderado por trayectoria, limites sin recorte y equivalencia lote/individual: aprobados
+
+verificar_estudio_remuestreo.py codigo=0
+485 ensayos gaussianos, 480 registros independientes, semillas, pesos y Neff: aprobados
+Puerta nominal conocida, escenarios, anchos, integridad numerica y huellas congeladas: aprobados
+

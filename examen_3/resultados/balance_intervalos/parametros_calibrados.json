@@ -1,0 +1,90 @@
+{
+  "metodo": "ampliacion aditiva de scores, peso igual por trayectoria y escenario en puerta estable",
+  "semillas_calibracion": [
+    460001,
+    460002,
+    460003,
+    460004,
+    460005,
+    460006,
+    460007,
+    460008,
+    460009,
+    460010,
+    460011,
+    460012,
+    460013,
+    460014,
+    460015,
+    460016,
+    460017,
+    460018,
+    460019,
+    460020,
+    460021,
+    460022,
+    460023,
+    460024,
+    460025,
+    460026,
+    460027,
+    460028,
+    460029,
+    460030
+  ],
+  "semillas_prueba_pendientes": [
+    470001,
+    470002,
+    470003,
+    470004,
+    470005,
+    470006,
+    470007,
+    470008,
+    470009,
+    470010,
+    470011,
+    470012,
+    470013,
+    470014,
+    470015,
+    470016,
+    470017,
+    470018,
+    470019,
+    470020
+  ],
+  "candidatos": {
+    "fisico": "clasificacion causal aproximada sin variacion Q/R",
+    "predictivo": "baseline ampliado por q fijo compartido por escenario"
+  },
+  "niveles": {
+    "KF": {
+      "85": 0.16999379119070568,
+      "90": 0.2517935604027386,
+      "95": 0.38112607550663213
+    },
+    "PF200": {
+      "85": 0.10754722996659893,
+      "90": 0.14050451662920338,
+      "95": 0.19368802875242253
+    },
+    "PF1000": {
+      "85": 0.06251404340288147,
+      "90": 0.09269072208247664,
+      "95": 0.1436632672254703
+    }
+  },
+  "n_trayectorias": 30,
+  "n_grupos_escenario": 120,
+  "garantia": "empirica; no conformal, sin garantia finita ni condicional",
+  "sha256": {
+    "estimadores.py": "af7d3f9243217678c333880edf8351d511efbbfe2ffe315bda08651ee8281236",
+    "puerta_probabilistica_experimental.py": "4c63edd3566fb5a707c7aa7dc243f6d11748c33564ea41404caacb20e47d2b46",
+    "intervalos_predictivos.py": "0fa3aa581afd5d045c744e280bffa85849fc2436ee011ed0d4078c3c9f516be1",
+    "filtrar_balance_intervalos.py": "357701904a8212b5f0596bace8a79ce881e56302fb9f725b495604c8844e2cba",
+    "generar_balance_intervalos.py": "fed4f1b247a7c2f5a459733fc13063ff32b8e03010a40d73378a5d5ff0252e65",
+    "evaluar_balance_intervalos.py": "1f8d61378653181e287f0d8579f7befc2c2b75cce6450309cd70ed6b87763398",
+    "PROTOCOLO_BALANCE_INTERVALOS.md": "913f05b41911dbcf85c659ed38933c9be5d74c164f8bc09a2db9c3f6d1ca92b4"
+  }
+}
