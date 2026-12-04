@@ -1,0 +1,45 @@
+{
+  "indice_indicador": 1,
+  "umbral_desarrollo": 0.8820819860978565,
+  "metodos": {
+    "KF": {
+      "fijo": 0.38112607550663213,
+      "niveles": {
+        "bajo": 0.32640934612016537,
+        "alto": 0.45146288075209284,
+        "alto_sin_restriccion": 0.45146288075209284,
+        "grupos_bajo": 80,
+        "grupos_alto": 80,
+        "semillas_bajo": 20,
+        "semillas_alto": 20
+      },
+      "normalizado": 0.22742669700185128
+    },
+    "PF-200": {
+      "fijo": 0.19368802875242253,
+      "niveles": {
+        "bajo": 0.1750916266421676,
+        "alto": 0.21339689488385005,
+        "alto_sin_restriccion": 0.21339689488385005,
+        "grupos_bajo": 80,
+        "grupos_alto": 80,
+        "semillas_bajo": 20,
+        "semillas_alto": 20
+      },
+      "normalizado": 0.12180160128238102
+    },
+    "PF-1000": {
+      "fijo": 0.1436632672254703,
+      "niveles": {
+        "bajo": 0.09862872123484578,
+        "alto": 0.1409923872686072,
+        "alto_sin_restriccion": 0.1409923872686072,
+        "grupos_bajo": 80,
+        "grupos_alto": 80,
+        "semillas_bajo": 20,
+        "semillas_alto": 20
+      },
+      "normalizado": 0.07297987599732876
+    }
+  }
+}

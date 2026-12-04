@@ -1,0 +1,173 @@
+{
+  "KF": {
+    "seleccionada": "fijo",
+    "resumen": {
+      "fijo": {
+        "coberturas": {
+          "nominal": 1.0,
+          "puerta_oculta": 0.949989257790314,
+          "perdida": 0.9494005659381065,
+          "falla": 0.9628499767353607
+        },
+        "ancho_medio": 1.3030685226129028,
+        "maximo": 1.3281172407743824,
+        "falsas": 0.0,
+        "indeterminada": 0.0
+      },
+      "niveles": {
+        "coberturas": {
+          "nominal": 1.0,
+          "puerta_oculta": 0.9617679691834322,
+          "perdida": 0.9632640093341485,
+          "falla": 0.9690086161617362
+        },
+        "ancho_medio": 1.323706544161513,
+        "maximo": 1.4687908512653038,
+        "falsas": 0.0,
+        "indeterminada": 0.0,
+        "criterios": {
+          "asociacion": true,
+          "peor_escenario_mejora_2pp": false,
+          "sin_caida_3pp": true,
+          "ancho_maximo": true,
+          "sin_mas_falsas": true,
+          "indeterminacion": true
+        }
+      },
+      "normalizado": {
+        "coberturas": {
+          "nominal": 1.0,
+          "puerta_oculta": 0.9532149260280942,
+          "perdida": 0.9515541312184155,
+          "falla": 0.9679302675889879
+        },
+        "ancho_medio": 1.2882334808672904,
+        "maximo": 4.01428767443484,
+        "falsas": 0.0,
+        "indeterminada": 0.0,
+        "criterios": {
+          "asociacion": true,
+          "peor_escenario_mejora_2pp": false,
+          "sin_caida_3pp": true,
+          "ancho_maximo": false,
+          "sin_mas_falsas": true,
+          "indeterminacion": true
+        }
+      }
+    }
+  },
+  "PF-200": {
+    "seleccionada": "fijo",
+    "resumen": {
+      "fijo": {
+        "coberturas": {
+          "nominal": 0.9575594353273195,
+          "puerta_oculta": 0.9430576420594683,
+          "perdida": 0.9329110818055473,
+          "falla": 0.9033569784277897
+        },
+        "ancho_medio": 0.5786381861275951,
+        "maximo": 1.0100648691445713,
+        "falsas": 0.0,
+        "indeterminada": 0.0
+      },
+      "niveles": {
+        "coberturas": {
+          "nominal": 0.9605194741242725,
+          "puerta_oculta": 0.943451159504297,
+          "perdida": 0.9411706450750323,
+          "falla": 0.9057480055372947
+        },
+        "ancho_medio": 0.5812877019100687,
+        "maximo": 1.042397501402366,
+        "falsas": 0.0,
+        "indeterminada": 0.0,
+        "criterios": {
+          "asociacion": true,
+          "peor_escenario_mejora_2pp": false,
+          "sin_caida_3pp": true,
+          "ancho_maximo": true,
+          "sin_mas_falsas": true,
+          "indeterminacion": true
+        }
+      },
+      "normalizado": {
+        "coberturas": {
+          "nominal": 0.9497595418505279,
+          "puerta_oculta": 0.9466455753700084,
+          "perdida": 0.9419240936562373,
+          "falla": 0.904418244835558
+        },
+        "ancho_medio": 0.5915519887613214,
+        "maximo": 1.9525966001528836,
+        "falsas": 0.0,
+        "indeterminada": 0.0,
+        "criterios": {
+          "asociacion": true,
+          "peor_escenario_mejora_2pp": false,
+          "sin_caida_3pp": true,
+          "ancho_maximo": true,
+          "sin_mas_falsas": true,
+          "indeterminacion": true
+        }
+      }
+    }
+  },
+  "PF-1000": {
+    "seleccionada": "fijo",
+    "resumen": {
+      "fijo": {
+        "coberturas": {
+          "nominal": 0.9114359612731885,
+          "puerta_oculta": 0.9002116763482635,
+          "perdida": 0.8583912605181814,
+          "falla": 0.92657515442832
+        },
+        "ancho_medio": 0.5729908521337791,
+        "maximo": 0.9613220222905987,
+        "falsas": 0.0,
+        "indeterminada": 0.0
+      },
+      "niveles": {
+        "coberturas": {
+          "nominal": 0.8546920116529655,
+          "puerta_oculta": 0.8611739581309281,
+          "perdida": 0.8374331707679168,
+          "falla": 0.8940357401364472
+        },
+        "ancho_medio": 0.5269853267608425,
+        "maximo": 0.9559802623768725,
+        "falsas": 0.0,
+        "indeterminada": 0.0,
+        "criterios": {
+          "asociacion": true,
+          "peor_escenario_mejora_2pp": false,
+          "sin_caida_3pp": false,
+          "ancho_maximo": true,
+          "sin_mas_falsas": true,
+          "indeterminacion": true
+        }
+      },
+      "normalizado": {
+        "coberturas": {
+          "nominal": 0.8389284602999855,
+          "puerta_oculta": 0.8611077040673288,
+          "perdida": 0.8432673080550732,
+          "falla": 0.9018364253351576
+        },
+        "ancho_medio": 0.5255060278765681,
+        "maximo": 1.2035517554570987,
+        "falsas": 0.0,
+        "indeterminada": 0.0,
+        "criterios": {
+          "asociacion": true,
+          "peor_escenario_mejora_2pp": false,
+          "sin_caida_3pp": false,
+          "ancho_maximo": true,
+          "sin_mas_falsas": true,
+          "indeterminacion": true
+        }
+      }
+    }
+  }
+}

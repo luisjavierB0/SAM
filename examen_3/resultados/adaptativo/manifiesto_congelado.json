@@ -1,0 +1,14 @@
+{
+  "PROTOCOLO_ADAPTATIVO.md": "e1749f86bca180b33d47ca328a141b0d2ba8c6f104a342d96f7dac8ce80f376e",
+  "generar_adaptativo.py": "3c6116a7dd8d085fb1a3277a80be0615465cf2de1b0897c79886448cdd0d1b6e",
+  "filtrar_adaptativo.py": "5f13f9570d27ab3cc1911d4443a15e682c272d5c1fcf694ee216d2b72f0cb171",
+  "calibracion_adaptativa.py": "01fd8d23cd9e111ec3b981f7ecc95dd37c1d2c3a469aea1f1e6808fd167be7a8",
+  "verificar_indicadores_adaptativo.py": "385faa81e6847b5812a94b9e19928461262015985107a27ae6dca7fd5d3440c6",
+  "diagnosticar_adaptativo.py": "c985033d1e6a10045c6e42ce79d15dd8db63240e9c18fea404d338492d7c9960",
+  "ajustar_adaptativo.py": "57e11e6a537782b17396b9ba31067760266741e93d72dad86d28519a61a035a3",
+  "evaluar_adaptativo.py": "b1562c1edf45220e773783fbd11dab734c1a4a7cc73c174119a537b171127143",
+  "estres_adaptativo.py": "b521869ac887b1334bb906a5b77fcd1196c54d7570c523293c4e5f5ae8c0c0c0",
+  "estimadores.py": "af7d3f9243217678c333880edf8351d511efbbfe2ffe315bda08651ee8281236",
+  "resultados/adaptativo/parametros_adaptativos.json": "95cca484542ac948cde5d62b7033c19e8f02b9bd5dee2dc3a22be63451cc5fbc",
+  "resultados/balance_intervalos/parametros_calibrados.json": "f672e0f818e235f809110374b7b3d2b75a7876fcf69433aee824517b89430c16"
+}
