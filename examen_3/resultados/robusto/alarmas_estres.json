@@ -1,0 +1,326 @@
+[
+  {
+    "semilla": 580001,
+    "metodo": "KF",
+    "estrategia": "anterior",
+    "falsas_alarmas_muestras": 31,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 379,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "confirmaciones_correctas": 1413,
+    "indeterminadas_fuera_real": 0,
+    "indeterminadas_duracion_s": 3790,
+    "fuera_confirmado": 1444,
+    "dentro": 2498
+  },
+  {
+    "semilla": 580001,
+    "metodo": "KF",
+    "estrategia": "robusto",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 453,
+    "episodios_reales": 1,
+    "demoras_s": [
+      110
+    ],
+    "confirmaciones_correctas": 1402,
+    "indeterminadas_fuera_real": 11,
+    "indeterminadas_duracion_s": 4530,
+    "fuera_confirmado": 1402,
+    "dentro": 2466
+  },
+  {
+    "semilla": 580001,
+    "metodo": "PF-200",
+    "estrategia": "anterior",
+    "falsas_alarmas_muestras": 24,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 160,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "confirmaciones_correctas": 1413,
+    "indeterminadas_fuera_real": 0,
+    "indeterminadas_duracion_s": 1600,
+    "fuera_confirmado": 1437,
+    "dentro": 2724
+  },
+  {
+    "semilla": 580001,
+    "metodo": "PF-200",
+    "estrategia": "robusto",
+    "falsas_alarmas_muestras": 11,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 183,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "confirmaciones_correctas": 1413,
+    "indeterminadas_fuera_real": 0,
+    "indeterminadas_duracion_s": 1830,
+    "fuera_confirmado": 1424,
+    "dentro": 2714
+  },
+  {
+    "semilla": 580001,
+    "metodo": "PF-1000",
+    "estrategia": "anterior",
+    "falsas_alarmas_muestras": 65,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 143,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "confirmaciones_correctas": 1413,
+    "indeterminadas_fuera_real": 0,
+    "indeterminadas_duracion_s": 1430,
+    "fuera_confirmado": 1478,
+    "dentro": 2700
+  },
+  {
+    "semilla": 580001,
+    "metodo": "PF-1000",
+    "estrategia": "robusto",
+    "falsas_alarmas_muestras": 54,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 165,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "confirmaciones_correctas": 1413,
+    "indeterminadas_fuera_real": 0,
+    "indeterminadas_duracion_s": 1650,
+    "fuera_confirmado": 1467,
+    "dentro": 2689
+  },
+  {
+    "semilla": 580002,
+    "metodo": "KF",
+    "estrategia": "anterior",
+    "falsas_alarmas_muestras": 34,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 334,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "confirmaciones_correctas": 1456,
+    "indeterminadas_fuera_real": 0,
+    "indeterminadas_duracion_s": 3340,
+    "fuera_confirmado": 1490,
+    "dentro": 2497
+  },
+  {
+    "semilla": 580002,
+    "metodo": "KF",
+    "estrategia": "robusto",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 417,
+    "episodios_reales": 1,
+    "demoras_s": [
+      80
+    ],
+    "confirmaciones_correctas": 1448,
+    "indeterminadas_fuera_real": 8,
+    "indeterminadas_duracion_s": 4170,
+    "fuera_confirmado": 1448,
+    "dentro": 2456
+  },
+  {
+    "semilla": 580002,
+    "metodo": "PF-200",
+    "estrategia": "anterior",
+    "falsas_alarmas_muestras": 3,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 152,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "confirmaciones_correctas": 1456,
+    "indeterminadas_fuera_real": 0,
+    "indeterminadas_duracion_s": 1520,
+    "fuera_confirmado": 1459,
+    "dentro": 2710
+  },
+  {
+    "semilla": 580002,
+    "metodo": "PF-200",
+    "estrategia": "robusto",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 176,
+    "episodios_reales": 1,
+    "demoras_s": [
+      140
+    ],
+    "confirmaciones_correctas": 1442,
+    "indeterminadas_fuera_real": 14,
+    "indeterminadas_duracion_s": 1760,
+    "fuera_confirmado": 1442,
+    "dentro": 2703
+  },
+  {
+    "semilla": 580002,
+    "metodo": "PF-1000",
+    "estrategia": "anterior",
+    "falsas_alarmas_muestras": 82,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 110,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "confirmaciones_correctas": 1456,
+    "indeterminadas_fuera_real": 0,
+    "indeterminadas_duracion_s": 1100,
+    "fuera_confirmado": 1538,
+    "dentro": 2673
+  },
+  {
+    "semilla": 580002,
+    "metodo": "PF-1000",
+    "estrategia": "robusto",
+    "falsas_alarmas_muestras": 73,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 124,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "confirmaciones_correctas": 1456,
+    "indeterminadas_fuera_real": 0,
+    "indeterminadas_duracion_s": 1240,
+    "fuera_confirmado": 1529,
+    "dentro": 2668
+  },
+  {
+    "semilla": 580003,
+    "metodo": "KF",
+    "estrategia": "anterior",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 432,
+    "episodios_reales": 1,
+    "demoras_s": [
+      2110
+    ],
+    "confirmaciones_correctas": 1083,
+    "indeterminadas_fuera_real": 211,
+    "indeterminadas_duracion_s": 4320,
+    "fuera_confirmado": 1083,
+    "dentro": 2806
+  },
+  {
+    "semilla": 580003,
+    "metodo": "KF",
+    "estrategia": "robusto",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 521,
+    "episodios_reales": 1,
+    "demoras_s": [
+      2550
+    ],
+    "confirmaciones_correctas": 1039,
+    "indeterminadas_fuera_real": 255,
+    "indeterminadas_duracion_s": 5210,
+    "fuera_confirmado": 1039,
+    "dentro": 2761
+  },
+  {
+    "semilla": 580003,
+    "metodo": "PF-200",
+    "estrategia": "anterior",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 16,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 177,
+    "episodios_reales": 1,
+    "demoras_s": [
+      1930
+    ],
+    "confirmaciones_correctas": 1101,
+    "indeterminadas_fuera_real": 177,
+    "indeterminadas_duracion_s": 1770,
+    "fuera_confirmado": 1101,
+    "dentro": 3043
+  },
+  {
+    "semilla": 580003,
+    "metodo": "PF-200",
+    "estrategia": "robusto",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 7,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 198,
+    "episodios_reales": 1,
+    "demoras_s": [
+      2050
+    ],
+    "confirmaciones_correctas": 1089,
+    "indeterminadas_fuera_real": 198,
+    "indeterminadas_duracion_s": 1980,
+    "fuera_confirmado": 1089,
+    "dentro": 3034
+  },
+  {
+    "semilla": 580003,
+    "metodo": "PF-1000",
+    "estrategia": "anterior",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 272,
+    "episodios_reales": 1,
+    "demoras_s": [
+      1920
+    ],
+    "confirmaciones_correctas": 1101,
+    "indeterminadas_fuera_real": 193,
+    "indeterminadas_duracion_s": 2720,
+    "fuera_confirmado": 1101,
+    "dentro": 2948
+  },
+  {
+    "semilla": 580003,
+    "metodo": "PF-1000",
+    "estrategia": "robusto",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 294,
+    "episodios_reales": 1,
+    "demoras_s": [
+      2050
+    ],
+    "confirmaciones_correctas": 1088,
+    "indeterminadas_fuera_real": 206,
+    "indeterminadas_duracion_s": 2940,
+    "fuera_confirmado": 1088,
+    "dentro": 2939
+  }
+]

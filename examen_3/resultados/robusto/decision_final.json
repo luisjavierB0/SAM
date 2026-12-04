@@ -1,0 +1,65 @@
+{
+  "KF": {
+    "escenario_peor_baseline": "falla",
+    "criterios": {
+      "limite_ancho": true,
+      "mejora_peor_escenario": true,
+      "ic_pareado_inferior_positivo": true,
+      "demora_incremento_max_600s": true
+    },
+    "incremento_max_demora_s": 440,
+    "decision": "robusto",
+    "diferencia_pareada": {
+      "escenario": "falla",
+      "metodo": "KF",
+      "segmento": "estable",
+      "diferencia_media": "0.048530409974100276",
+      "ic95_inferior": "0.020203076804698863",
+      "ic95_superior": "0.08266922657292032",
+      "trayectorias_con_mejora": "14",
+      "trayectorias_sin_cambio": "26"
+    }
+  },
+  "PF-200": {
+    "escenario_peor_baseline": "puerta_oculta",
+    "criterios": {
+      "limite_ancho": true,
+      "mejora_peor_escenario": true,
+      "ic_pareado_inferior_positivo": true,
+      "demora_incremento_max_600s": true
+    },
+    "incremento_max_demora_s": 140,
+    "decision": "robusto",
+    "diferencia_pareada": {
+      "escenario": "puerta_oculta",
+      "metodo": "PF-200",
+      "segmento": "estable",
+      "diferencia_media": "0.027619057703065893",
+      "ic95_inferior": "0.01615664887031112",
+      "ic95_superior": "0.04125269208574214",
+      "trayectorias_con_mejora": "27",
+      "trayectorias_sin_cambio": "13"
+    }
+  },
+  "PF-1000": {
+    "escenario_peor_baseline": "falla",
+    "criterios": {
+      "limite_ancho": true,
+      "mejora_peor_escenario": true,
+      "ic_pareado_inferior_positivo": true,
+      "demora_incremento_max_600s": true
+    },
+    "incremento_max_demora_s": 130,
+    "decision": "robusto",
+    "diferencia_pareada": {
+      "escenario": "falla",
+      "metodo": "PF-1000",
+      "segmento": "estable",
+      "diferencia_media": "0.02075931313817144",
+      "ic95_inferior": "0.011903266062211017",
+      "ic95_superior": "0.031390031112742564",
+      "trayectorias_con_mejora": "23",
+      "trayectorias_sin_cambio": "17"
+    }
+  }
+}
