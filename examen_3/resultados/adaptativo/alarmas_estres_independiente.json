@@ -1,0 +1,650 @@
+[
+  {
+    "semilla": 580001,
+    "metodo": "KF",
+    "estrategia": "posterior",
+    "falsas_alarmas_muestras": 145,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 161,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2602,
+    "fuera_confirmado_muestras": 1558,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1610,
+    "excursion_inicia_s": 29080
+  },
+  {
+    "semilla": 580001,
+    "metodo": "KF",
+    "estrategia": "fijo",
+    "falsas_alarmas_muestras": 31,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 379,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2498,
+    "fuera_confirmado_muestras": 1444,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 3790,
+    "excursion_inicia_s": 29080
+  },
+  {
+    "semilla": 580001,
+    "metodo": "KF",
+    "estrategia": "niveles",
+    "falsas_alarmas_muestras": 55,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 366,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2487,
+    "fuera_confirmado_muestras": 1468,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 3660,
+    "excursion_inicia_s": 29080
+  },
+  {
+    "semilla": 580001,
+    "metodo": "KF",
+    "estrategia": "normalizado",
+    "falsas_alarmas_muestras": 57,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 417,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2434,
+    "fuera_confirmado_muestras": 1470,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 4170,
+    "excursion_inicia_s": 29080
+  },
+  {
+    "semilla": 580001,
+    "metodo": "PF-200",
+    "estrategia": "posterior",
+    "falsas_alarmas_muestras": 65,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 67,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2776,
+    "fuera_confirmado_muestras": 1478,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 670,
+    "excursion_inicia_s": 29080
+  },
+  {
+    "semilla": 580001,
+    "metodo": "PF-200",
+    "estrategia": "fijo",
+    "falsas_alarmas_muestras": 24,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 160,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2724,
+    "fuera_confirmado_muestras": 1437,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1600,
+    "excursion_inicia_s": 29080
+  },
+  {
+    "semilla": 580001,
+    "metodo": "PF-200",
+    "estrategia": "niveles",
+    "falsas_alarmas_muestras": 29,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 159,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2720,
+    "fuera_confirmado_muestras": 1442,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1590,
+    "excursion_inicia_s": 29080
+  },
+  {
+    "semilla": 580001,
+    "metodo": "PF-200",
+    "estrategia": "normalizado",
+    "falsas_alarmas_muestras": 33,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 149,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2726,
+    "fuera_confirmado_muestras": 1446,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1490,
+    "excursion_inicia_s": 29080
+  },
+  {
+    "semilla": 580001,
+    "metodo": "PF-1000",
+    "estrategia": "posterior",
+    "falsas_alarmas_muestras": 90,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 72,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2746,
+    "fuera_confirmado_muestras": 1503,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 720,
+    "excursion_inicia_s": 29080
+  },
+  {
+    "semilla": 580001,
+    "metodo": "PF-1000",
+    "estrategia": "fijo",
+    "falsas_alarmas_muestras": 65,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 143,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2700,
+    "fuera_confirmado_muestras": 1478,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1430,
+    "excursion_inicia_s": 29080
+  },
+  {
+    "semilla": 580001,
+    "metodo": "PF-1000",
+    "estrategia": "niveles",
+    "falsas_alarmas_muestras": 69,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 148,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2691,
+    "fuera_confirmado_muestras": 1482,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1480,
+    "excursion_inicia_s": 29080
+  },
+  {
+    "semilla": 580001,
+    "metodo": "PF-1000",
+    "estrategia": "normalizado",
+    "falsas_alarmas_muestras": 69,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1413,
+    "indeterminadas_muestras": 139,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2700,
+    "fuera_confirmado_muestras": 1482,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1390,
+    "excursion_inicia_s": 29080
+  },
+  {
+    "semilla": 580002,
+    "metodo": "KF",
+    "estrategia": "posterior",
+    "falsas_alarmas_muestras": 146,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 105,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2614,
+    "fuera_confirmado_muestras": 1602,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1050,
+    "excursion_inicia_s": 28650
+  },
+  {
+    "semilla": 580002,
+    "metodo": "KF",
+    "estrategia": "fijo",
+    "falsas_alarmas_muestras": 34,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 334,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2497,
+    "fuera_confirmado_muestras": 1490,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 3340,
+    "excursion_inicia_s": 28650
+  },
+  {
+    "semilla": 580002,
+    "metodo": "KF",
+    "estrategia": "niveles",
+    "falsas_alarmas_muestras": 20,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 323,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2522,
+    "fuera_confirmado_muestras": 1476,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 3230,
+    "excursion_inicia_s": 28650
+  },
+  {
+    "semilla": 580002,
+    "metodo": "KF",
+    "estrategia": "normalizado",
+    "falsas_alarmas_muestras": 46,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 293,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2526,
+    "fuera_confirmado_muestras": 1502,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 2930,
+    "excursion_inicia_s": 28650
+  },
+  {
+    "semilla": 580002,
+    "metodo": "PF-200",
+    "estrategia": "posterior",
+    "falsas_alarmas_muestras": 63,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 51,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2751,
+    "fuera_confirmado_muestras": 1519,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 510,
+    "excursion_inicia_s": 28650
+  },
+  {
+    "semilla": 580002,
+    "metodo": "PF-200",
+    "estrategia": "fijo",
+    "falsas_alarmas_muestras": 3,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 152,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2710,
+    "fuera_confirmado_muestras": 1459,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1520,
+    "excursion_inicia_s": 28650
+  },
+  {
+    "semilla": 580002,
+    "metodo": "PF-200",
+    "estrategia": "niveles",
+    "falsas_alarmas_muestras": 1,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 159,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2705,
+    "fuera_confirmado_muestras": 1457,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1590,
+    "excursion_inicia_s": 28650
+  },
+  {
+    "semilla": 580002,
+    "metodo": "PF-200",
+    "estrategia": "normalizado",
+    "falsas_alarmas_muestras": 3,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 198,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2664,
+    "fuera_confirmado_muestras": 1459,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1980,
+    "excursion_inicia_s": 28650
+  },
+  {
+    "semilla": 580002,
+    "metodo": "PF-1000",
+    "estrategia": "posterior",
+    "falsas_alarmas_muestras": 125,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 40,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2700,
+    "fuera_confirmado_muestras": 1581,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 400,
+    "excursion_inicia_s": 28650
+  },
+  {
+    "semilla": 580002,
+    "metodo": "PF-1000",
+    "estrategia": "fijo",
+    "falsas_alarmas_muestras": 82,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 110,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2673,
+    "fuera_confirmado_muestras": 1538,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1100,
+    "excursion_inicia_s": 28650
+  },
+  {
+    "semilla": 580002,
+    "metodo": "PF-1000",
+    "estrategia": "niveles",
+    "falsas_alarmas_muestras": 74,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 123,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2668,
+    "fuera_confirmado_muestras": 1530,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1230,
+    "excursion_inicia_s": 28650
+  },
+  {
+    "semilla": 580002,
+    "metodo": "PF-1000",
+    "estrategia": "normalizado",
+    "falsas_alarmas_muestras": 79,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1456,
+    "indeterminadas_muestras": 143,
+    "episodios_reales": 1,
+    "demoras_s": [
+      0
+    ],
+    "dentro_muestras": 2643,
+    "fuera_confirmado_muestras": 1535,
+    "indeterminadas_con_verdad_fuera": 0,
+    "duracion_indeterminada_s": 1430,
+    "excursion_inicia_s": 28650
+  },
+  {
+    "semilla": 580003,
+    "metodo": "KF",
+    "estrategia": "posterior",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 182,
+    "episodios_reales": 1,
+    "demoras_s": [
+      840
+    ],
+    "dentro_muestras": 2929,
+    "fuera_confirmado_muestras": 1210,
+    "indeterminadas_con_verdad_fuera": 84,
+    "duracion_indeterminada_s": 1820,
+    "excursion_inicia_s": 30270
+  },
+  {
+    "semilla": 580003,
+    "metodo": "KF",
+    "estrategia": "fijo",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 432,
+    "episodios_reales": 1,
+    "demoras_s": [
+      2110
+    ],
+    "dentro_muestras": 2806,
+    "fuera_confirmado_muestras": 1083,
+    "indeterminadas_con_verdad_fuera": 211,
+    "duracion_indeterminada_s": 4320,
+    "excursion_inicia_s": 30270
+  },
+  {
+    "semilla": 580003,
+    "metodo": "KF",
+    "estrategia": "niveles",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 382,
+    "episodios_reales": 1,
+    "demoras_s": [
+      1850
+    ],
+    "dentro_muestras": 2830,
+    "fuera_confirmado_muestras": 1109,
+    "indeterminadas_con_verdad_fuera": 185,
+    "duracion_indeterminada_s": 3820,
+    "excursion_inicia_s": 30270
+  },
+  {
+    "semilla": 580003,
+    "metodo": "KF",
+    "estrategia": "normalizado",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 371,
+    "episodios_reales": 1,
+    "demoras_s": [
+      1790
+    ],
+    "dentro_muestras": 2835,
+    "fuera_confirmado_muestras": 1115,
+    "indeterminadas_con_verdad_fuera": 179,
+    "duracion_indeterminada_s": 3710,
+    "excursion_inicia_s": 30270
+  },
+  {
+    "semilla": 580003,
+    "metodo": "PF-200",
+    "estrategia": "posterior",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 68,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 69,
+    "episodios_reales": 1,
+    "demoras_s": [
+      1370
+    ],
+    "dentro_muestras": 3095,
+    "fuera_confirmado_muestras": 1157,
+    "indeterminadas_con_verdad_fuera": 69,
+    "duracion_indeterminada_s": 690,
+    "excursion_inicia_s": 30270
+  },
+  {
+    "semilla": 580003,
+    "metodo": "PF-200",
+    "estrategia": "fijo",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 16,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 177,
+    "episodios_reales": 1,
+    "demoras_s": [
+      1930
+    ],
+    "dentro_muestras": 3043,
+    "fuera_confirmado_muestras": 1101,
+    "indeterminadas_con_verdad_fuera": 177,
+    "duracion_indeterminada_s": 1770,
+    "excursion_inicia_s": 30270
+  },
+  {
+    "semilla": 580003,
+    "metodo": "PF-200",
+    "estrategia": "niveles",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 17,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 174,
+    "episodios_reales": 1,
+    "demoras_s": [
+      1910
+    ],
+    "dentro_muestras": 3044,
+    "fuera_confirmado_muestras": 1103,
+    "indeterminadas_con_verdad_fuera": 174,
+    "duracion_indeterminada_s": 1740,
+    "excursion_inicia_s": 30270
+  },
+  {
+    "semilla": 580003,
+    "metodo": "PF-200",
+    "estrategia": "normalizado",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 29,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 159,
+    "episodios_reales": 1,
+    "demoras_s": [
+      1880
+    ],
+    "dentro_muestras": 3056,
+    "fuera_confirmado_muestras": 1106,
+    "indeterminadas_con_verdad_fuera": 159,
+    "duracion_indeterminada_s": 1590,
+    "excursion_inicia_s": 30270
+  },
+  {
+    "semilla": 580003,
+    "metodo": "PF-1000",
+    "estrategia": "posterior",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 164,
+    "episodios_reales": 1,
+    "demoras_s": [
+      1360
+    ],
+    "dentro_muestras": 2999,
+    "fuera_confirmado_muestras": 1158,
+    "indeterminadas_con_verdad_fuera": 136,
+    "duracion_indeterminada_s": 1640,
+    "excursion_inicia_s": 30270
+  },
+  {
+    "semilla": 580003,
+    "metodo": "PF-1000",
+    "estrategia": "fijo",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 272,
+    "episodios_reales": 1,
+    "demoras_s": [
+      1920
+    ],
+    "dentro_muestras": 2948,
+    "fuera_confirmado_muestras": 1101,
+    "indeterminadas_con_verdad_fuera": 193,
+    "duracion_indeterminada_s": 2720,
+    "excursion_inicia_s": 30270
+  },
+  {
+    "semilla": 580003,
+    "metodo": "PF-1000",
+    "estrategia": "niveles",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 263,
+    "episodios_reales": 1,
+    "demoras_s": [
+      1870
+    ],
+    "dentro_muestras": 2951,
+    "fuera_confirmado_muestras": 1107,
+    "indeterminadas_con_verdad_fuera": 187,
+    "duracion_indeterminada_s": 2630,
+    "excursion_inicia_s": 30270
+  },
+  {
+    "semilla": 580003,
+    "metodo": "PF-1000",
+    "estrategia": "normalizado",
+    "falsas_alarmas_muestras": 0,
+    "omisiones_muestras": 0,
+    "muestras_fuera_reales": 1294,
+    "indeterminadas_muestras": 258,
+    "episodios_reales": 1,
+    "demoras_s": [
+      1860
+    ],
+    "dentro_muestras": 2955,
+    "fuera_confirmado_muestras": 1108,
+    "indeterminadas_con_verdad_fuera": 186,
+    "duracion_indeterminada_s": 2580,
+    "excursion_inicia_s": 30270
+  }
+]

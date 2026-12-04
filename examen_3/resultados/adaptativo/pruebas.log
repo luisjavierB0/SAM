@@ -1,0 +1,25 @@
+PRUEBA examen_3/verificar.py
+Observabilidad nominal: rango 3, singulares: [2.40557889 1.72680385 0.00999204]
+nominal autovalor m�nimo P: 0.0024176971057783972 remuestreos: 1153
+perdida autovalor m�nimo P: 0.0024177192707323524 remuestreos: 1288
+Aislamiento de verdad, canales parciales, p�rdida completa, pesos y Joseph: aprobados
+CODIGO 0
+PRUEBA examen_3/verificar_campana.py
+Estabilidad por eventos, intervalos, alarmas y convergencia comparativa: aprobadas
+La cobertura PF de 200/1000 en la prueba gaussiana permanece deficiente
+CODIGO 0
+PRUEBA examen_3/verificar_balance_intervalos.py
+Cuantil ponderado por trayectoria, limites sin recorte y equivalencia lote/individual: aprobados
+CODIGO 0
+PRUEBA examen_3/verificar_analisis_balance.py
+Calibracion/prueba disjuntas, parametros inalterados, 3600 metricas y 9120 puntos: aprobados
+Anchos sin recorte, monotonicidad, bootstrap degenerado y alarmas: aprobados
+CODIGO 0
+PRUEBA examen_3/verificar_pf_integral.py
+original 100 pasos; observaciones completas, parciales y ausentes; remuestreos: 26
+orden_tp 100 pasos; observaciones completas, parciales y ausentes; remuestreos: 24
+Covarianza ponderada, cuantiles antes de remuestrear y descendientes esperados: aprobados
+CODIGO 0
+PRUEBA examen_3/verificar_indicadores_adaptativo.py
+Prefijos causales, NIS, ausencia de verdad/etiqueta, datos ausentes y no recorte: aprobados
+CODIGO 0
