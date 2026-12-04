@@ -12,6 +12,8 @@ mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod);simular=m
 def main():
  assert np.isclose(ajuste([np.array([0.,0.,0.,10.]),np.array([5.])],.3),0.)
  assert np.isclose(ajuste([np.array([0.,0.,0.,10.]),np.array([5.])],.5),5.)
+ a=np.array([0.,1.,9.]);b=np.array([3.,4.]);base=ajuste([a,b],.7)
+ assert np.isclose(base,ajuste([b,a],.7)) and np.isclose(base,ajuste([np.repeat(a,4),b],.7))
  lo,hi=ampliar(np.array([0.,1.]),np.array([1.,2.]),.6)
  assert np.allclose(lo,[-.6,.4]) and np.allclose(hi,[1.6,2.6]) and np.all(hi-lo>2.)
  for value in (-1.,float('nan')):

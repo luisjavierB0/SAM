@@ -1,0 +1,202 @@
+{
+  "tipo": "ESTRES PREEXISTENTE, NO OFICIAL, 12 h de falla; nunca utilizado para ajuste o prueba",
+  "semilla": 909,
+  "max_Tp_C": -10.905241641402878,
+  "resultados": [
+    {
+      "fuente": "baseline",
+      "metodo": "KF",
+      "nivel": "original",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 26,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 181,
+      "episodios_reales": 1,
+      "demoras_s": [
+        2070
+      ]
+    },
+    {
+      "fuente": "baseline",
+      "metodo": "KF",
+      "nivel": "85",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 0,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 286,
+      "episodios_reales": 1,
+      "demoras_s": [
+        2610
+      ]
+    },
+    {
+      "fuente": "baseline",
+      "metodo": "KF",
+      "nivel": "90",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 0,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 342,
+      "episodios_reales": 1,
+      "demoras_s": [
+        2880
+      ]
+    },
+    {
+      "fuente": "baseline",
+      "metodo": "KF",
+      "nivel": "95",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 0,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 423,
+      "episodios_reales": 1,
+      "demoras_s": [
+        3300
+      ]
+    },
+    {
+      "fuente": "baseline",
+      "metodo": "PF200",
+      "nivel": "original",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 147,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 70,
+      "episodios_reales": 1,
+      "demoras_s": [
+        2160
+      ]
+    },
+    {
+      "fuente": "baseline",
+      "metodo": "PF200",
+      "nivel": "85",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 115,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 153,
+      "episodios_reales": 1,
+      "demoras_s": [
+        2670
+      ]
+    },
+    {
+      "fuente": "baseline",
+      "metodo": "PF200",
+      "nivel": "90",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 106,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 165,
+      "episodios_reales": 1,
+      "demoras_s": [
+        2710
+      ]
+    },
+    {
+      "fuente": "baseline",
+      "metodo": "PF200",
+      "nivel": "95",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 89,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 191,
+      "episodios_reales": 1,
+      "demoras_s": [
+        2790
+      ]
+    },
+    {
+      "fuente": "baseline",
+      "metodo": "PF1000",
+      "nivel": "original",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 120,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 100,
+      "episodios_reales": 1,
+      "demoras_s": [
+        2200
+      ]
+    },
+    {
+      "fuente": "baseline",
+      "metodo": "PF1000",
+      "nivel": "85",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 98,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 152,
+      "episodios_reales": 1,
+      "demoras_s": [
+        2500
+      ]
+    },
+    {
+      "fuente": "baseline",
+      "metodo": "PF1000",
+      "nivel": "90",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 89,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 168,
+      "episodios_reales": 1,
+      "demoras_s": [
+        2560
+      ]
+    },
+    {
+      "fuente": "baseline",
+      "metodo": "PF1000",
+      "nivel": "95",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 75,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 205,
+      "episodios_reales": 1,
+      "demoras_s": [
+        2800
+      ]
+    },
+    {
+      "fuente": "fisico",
+      "metodo": "KF",
+      "nivel": "original",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 100,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 176,
+      "episodios_reales": 1,
+      "demoras_s": [
+        2760
+      ]
+    },
+    {
+      "fuente": "fisico",
+      "metodo": "PF200",
+      "nivel": "original",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 128,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 72,
+      "episodios_reales": 1,
+      "demoras_s": [
+        2000
+      ]
+    },
+    {
+      "fuente": "fisico",
+      "metodo": "PF1000",
+      "nivel": "original",
+      "falsas_alarmas_muestras": 0,
+      "omisiones_muestras": 56,
+      "muestras_fuera_reales": 1287,
+      "indeterminadas_muestras": 115,
+      "episodios_reales": 1,
+      "demoras_s": [
+        1700
+      ]
+    }
+  ]
+}
