@@ -1,0 +1,13 @@
+{
+  "PROTOCOLO_ROBUSTO.md": "66d5ed5f25e1dfd262c1529ba99719a02c3cd091c23fee985cc0d7d69f542a3e",
+  "robusto_lotes.py": "0557c8f5acb733a84ccea3a022f00f8fbbcd68f1cad43426be00dace04db068f",
+  "robusto_ajustar.py": "d29ea1d22c3d320d6a15c24232d04fbb90b5a646476ab0c5b6201448cbb1ba2a",
+  "robusto_evaluar.py": "6df6a6f30512a744c0ba71843d81260a08c45b3eada84d23b7aad229ffd6bb48",
+  "robusto_estres.py": "f9b57d83a964201295f50e75b2adf816e397cd32eb5dabcddc5721364906af3b",
+  "robusto_grafica.py": "d9f4651460e19cdc3dc5465b0593a5c2649a89501b519250ed4f2ebd91a18a3e",
+  "robusto_verificar.py": "f8cb0dc1824b23c91b74898729cdb8be19ae078c4d0733f145ca1ed6f88fb084",
+  "estimadores.py": "af7d3f9243217678c333880edf8351d511efbbfe2ffe315bda08651ee8281236",
+  "filtrar_balance_intervalos.py": "357701904a8212b5f0596bace8a79ce881e56302fb9f725b495604c8844e2cba",
+  "resultados/robusto/parametros_congelados.json": "83affd350148f28ba5376e18f2e6c3afc3e7562e0e1276ec2e7b09f8e8d8d8e5",
+  "resultados/balance_intervalos/parametros_calibrados.json": "f672e0f818e235f809110374b7b3d2b75a7876fcf69433aee824517b89430c16"
+}
