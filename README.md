@@ -1,3 +1,9 @@
+# Examen 2 — estado final
+
+La versión final de esta rama se resume en [CIERRE_EXAMEN_2.md](CIERRE_EXAMEN_2.md), con resultados, pruebas y limitaciones. El detalle está en `modelo_termico/RESUMEN_CAMPANA.md`, `AUDITORIA_E2.md` y `presupuesto_incertidumbre.md`. Los resultados son simulados. Las secciones siguientes registran el desarrollo histórico: las menciones a etapas pendientes corresponden al momento en que se escribieron.
+
+---
+
 # Primer desarrollo: congelador nominal
 
 Los originales de `EXAMEN 2` y `EXAMEN 3` son copias de los documentos suministrados. Resultados simulados, no mediciones experimentales.
