@@ -1,0 +1,2527 @@
+{
+  "metodo": "Análisis estático AST; las rutas dinámicas necesitan verificación de ejecución. Las operaciones no infieren direccionalidad automáticamente.",
+  "scripts": [
+    {
+      "script": "verificar_cierre.py",
+      "imports": [
+        "campana",
+        "csv",
+        "json",
+        "math",
+        "numpy",
+        "pathlib",
+        "statistics",
+        "subprocess",
+        "sys"
+      ],
+      "rutas_literales": [
+        "manifiesto.json",
+        "metricas_por_trayectoria.csv",
+        "parametros_congelados.json",
+        "resumen_por_escenario.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(p / 'manifiesto.json').read_text(encoding='utf8')",
+        "(p / 'metricas_por_trayectoria.csv').open(encoding='utf8')",
+        "(p / 'parametros_congelados.json').read_text(encoding='utf8')",
+        "(p / 'resumen_por_escenario.csv').open(encoding='utf8')",
+        "csv.DictReader((p / 'metricas_por_trayectoria.csv').open(encoding='utf8'))",
+        "csv.DictReader((p / 'resumen_por_escenario.csv').open(encoding='utf8'))"
+      ]
+    },
+    {
+      "script": "verificar_reproduccion_muestra.py",
+      "imports": [
+        "campana",
+        "csv",
+        "estimadores",
+        "filtrar_balance_intervalos",
+        "importlib.util",
+        "numpy",
+        "pathlib",
+        "sys"
+      ],
+      "rutas_literales": [
+        "examen_3/resultados/robusto/metricas_por_trayectoria.csv",
+        "examen_3/resultados/robusto/parametros_congelados.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(R / 'examen_3/resultados/robusto/metricas_por_trayectoria.csv').open(encoding='utf8')",
+        "(R / 'examen_3/resultados/robusto/parametros_congelados.json').read_text(encoding='utf8')",
+        "csv.DictReader((R / 'examen_3/resultados/robusto/metricas_por_trayectoria.csv').open(encoding='utf8'))"
+      ]
+    },
+    {
+      "script": "EXAMEN 3/simulador_referencia_examen_3.py",
+      "imports": [
+        "argparse",
+        "csv",
+        "math",
+        "pathlib",
+        "random"
+      ],
+      "rutas_literales": [
+        ".csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(p / f'{stem}_{suffix}.csv').open('w', newline='')"
+      ]
+    },
+    {
+      "script": "examen_3/ajustar_adaptativo.py",
+      "imports": [
+        "calibracion_adaptativa",
+        "campana",
+        "csv",
+        "intervalos_predictivos",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".npz",
+        "decision_devcal.json",
+        "indicador_desarrollo.json",
+        "parametros_adaptativos.json",
+        "parametros_ajuste_20.json",
+        "resultados/balance_intervalos/parametros_calibrados.json",
+        "seleccion_calibracion.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'indicador_desarrollo.json').read_text(encoding='utf8')",
+        "(P / name).write_text(json.dumps(obj, indent=2, ensure_ascii=False), encoding='utf8')",
+        "(ROOT / 'resultados/balance_intervalos/parametros_calibrados.json').read_text(encoding='utf8')",
+        "csv.DictWriter(f, fieldnames=list(rr[0]))",
+        "load(seed, case)",
+        "np.load(P / f'filtrado_{phase}_{seed}_{case}.npz')",
+        "p.open('w', newline='', encoding='utf8')"
+      ]
+    },
+    {
+      "script": "examen_3/auditar_calibracion_remuestreo.py",
+      "imports": [
+        "campana",
+        "csv",
+        "estimadores",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "_mediciones.csv",
+        "_verdad.csv",
+        "auditoria_calibracion.json",
+        "modelo_termico/resultados/campana/validacion_banos_800.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'auditoria_calibracion.json').write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding='utf-8')",
+        "(ROOT.parent / 'modelo_termico/resultados/campana/validacion_banos_800.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)"
+      ]
+    },
+    {
+      "script": "examen_3/auditar_fuentes_controlada.py",
+      "imports": [
+        "csv",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "_mediciones.csv",
+        "_verdad.csv",
+        "gemelo_variable.npz",
+        "residuos_instrumentacion.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'residuos_instrumentacion.csv').open('w', newline='', encoding='utf-8')",
+        "(P / f'referencia/nominal_{seed}_mediciones.csv').open(newline='')",
+        "(P / f'referencia/nominal_{seed}_verdad.csv').open(newline='')",
+        "csv.DictReader(f)",
+        "csv.DictWriter(f, fieldnames=rows[0])",
+        "np.load(P / 'gemelo_variable.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/auditar_innovaciones_puerta.py",
+      "imports": [
+        "campana",
+        "csv",
+        "detector_puerta_fisica",
+        "estimadores",
+        "evaluar_optimizacion",
+        "json",
+        "numpy",
+        "sys"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "_mediciones.csv",
+        "_parametros_verdad.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(ROOT / f'datos/{case}_{seed}_parametros_verdad.json').read_text(encoding='utf-8')",
+        "(ROOT / f'resultados/puerta_fisica/innovaciones_{grupo}.csv').open('w', newline='', encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])"
+      ]
+    },
+    {
+      "script": "examen_3/auditar_puerta_prob_independiente.py",
+      "imports": [
+        "campana",
+        "csv",
+        "json",
+        "numpy",
+        "pathlib",
+        "puerta_probabilistica_experimental"
+      ],
+      "rutas_literales": [
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv",
+        "clasificacion_independiente.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'clasificacion_independiente.csv').open('w', newline='', encoding='utf-8')",
+        "(base / f'{case}_{seed}_parametros_verdad.json').read_text(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])"
+      ]
+    },
+    {
+      "script": "examen_3/auditar_sesgos_puerta.py",
+      "imports": [
+        "campana",
+        "estimadores",
+        "json",
+        "numpy"
+      ],
+      "rutas_literales": [
+        "_mediciones.csv",
+        "_verdad.csv",
+        "instrumentacion_desarrollo.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(ROOT / 'resultados' / 'puerta_fisica' / 'instrumentacion_desarrollo.json').write_text(json.dumps(data, indent=2), encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/auditoria_matematica.py",
+      "imports": [
+        "campana",
+        "consistencia",
+        "csv",
+        "estimadores",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "_mediciones.csv",
+        "_verdad.csv",
+        "comparacion.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / 'comparacion.csv').open('w', newline='', encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=filas[0])"
+      ]
+    },
+    {
+      "script": "examen_3/calibracion_adaptativa.py",
+      "imports": [
+        "estimadores",
+        "numpy"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "examen_3/calibrar_balance_intervalos.py",
+      "imports": [
+        "hashlib",
+        "intervalos_predictivos",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".npz",
+        "parametros_calibrados.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'parametros_calibrados.json').write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding='utf-8')",
+        "np.load(P / f'filtrado_calibracion_{seed}_{case}.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/campana.py",
+      "imports": [
+        "argparse",
+        "csv",
+        "estimadores",
+        "json",
+        "math",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".json",
+        "_estimaciones.npz",
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / f'detalle_{grupo}.json').open('w', encoding='utf-8')",
+        "(ROOT / f'datos/{escenario}_{seed}_parametros_verdad.json').open(encoding='utf-8')",
+        "csv.DictReader(f)",
+        "json.load(f)",
+        "np.savez_compressed(OUT / f'{escenario}_{seed}_estimaciones.npz', pf200=r, pf1000=r2)",
+        "p.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/cierre_independiente.py",
+      "imports": [
+        "argparse",
+        "campana",
+        "csv",
+        "estimadores",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".json",
+        "_estimaciones.npz",
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / f'detalle_{grupo}.json').open('w', encoding='utf-8')",
+        "(OUT / f'resumen_{grupo}.json').open('w', encoding='utf-8')",
+        "(ROOT / f'datos/{caso}_{seed}_parametros_verdad.json').open(encoding='utf-8')",
+        "json.load(f)",
+        "np.savez_compressed(OUT / f'{caso}_{seed}_estimaciones.npz', pf200=r, pf1000=r2)"
+      ]
+    },
+    {
+      "script": "examen_3/comparacion_ab.py",
+      "imports": [
+        "campana",
+        "csv",
+        "estimadores",
+        "json",
+        "numpy",
+        "pathlib",
+        "subprocess",
+        "sys"
+      ],
+      "rutas_literales": [
+        "_estimaciones.npz",
+        "_mediciones.csv",
+        "_verdad.csv",
+        "configuracion.json",
+        "detalle_por_trayectoria.csv",
+        "ejecucion_oficial.log",
+        "tabla_ab.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(SALIDA / 'configuracion.json').write_text(json.dumps({'semillas': list(range(101, 106)), 'dt_oficial_s': 1, 'periodo_s': 10, 'P0': P0.tolist(), 'Q': Q.tolist(), 'R': R.tolist(), 'campos_observables': CAMPOS, 'estabilida",
+        "(SALIDA / 'ejecucion_oficial.log').write_text('\\n'.join(logs) + '\\n', encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=list(filas[0]))",
+        "np.load(ROOT / f'resultados/cierre/{escenario}_{seed}_estimaciones.npz')",
+        "np.savez_compressed(SALIDA / f'oficial_{escenario}_{seed}_estimaciones.npz', pf200=pf200, pf1000=pf1000)",
+        "path.open('w', newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/comparacion_controlada.py",
+      "imports": [
+        "campana",
+        "collections",
+        "comparacion_ab",
+        "consistencia",
+        "csv",
+        "estimadores",
+        "evaluar_optimizacion",
+        "hashlib",
+        "json",
+        "matplotlib",
+        "matplotlib.pyplot",
+        "numpy",
+        "os",
+        "pathlib",
+        "random",
+        "sys",
+        "time"
+      ],
+      "rutas_literales": [
+        "_mediciones.csv",
+        "_verdad.csv",
+        "cobertura_comparada.png",
+        "configuracion.json",
+        "control_gaussiano.csv",
+        "detalle.csv",
+        "gemelo_fijo.npz",
+        "gemelo_variable.npz",
+        "tabla_comparativa.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(DEST / 'configuracion.json').write_text(json.dumps(dict(semillas=list(SEEDS), P0=P0.tolist(), Q=Q.tolist(), R=R.tolist(), hash_estimadores=sourcehash, condiciones=list(COND), referencia_puerta='nominal conocida, demas o",
+        "(DEST / 'control_gaussiano.csv').open('w', newline='', encoding='utf-8')",
+        "(DEST / 'detalle.csv').open('w', newline='', encoding='utf-8')",
+        "(DEST / 'tabla_comparativa.csv').open('w', newline='', encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=controles[0])",
+        "csv.DictWriter(f, fieldnames=fields)",
+        "csv.DictWriter(f, fieldnames=filas[0])",
+        "fig.savefig(DEST / 'cobertura_comparada.png', dpi=160)",
+        "np.load(OUT / 'gemelo_fijo.npz')",
+        "np.load(OUT / 'gemelo_variable.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/comparar_percentiles.py",
+      "imports": [
+        "campana",
+        "estimadores",
+        "json",
+        "numpy"
+      ],
+      "rutas_literales": [
+        "_101_estimaciones.npz",
+        "_101_mediciones.csv",
+        "_101_verdad.csv",
+        "comparacion_percentiles.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(p / 'comparacion_percentiles.json').write_text(json.dumps(resultados, indent=2, ensure_ascii=False), encoding='utf-8')",
+        "np.load(OUT / f'{escenario}_101_estimaciones.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/congelar_convergencia_pf.py",
+      "imports": [
+        "csv",
+        "datetime",
+        "hashlib",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "congelacion.json",
+        "desarrollo_detalle.csv",
+        "gauss_resumen.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'congelacion.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')",
+        "csv.DictReader(f)",
+        "p.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/congelar_puerta_fisica.py",
+      "imports": [
+        "campana",
+        "csv",
+        "datetime",
+        "hashlib",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "anchos_maximos_desarrollo.csv",
+        "congelacion_antes_601.json",
+        "detalle_desarrollo.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(out / 'anchos_maximos_desarrollo.csv').open(newline='', encoding='utf-8')",
+        "(out / 'congelacion_antes_601.json').write_text(json.dumps(manifest, indent=2), encoding='utf-8')",
+        "(out / 'detalle_desarrollo.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)"
+      ]
+    },
+    {
+      "script": "examen_3/congelar_remuestreo_avanzado.py",
+      "imports": [
+        "csv",
+        "datetime",
+        "hashlib",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "congelacion.json",
+        "preseleccion.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'congelacion.json').write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding='utf-8')",
+        "(P / 'preseleccion.json').read_text(encoding='utf-8')",
+        "csv.DictReader(f)",
+        "path.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/consistencia.py",
+      "imports": [
+        "estimadores",
+        "json",
+        "numpy",
+        "pathlib",
+        "time"
+      ],
+      "rutas_literales": [
+        "consistencia_gaussiana.json"
+      ],
+      "operaciones_entrada_salida": [
+        "out.open('w', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/convergencia_pf.py",
+      "imports": [
+        "consistencia",
+        "csv",
+        "estimadores",
+        "inspect",
+        "numpy",
+        "os",
+        "pathlib",
+        "time"
+      ],
+      "rutas_literales": [
+        ".csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / f'gauss_{seed}.csv').open('w', newline='', encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])"
+      ]
+    },
+    {
+      "script": "examen_3/curvas_adaptativo.py",
+      "imports": [
+        "calibracion_adaptativa",
+        "campana",
+        "csv",
+        "json",
+        "numpy"
+      ],
+      "rutas_literales": [
+        ".npz",
+        "curvas_cobertura_ancho.csv",
+        "parametros_adaptativos.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'curvas_cobertura_ancho.csv').open('w', encoding='utf8', newline='')",
+        "(P / 'parametros_adaptativos.json').read_text(encoding='utf8')",
+        "csv.DictWriter(f, fieldnames=rows[0])",
+        "np.load(P / f'filtrado_prueba_{seed}_{case}.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/detector_puerta_fisica.py",
+      "imports": [
+        "estimadores",
+        "numpy"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "examen_3/diagnosticar_adaptativo.py",
+      "imports": [
+        "csv",
+        "intervalos_predictivos",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".npz",
+        "asociaciones_desarrollo.csv",
+        "indicador_desarrollo.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'asociaciones_desarrollo.csv').open('w', newline='', encoding='utf-8')",
+        "(P / 'indicador_desarrollo.json').write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])",
+        "np.load(P / f'filtrado_desarrollo_{seed}_{case}.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/diagnosticar_balance_intervalos.py",
+      "imports": [
+        "csv",
+        "intervalos_predictivos",
+        "numpy",
+        "pathlib",
+        "scipy.special"
+      ],
+      "rutas_literales": [
+        ".npz",
+        "diagnostico_desarrollo.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'diagnostico_desarrollo.csv').open('w', newline='', encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])",
+        "np.load(P / f'filtrado_desarrollo_{seed}_{case}.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/diagnosticar_modelo.py",
+      "imports": [
+        "csv",
+        "estimadores",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "_101_mediciones.csv",
+        "_101_verdad.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "csv.DictReader(f)",
+        "p.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/diagnosticar_p0.py",
+      "imports": [
+        "csv",
+        "estimadores",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "_101_mediciones.csv",
+        "_101_verdad.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "csv.DictReader(f)",
+        "p.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/diagnostico_candidatos_pf.py",
+      "imports": [
+        "campana",
+        "csv",
+        "diagnostico_proceso",
+        "estimadores",
+        "json",
+        "numpy"
+      ],
+      "rutas_literales": [
+        ".npz",
+        "_estimaciones.npz",
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv",
+        "candidatos_pf_puerta_oculta.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / 'candidatos_pf_puerta_oculta.csv').open('w', newline='', encoding='utf-8')",
+        "(ROOT / f'datos/{caso}_{seed}_parametros_verdad.json').open(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=filas[0])",
+        "json.load(f)",
+        "np.load(ROOT / f'resultados/cierre/{caso}_{seed}_estimaciones.npz')",
+        "np.savez_compressed(OUT / f'candidato_{candidato}_{seed}.npz', pf200=ejecuciones[candidato][200][0], pf1000=ejecuciones[candidato][1000][0])"
+      ]
+    },
+    {
+      "script": "examen_3/diagnostico_cierre.py",
+      "imports": [
+        "campana",
+        "estimadores",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "_mediciones.csv",
+        "_verdad.csv",
+        "diagnostico_desarrollo.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(out / 'diagnostico_desarrollo.json').write_text(json.dumps(resultados, indent=2, ensure_ascii=False), encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/diagnostico_diversidad.py",
+      "imports": [
+        "consistencia",
+        "csv",
+        "estimadores",
+        "json",
+        "numpy",
+        "pathlib",
+        "time"
+      ],
+      "rutas_literales": [
+        "diversidad_puntos.csv",
+        "diversidad_resumen.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / nombre).open('w', newline='', encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=datos[0])"
+      ]
+    },
+    {
+      "script": "examen_3/diagnostico_fuentes.py",
+      "imports": [
+        "campana",
+        "estimadores",
+        "json",
+        "numpy",
+        "scipy.stats"
+      ],
+      "rutas_literales": [
+        "_mediciones.csv",
+        "_verdad.csv",
+        "diagnostico_fuentes.json",
+        "resultados/cierre/diagnostico_desarrollo.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / 'diagnostico_fuentes.json').write_text(json.dumps(resultado, indent=2, ensure_ascii=False), encoding='utf-8')",
+        "(ROOT / 'resultados/cierre/diagnostico_desarrollo.json').read_text(encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/diagnostico_innovaciones.py",
+      "imports": [
+        "campana",
+        "estimadores",
+        "json",
+        "numpy"
+      ],
+      "rutas_literales": [
+        "_estimaciones.npz",
+        "_mediciones.csv",
+        "innovaciones.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / 'innovaciones.json').open('w', encoding='utf-8')",
+        "np.load(OUT / f'{caso}_{seed}_estimaciones.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/diagnostico_proceso.py",
+      "imports": [
+        "campana",
+        "csv",
+        "estimadores",
+        "json",
+        "numpy",
+        "pathlib",
+        "time"
+      ],
+      "rutas_literales": [
+        "_estimaciones.npz",
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv",
+        "diagnostico_kf_candidatos.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / 'diagnostico_kf_candidatos.csv').open('w', newline='', encoding='utf-8')",
+        "(ROOT / f'datos/{caso}_{seed}_parametros_verdad.json').open(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=filas[0])",
+        "json.load(f)",
+        "np.load(ROOT / f'resultados/cierre/{caso}_{seed}_estimaciones.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/diagnostico_puerta_fisica.py",
+      "imports": [
+        "campana",
+        "csv",
+        "estimadores",
+        "json",
+        "numpy",
+        "pathlib",
+        "time"
+      ],
+      "rutas_literales": [
+        ".npz",
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv",
+        "potencial.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / 'potencial.csv').open('w', newline='', encoding='utf-8')",
+        "(ROOT / f'datos/puerta_oculta_{seed}_parametros_verdad.json').read_text(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])",
+        "np.savez_compressed(OUT / f'{seed}_{mode}_{n}.npz', r=r)"
+      ]
+    },
+    {
+      "script": "examen_3/estimadores.py",
+      "imports": [
+        "argparse",
+        "csv",
+        "functools",
+        "math",
+        "numpy",
+        "pathlib",
+        "scipy.linalg",
+        "scipy.special",
+        "time"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": [
+        "a.mediciones.open(newline='', encoding='utf-8')",
+        "a.out.open('w', newline='', encoding='utf-8')",
+        "csv.DictReader(f)"
+      ]
+    },
+    {
+      "script": "examen_3/estres_adaptativo.py",
+      "imports": [
+        "calibracion_adaptativa",
+        "campana",
+        "csv",
+        "estimadores",
+        "filtrar_balance_intervalos",
+        "importlib.util",
+        "json",
+        "numpy",
+        "sys"
+      ],
+      "rutas_literales": [
+        "alarmas_estres_independiente.json",
+        "parametros_adaptativos.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'alarmas_estres_independiente.json').write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding='utf8')",
+        "(P / 'parametros_adaptativos.json').read_text(encoding='utf8')"
+      ]
+    },
+    {
+      "script": "examen_3/estres_alarmas.py",
+      "imports": [
+        "campana",
+        "csv",
+        "estimadores",
+        "importlib.util",
+        "json",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib",
+        "sys"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "estimaciones.npz",
+        "estres_alarmas.png",
+        "mediciones.csv",
+        "resumen.json",
+        "verdad.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / 'mediciones.csv').open(newline='', encoding='utf-8')",
+        "(OUT / 'resumen.json').write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding='utf-8')",
+        "(OUT / 'verdad.csv').open(newline='', encoding='utf-8')",
+        "(OUT / f'{nombre}.csv').open('w', newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "csv.DictWriter(f, fieldnames=filas[0].keys())",
+        "fig.savefig(OUT / 'estres_alarmas.png', dpi=150)",
+        "np.savez_compressed(OUT / 'estimaciones.npz', pf200=r, pf1000=r2)"
+      ]
+    },
+    {
+      "script": "examen_3/estres_balance_intervalos.py",
+      "imports": [
+        "campana",
+        "csv",
+        "estimadores",
+        "intervalos_predictivos",
+        "json",
+        "numpy",
+        "pathlib",
+        "puerta_probabilistica_experimental"
+      ],
+      "rutas_literales": [
+        "estimaciones.npz",
+        "estres_909_alarmas.json",
+        "mediciones.csv",
+        "parametros_calibrados.json",
+        "verdad.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'estres_909_alarmas.json').write_text(json.dumps({'tipo': 'ESTRES PREEXISTENTE, NO OFICIAL, 12 h de falla; nunca utilizado para ajuste o prueba', 'semilla': 909, 'max_Tp_C': float(y.max()), 'resultados': out}, inden",
+        "(P / 'parametros_calibrados.json').read_text(encoding='utf-8')",
+        "(S / 'mediciones.csv').open(newline='', encoding='utf-8')",
+        "(S / 'verdad.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "csv.DictReader(z)",
+        "np.load(S / 'estimaciones.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/estudio_remuestreo.py",
+      "imports": [
+        "estimadores",
+        "functools",
+        "inspect",
+        "numpy"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "examen_3/evaluar.py",
+      "imports": [
+        "csv",
+        "json",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib",
+        "time"
+      ],
+      "rutas_literales": [
+        "_101_comparacion.png",
+        "_101_estimaciones.csv",
+        "_101_verdad.csv",
+        "resultados/metricas_101.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(ROOT / 'resultados/metricas_101.json').open('w', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "fig.savefig(ROOT / f'resultados/{escenario}_101_comparacion.png', dpi=150)",
+        "p.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/evaluar_adaptativo.py",
+      "imports": [
+        "calibracion_adaptativa",
+        "campana",
+        "csv",
+        "intervalos_predictivos",
+        "json",
+        "math",
+        "numpy",
+        "time"
+      ],
+      "rutas_literales": [
+        ".npz",
+        "alarmas_oficiales.json",
+        "frontera_cobertura_ancho.csv",
+        "metricas_por_trayectoria.csv",
+        "parametros_adaptativos.json",
+        "resumen_por_escenario.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'alarmas_oficiales.json').write_text(json.dumps(alarms, indent=2, ensure_ascii=False), encoding='utf8')",
+        "(P / 'parametros_adaptativos.json').read_text(encoding='utf8')",
+        "(P / name).open('w', newline='', encoding='utf8')",
+        "csv.DictWriter(f, fieldnames=list(rows[0]))",
+        "np.load(P / f'filtrado_prueba_{seed}_{case}.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/evaluar_balance_intervalos.py",
+      "imports": [
+        "campana",
+        "collections",
+        "csv",
+        "diagnosticar_balance_intervalos",
+        "intervalos_predictivos",
+        "json",
+        "numpy",
+        "pathlib",
+        "time"
+      ],
+      "rutas_literales": [
+        ".npz",
+        "alarmas_prueba.json",
+        "ancho_requerido_prueba.csv",
+        "frontera_detalle.csv",
+        "frontera_resumen.csv",
+        "parametros_calibrados.json",
+        "prueba_detalle.csv",
+        "prueba_resumen.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'alarmas_prueba.json').write_text(json.dumps(alarms, indent=2, ensure_ascii=False), encoding='utf-8')",
+        "(P / 'parametros_calibrados.json').read_text(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=fields)",
+        "np.load(P / f'filtrado_prueba_{seed}_{case}.npz')",
+        "path.open('w', newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/evaluar_convergencia_gemelo.py",
+      "imports": [
+        "campana",
+        "convergencia_pf",
+        "csv",
+        "estimadores",
+        "evaluar_optimizacion",
+        "json",
+        "numpy",
+        "os",
+        "pathlib",
+        "time"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(DATA / f'{case}_{seed}_parametros_verdad.json').read_text(encoding='utf-8')",
+        "(OUT / f'{phase}_gemelo_{seed}.csv').open('w', newline='', encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])"
+      ]
+    },
+    {
+      "script": "examen_3/evaluar_optimizacion.py",
+      "imports": [
+        "argparse",
+        "campana",
+        "csv",
+        "estimadores",
+        "json",
+        "numpy",
+        "pathlib",
+        "time"
+      ],
+      "rutas_literales": [
+        ".csv",
+        ".json",
+        ".npz",
+        "_estimaciones.npz",
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv",
+        "resultados/cierre/detalle_desarrollo.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / f'detalle_{grupo}.json').write_text(json.dumps({'filas': filas, 'fallas': fallas}, ensure_ascii=False, indent=2, allow_nan=False), encoding='utf-8')",
+        "(OUT / f'tabla_{grupo}.csv').open('w', newline='', encoding='utf-8')",
+        "(ROOT / 'resultados/cierre/detalle_desarrollo.json').read_text(encoding='utf-8')",
+        "(ROOT / f'datos/{caso}_{seed}_parametros_verdad.json').open(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=cols)",
+        "json.load(f)",
+        "np.load(ROOT / f'resultados/cierre/{caso}_{seed}_estimaciones.npz')",
+        "np.savez_compressed(OUT / f'{grupo}_{caso}_{seed}.npz', **{f'{m}_{n}': v for (m, n), v in estimados.items()})"
+      ]
+    },
+    {
+      "script": "examen_3/evaluar_puerta_fisica.py",
+      "imports": [
+        "campana",
+        "csv",
+        "detector_puerta_fisica",
+        "estimadores",
+        "evaluar_optimizacion",
+        "json",
+        "numpy",
+        "sys",
+        "time"
+      ],
+      "rutas_literales": [
+        ".csv",
+        ".json",
+        ".npz",
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / f'detalle_{grupo}.csv').open('w', newline='', encoding='utf-8')",
+        "(OUT / f'detector_{grupo}.json').write_text(json.dumps(det, indent=2), encoding='utf-8')",
+        "(ROOT / f'datos/{case}_{seed}_parametros_verdad.json').read_text(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])",
+        "np.savez_compressed(OUT / f'detector_{case}_{seed}.npz', trace=trace)"
+      ]
+    },
+    {
+      "script": "examen_3/evaluar_puerta_probabilistica.py",
+      "imports": [
+        "campana",
+        "csv",
+        "estimadores",
+        "evaluar_optimizacion",
+        "json",
+        "numpy",
+        "os",
+        "pathlib",
+        "puerta_probabilistica_experimental",
+        "time"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / f'puerta_prob_{phase}_{seed}.csv').open('w', newline='', encoding='utf-8')",
+        "(base / f'{case}_{seed}_parametros_verdad.json').read_text(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])"
+      ]
+    },
+    {
+      "script": "examen_3/evaluar_puerta_prob_perturbada.py",
+      "imports": [
+        "campana",
+        "csv",
+        "estimadores",
+        "evaluar_puerta_probabilistica",
+        "json",
+        "numpy",
+        "os",
+        "pathlib",
+        "puerta_probabilistica_experimental",
+        "time"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / f'puerta_prob_perturbada_independiente_{seed}.csv').open('w', newline='', encoding='utf-8')",
+        "(base / f'{case}_{seed}_parametros_verdad.json').read_text(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])"
+      ]
+    },
+    {
+      "script": "examen_3/evaluar_puerta_prob_pf.py",
+      "imports": [
+        "campana",
+        "csv",
+        "json",
+        "numpy",
+        "os",
+        "pathlib",
+        "puerta_probabilistica_experimental",
+        "time"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / f'puerta_prob_pf_{phase}_{seed}.csv').open('w', newline='', encoding='utf-8')",
+        "(base / f'{case}_{seed}_parametros_verdad.json').read_text(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])"
+      ]
+    },
+    {
+      "script": "examen_3/evaluar_remuestreo_gemelo.py",
+      "imports": [
+        "campana",
+        "csv",
+        "estimadores",
+        "estudio_remuestreo",
+        "evaluar_optimizacion",
+        "json",
+        "numpy",
+        "os",
+        "pathlib",
+        "time"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv",
+        "congelacion.json",
+        "preseleccion.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / ('preseleccion.json' if phase == 'desarrollo' else 'congelacion.json')).read_text(encoding='utf-8')",
+        "(P / f'{phase}_gemelo_{seed}.csv').open('w', newline='', encoding='utf-8')",
+        "(base / f'{case}_{seed}_parametros_verdad.json').read_text(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])"
+      ]
+    },
+    {
+      "script": "examen_3/filtrar_adaptativo.py",
+      "imports": [
+        "calibracion_adaptativa",
+        "campana",
+        "estimadores",
+        "filtrar_balance_intervalos",
+        "hashlib",
+        "json",
+        "numpy",
+        "os",
+        "pathlib",
+        "time"
+      ],
+      "rutas_literales": [
+        ".json",
+        ".npz"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / f'eventos_{phase}.json').read_text(encoding='utf-8')",
+        "np.load(P / f'gemelo_{phase}.npz')",
+        "np.savez_compressed(P / f'filtrado_{phase}_{seed}_{case}.npz', tp=tp, estable=stable, posterior=post, indicadores=feat, tiempos=clock)"
+      ]
+    },
+    {
+      "script": "examen_3/filtrar_balance_intervalos.py",
+      "imports": [
+        "campana",
+        "csv",
+        "estimadores",
+        "hashlib",
+        "json",
+        "numpy",
+        "os",
+        "pathlib",
+        "puerta_probabilistica_experimental",
+        "time"
+      ],
+      "rutas_literales": [
+        ".json",
+        ".npz",
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "_verdad.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / f'eventos_{phase}.json').read_text(encoding='utf-8')",
+        "(ROOT / f'datos/{case}_{seed}_parametros_verdad.json').read_text(encoding='utf-8')",
+        "np.load(P / f'gemelo_{phase}.npz')",
+        "np.savez_compressed(P / f'filtrado_{phase}_{seed}_{case}.npz', tp=tp, estable=mask, baseline=output['baseline'], fisico=output['fisico'], tiempo_baseline=clocks['baseline'], tiempo_fisico=clocks['fisico'])"
+      ]
+    },
+    {
+      "script": "examen_3/gauss_remuestreo_avanzado.py",
+      "imports": [
+        "consistencia",
+        "csv",
+        "estudio_remuestreo",
+        "numpy",
+        "os",
+        "pathlib",
+        "time"
+      ],
+      "rutas_literales": [
+        ".csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / f'gauss_{seed}.csv').open('w', newline='', encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])"
+      ]
+    },
+    {
+      "script": "examen_3/generar_adaptativo.py",
+      "imports": [
+        "json",
+        "numpy",
+        "os",
+        "pathlib",
+        "simulador"
+      ],
+      "rutas_literales": [
+        ".json",
+        ".npz"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / f'eventos_{phase}.json').write_text(json.dumps(d['puertas']), encoding='utf-8')",
+        "np.savez_compressed(P / f'gemelo_{phase}.npz', semillas=np.array(seeds), **{k: d[k] for k in ('estados', 'potencias', 'puertas_muestra', 'ambiente', 'errores', 'pared_error')})"
+      ]
+    },
+    {
+      "script": "examen_3/generar_balance_intervalos.py",
+      "imports": [
+        "json",
+        "numpy",
+        "os",
+        "pathlib",
+        "simulador"
+      ],
+      "rutas_literales": [
+        ".json",
+        ".npz"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / f'eventos_{phase}.json').write_text(json.dumps(d['puertas']), encoding='utf-8')",
+        "np.savez_compressed(P / f'gemelo_{phase}.npz', semillas=np.array(seeds), **{k: d[k] for k in ('estados', 'potencias', 'puertas_muestra', 'ambiente', 'errores', 'pared_error')})"
+      ]
+    },
+    {
+      "script": "examen_3/generar_comparacion_controlada.py",
+      "imports": [
+        "importlib.util",
+        "json",
+        "numpy",
+        "pathlib",
+        "subprocess",
+        "sys"
+      ],
+      "rutas_literales": [
+        ".json",
+        ".npz"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / f'eventos_{label}.json').write_text(json.dumps(d['puertas']), encoding='utf-8')",
+        "np.savez_compressed(OUT / f'gemelo_{label}.npz', **{k: d[k] for k in ('estados', 'potencias', 'puertas_muestra', 'ambiente', 'parametros', 'errores', 'pared_error')})"
+      ]
+    },
+    {
+      "script": "examen_3/graficar_adaptativo.py",
+      "imports": [
+        "csv",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "cobertura_ancho_estable.png",
+        "resumen_por_escenario.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'resumen_por_escenario.csv').open(encoding='utf8', newline='')",
+        "csv.DictReader(f)",
+        "fig.savefig(P / 'cobertura_ancho_estable.png', dpi=160, bbox_inches='tight')"
+      ]
+    },
+    {
+      "script": "examen_3/graficar_balance_intervalos.py",
+      "imports": [
+        "csv",
+        "matplotlib",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "comparacion_intervalos.png",
+        "frontera_cobertura_ancho.png",
+        "frontera_resumen.csv",
+        "prueba_resumen.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / name).open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "fig.savefig(P / 'comparacion_intervalos.png', dpi=160)",
+        "fig.savefig(P / 'frontera_cobertura_ancho.png', dpi=160)"
+      ]
+    },
+    {
+      "script": "examen_3/graficar_campana.py",
+      "imports": [
+        "campana",
+        "csv",
+        "matplotlib.pyplot",
+        "numpy"
+      ],
+      "rutas_literales": [
+        "comparacion_prueba.png",
+        "tabla_comparacion.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / 'tabla_comparacion.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "fig.savefig(OUT / 'comparacion_prueba.png', dpi=160)"
+      ]
+    },
+    {
+      "script": "examen_3/graficar_cierre.py",
+      "imports": [
+        "cierre_independiente",
+        "json",
+        "matplotlib.pyplot",
+        "numpy"
+      ],
+      "rutas_literales": [
+        "cobertura_independiente.png",
+        "resumen_final.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / 'resumen_final.json').read_text(encoding='utf-8')",
+        "fig.savefig(OUT / 'cobertura_independiente.png', dpi=160)"
+      ]
+    },
+    {
+      "script": "examen_3/graficar_optimizacion.py",
+      "imports": [
+        "csv",
+        "evaluar_optimizacion",
+        "matplotlib.pyplot",
+        "numpy"
+      ],
+      "rutas_literales": [
+        "cobertura_ancho_final.png",
+        "tabla_final.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / 'tabla_final.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "fig.savefig(OUT / 'cobertura_ancho_final.png', dpi=160)"
+      ]
+    },
+    {
+      "script": "examen_3/incertidumbre_balance_intervalos.py",
+      "imports": [
+        "collections",
+        "csv",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "global_por_trayectoria.csv",
+        "global_resumen.csv",
+        "incertidumbre_coberturas.csv",
+        "prueba_detalle.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "csv.DictReader(f)",
+        "csv.DictWriter(f, fieldnames=keys)",
+        "p.open(newline='', encoding='utf-8')",
+        "path.open('w', newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/intervalos_predictivos.py",
+      "imports": [
+        "numpy"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "examen_3/puerta_probabilistica_experimental.py",
+      "imports": [
+        "estimadores",
+        "functools",
+        "inspect",
+        "numpy"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "examen_3/replicas_remuestreo.py",
+      "imports": [
+        "consistencia",
+        "csv",
+        "gauss_remuestreo_avanzado",
+        "json",
+        "os"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "preseleccion.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'preseleccion.json').read_text(encoding='utf-8')",
+        "(P / f'replicas_{seed}.csv').open('w', newline='', encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=rows[0])"
+      ]
+    },
+    {
+      "script": "examen_3/resumir_campana.py",
+      "imports": [
+        "campana",
+        "csv",
+        "json",
+        "math",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".json",
+        "tabla_comparacion.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / 'tabla_comparacion.csv').open('w', newline='', encoding='utf-8')",
+        "(OUT / f'detalle_{grupo}.json').open(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=resumen[0].keys())",
+        "json.load(f)"
+      ]
+    },
+    {
+      "script": "examen_3/resumir_cierre.py",
+      "imports": [
+        "cierre_independiente",
+        "csv",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".json",
+        "antes_despues_desarrollo.csv",
+        "detalle_desarrollo.json",
+        "tabla_cierre.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / 'antes_despues_desarrollo.csv').open('w', newline='', encoding='utf-8')",
+        "(OUT / 'detalle_desarrollo.json').read_text(encoding='utf-8')",
+        "(OUT / 'tabla_cierre.csv').open('w', newline='', encoding='utf-8')",
+        "(OUT / f'resumen_{grupo}.json').read_text(encoding='utf-8')",
+        "(ROOT / 'resultados' / 'campana' / 'detalle_desarrollo.json').read_text(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=columnas)",
+        "csv.DictWriter(f, fieldnames=comparacion[0])"
+      ]
+    },
+    {
+      "script": "examen_3/resumir_comparacion_controlada.py",
+      "imports": [
+        "collections",
+        "csv",
+        "json",
+        "matplotlib",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "cobertura_comparada.png",
+        "configuracion.json",
+        "contrastes_emparejados.csv",
+        "control_gaussiano.csv",
+        "detalle.csv",
+        "tabla_comparativa.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'configuracion.json').write_text(json.dumps(config, indent=2, ensure_ascii=False), encoding='utf-8')",
+        "(P / f'parte_{seed}' / 'configuracion.json').read_text(encoding='utf-8')",
+        "csv.DictReader(f)",
+        "csv.DictWriter(f, fieldnames=fields)",
+        "fig.savefig(P / 'cobertura_comparada.png', dpi=160)",
+        "p.open(newline='', encoding='utf-8')",
+        "path.open('w', newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/resumir_convergencia_pf.py",
+      "imports": [
+        "collections",
+        "csv",
+        "glob",
+        "matplotlib",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib",
+        "sys"
+      ],
+      "rutas_literales": [
+        "_detalle.csv",
+        "_gemelo_*.csv",
+        "_resumen.csv",
+        "cobertura_gemelo.png",
+        "convergencia_gaussiana.png",
+        "gauss_21*.csv",
+        "gauss_detalle.csv",
+        "gauss_resumen.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "csv.DictReader(f)",
+        "csv.DictWriter(f, fieldnames=fields)",
+        "fig.savefig(P / 'cobertura_gemelo.png', dpi=150)",
+        "fig.savefig(P / 'convergencia_gaussiana.png', dpi=150)",
+        "path.open('w', newline='', encoding='utf-8')",
+        "path.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/resumir_optimizacion.py",
+      "imports": [
+        "csv",
+        "evaluar_optimizacion",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".json",
+        ".npz",
+        "criterio_adopcion.json",
+        "tabla_comparacion_optimizada.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / 'criterio_adopcion.json').write_text(json.dumps(resultado, indent=2, ensure_ascii=False), encoding='utf-8')",
+        "(OUT / 'tabla_comparacion_optimizada.csv').open('w', newline='', encoding='utf-8')",
+        "(OUT / f'detalle_{grupo}.json').open(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=columnas)",
+        "json.load(f)",
+        "np.load(OUT / f'{grupo}_nominal_{seed}.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/resumir_puerta_fisica.py",
+      "imports": [
+        "campana",
+        "collections",
+        "csv",
+        "numpy",
+        "sys"
+      ],
+      "rutas_literales": [
+        ".csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(p / f'detalle_{grupo}.csv').open(newline='', encoding='utf-8')",
+        "(p / f'resumen_{grupo}.csv').open('w', newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "csv.DictWriter(f, fieldnames=fields)"
+      ]
+    },
+    {
+      "script": "examen_3/resumir_remuestreo_avanzado.py",
+      "imports": [
+        "collections",
+        "csv",
+        "json",
+        "matplotlib",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "cobertura_independiente.png",
+        "comparacion_remuestreo.png",
+        "gauss_resumen.csv",
+        "independiente_detalle.csv",
+        "independiente_resumen.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "csv.DictReader(f)",
+        "csv.DictWriter(f, fieldnames=fields)",
+        "fig.savefig(P / 'cobertura_independiente.png', dpi=160)",
+        "fig.savefig(P / 'comparacion_remuestreo.png', dpi=160)",
+        "p.open('w', newline='', encoding='utf-8')",
+        "p.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/robusto_ajustar.py",
+      "imports": [
+        "campana",
+        "csv",
+        "intervalos_predictivos",
+        "json",
+        "numpy"
+      ],
+      "rutas_literales": [
+        ".npz",
+        "cuantiles_calibracion.csv",
+        "parametros_congelados.json",
+        "resultados/balance_intervalos/parametros_calibrados.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'cuantiles_calibracion.csv').open('w', encoding='utf8', newline='')",
+        "(P / 'parametros_congelados.json').write_text(json.dumps(params, indent=2, ensure_ascii=False), encoding='utf8')",
+        "(ROOT / 'resultados/balance_intervalos/parametros_calibrados.json').read_text(encoding='utf8')",
+        "csv.DictWriter(f, fieldnames=diagnostics[0])",
+        "np.load(P / f'filtrado_calibracion_{seed}_{case}.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/robusto_decidir.py",
+      "imports": [
+        "csv",
+        "json",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "alarmas_estres.json",
+        "decision_final.json",
+        "diferencias_pareadas.csv",
+        "resumen_por_escenario.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'alarmas_estres.json').read_text(encoding='utf8')",
+        "(P / 'decision_final.json').write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding='utf8')",
+        "(P / 'diferencias_pareadas.csv').open(encoding='utf8')",
+        "(P / 'resumen_por_escenario.csv').open(encoding='utf8')",
+        "csv.DictReader((P / 'diferencias_pareadas.csv').open(encoding='utf8'))",
+        "csv.DictReader((P / 'resumen_por_escenario.csv').open(encoding='utf8'))"
+      ]
+    },
+    {
+      "script": "examen_3/robusto_estres.py",
+      "imports": [
+        "campana",
+        "estimadores",
+        "filtrar_balance_intervalos",
+        "importlib.util",
+        "json",
+        "numpy",
+        "sys"
+      ],
+      "rutas_literales": [
+        "alarmas_estres.json",
+        "parametros_congelados.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'alarmas_estres.json').write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding='utf8')",
+        "(P / 'parametros_congelados.json').read_text(encoding='utf8')"
+      ]
+    },
+    {
+      "script": "examen_3/robusto_evaluar.py",
+      "imports": [
+        "campana",
+        "csv",
+        "json",
+        "numpy",
+        "time"
+      ],
+      "rutas_literales": [
+        ".npz",
+        "alarmas_oficiales.json",
+        "diferencias_pareadas.csv",
+        "metricas_por_trayectoria.csv",
+        "parametros_congelados.json",
+        "resumen_por_escenario.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'alarmas_oficiales.json').write_text(json.dumps(alarms, indent=2, ensure_ascii=False), encoding='utf8')",
+        "(P / 'parametros_congelados.json').read_text(encoding='utf8')",
+        "(P / name).open('w', encoding='utf8', newline='')",
+        "csv.DictWriter(f, fieldnames=rows[0])",
+        "np.load(P / f'filtrado_prueba_{seed}_{case}.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/robusto_grafica.py",
+      "imports": [
+        "csv",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "cobertura_ancho_robusto.png",
+        "resumen_por_escenario.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'resumen_por_escenario.csv').open(encoding='utf8', newline='')",
+        "csv.DictReader(f)",
+        "fig.savefig(P / 'cobertura_ancho_robusto.png', dpi=160, bbox_inches='tight')"
+      ]
+    },
+    {
+      "script": "examen_3/robusto_lotes.py",
+      "imports": [
+        "campana",
+        "estimadores",
+        "filtrar_balance_intervalos",
+        "hashlib",
+        "importlib.util",
+        "json",
+        "numpy",
+        "os",
+        "pathlib",
+        "sys",
+        "time"
+      ],
+      "rutas_literales": [
+        ".json",
+        ".npz"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / f'eventos_{phase}.json').read_text(encoding='utf8')",
+        "(P / f'eventos_{phase}.json').write_text(json.dumps(d['puertas']), encoding='utf8')",
+        "np.load(P / f'gemelo_{phase}.npz')",
+        "np.savez_compressed(P / f'filtrado_{phase}_{seed}_{case}.npz', tp=tp, estable=stable, posterior=post, tiempos=np.array([clocks[0]['kf_ns'], clocks[0]['pf_ns'], clocks[1]['pf_ns']]))",
+        "np.savez_compressed(P / f'gemelo_{phase}.npz', semillas=np.array(seeds), **{k: d[k] for k in ('estados', 'potencias', 'puertas_muestra', 'ambiente', 'errores', 'pared_error')})"
+      ]
+    },
+    {
+      "script": "examen_3/robusto_verificar.py",
+      "imports": [
+        "campana",
+        "csv",
+        "hashlib",
+        "json",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "manifiesto.json",
+        "metricas_por_trayectoria.csv",
+        "parametros_congelados.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'manifiesto.json').read_text(encoding='utf8')",
+        "(P / 'metricas_por_trayectoria.csv').open(encoding='utf8')",
+        "(P / 'parametros_congelados.json').read_text(encoding='utf8')",
+        "csv.DictReader((P / 'metricas_por_trayectoria.csv').open(encoding='utf8'))"
+      ]
+    },
+    {
+      "script": "examen_3/seleccionar_remuestreo_avanzado.py",
+      "imports": [
+        "collections",
+        "csv",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "gauss_detalle.csv",
+        "gauss_resumen.csv",
+        "preseleccion.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'preseleccion.json').write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding='utf-8')",
+        "(P / f'gauss_{seed}.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "csv.DictWriter(f, fieldnames=fields)",
+        "path.open('w', newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/senales_ab.py",
+      "imports": [
+        "campana",
+        "comparacion_ab",
+        "json",
+        "numpy"
+      ],
+      "rutas_literales": [
+        "_mediciones.csv",
+        "_verdad.csv",
+        "senales_descriptivas.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(SALIDA / 'senales_descriptivas.json').write_text(json.dumps({'orden_canales': ['RTD', 'NTC', 'pared'], 'resumen': resumen, 'detalles': detalles}, ensure_ascii=False, indent=2), encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/sensibilidad_pf_auditoria.py",
+      "imports": [
+        "consistencia",
+        "estimadores",
+        "numpy"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "examen_3/simulador.py",
+      "imports": [
+        "argparse",
+        "campana",
+        "csv",
+        "json",
+        "pathlib",
+        "sys"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "_parametros_verdad.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(destino / f'{escenario}_{seed}_parametros_verdad.json').open('w', encoding='utf-8')",
+        "(destino / f'{escenario}_{seed}_{sufijo}.csv').open('w', newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/validar_comparacion_controlada.py",
+      "imports": [
+        "csv",
+        "hashlib",
+        "json",
+        "numpy",
+        "pathlib",
+        "verificar_comparacion_controlada"
+      ],
+      "rutas_literales": [
+        "configuracion.json",
+        "control_gaussiano.csv",
+        "detalle.csv",
+        "tabla_comparativa.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'configuracion.json').read_text(encoding='utf-8')",
+        "(P / name).open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)"
+      ]
+    },
+    {
+      "script": "examen_3/verificar.py",
+      "imports": [
+        "csv",
+        "estimadores",
+        "numpy",
+        "pathlib",
+        "scipy.linalg"
+      ],
+      "rutas_literales": [
+        "_101_estimaciones.csv",
+        "_101_mediciones.csv",
+        "_101_verdad.csv",
+        "datos/nominal_101_mediciones.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "csv.DictReader(f)",
+        "ruta.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/verificar_ab.py",
+      "imports": [
+        "campana",
+        "comparacion_ab",
+        "csv",
+        "estimadores",
+        "numpy"
+      ],
+      "rutas_literales": [
+        "_estimaciones.npz",
+        "_mediciones.csv",
+        "_verdad.csv",
+        "detalle_por_trayectoria.csv",
+        "tabla_ab.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(SALIDA / 'detalle_por_trayectoria.csv').open(encoding='utf-8', newline='')",
+        "(SALIDA / 'tabla_ab.csv').open(encoding='utf-8', newline='')",
+        "csv.DictReader(f)",
+        "np.load(salida)"
+      ]
+    },
+    {
+      "script": "examen_3/verificar_adaptativo_final.py",
+      "imports": [
+        "calibracion_adaptativa",
+        "campana",
+        "consistencia",
+        "estimadores",
+        "hashlib",
+        "json",
+        "numpy"
+      ],
+      "rutas_literales": [
+        "_*.npz",
+        "manifiesto_congelado.json",
+        "parametros_adaptativos.json",
+        "resultados/balance_intervalos/parametros_calibrados.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'manifiesto_congelado.json').read_text(encoding='utf8')",
+        "(P / 'parametros_adaptativos.json').read_text(encoding='utf8')",
+        "(ROOT / 'resultados/balance_intervalos/parametros_calibrados.json').read_text(encoding='utf8')"
+      ]
+    },
+    {
+      "script": "examen_3/verificar_analisis_balance.py",
+      "imports": [
+        "collections",
+        "csv",
+        "hashlib",
+        "intervalos_predictivos",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".npz",
+        "alarmas_prueba.json",
+        "ancho_requerido_prueba.csv",
+        "filtrado_prueba_470001_puerta_oculta.npz",
+        "frontera_detalle.csv",
+        "incertidumbre_coberturas.csv",
+        "parametros_calibrados.json",
+        "prueba_detalle.csv",
+        "prueba_resumen.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'alarmas_prueba.json').read_text(encoding='utf-8')",
+        "(P / 'parametros_calibrados.json').read_text(encoding='utf-8')",
+        "(P / name).open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "np.load(P / 'filtrado_prueba_470001_puerta_oculta.npz')",
+        "np.load(P / f'filtrado_calibracion_{seed}_{case}.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/verificar_anchos_puerta_fisica.py",
+      "imports": [
+        "campana",
+        "csv",
+        "detector_puerta_fisica",
+        "estimadores",
+        "json",
+        "numpy"
+      ],
+      "rutas_literales": [
+        "_mediciones.csv",
+        "_parametros_verdad.json",
+        "resultados/puerta_fisica/anchos_maximos_desarrollo.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(ROOT / 'resultados/puerta_fisica/anchos_maximos_desarrollo.csv').open('w', newline='', encoding='utf-8')",
+        "(ROOT / f'datos/{case}_{seed}_parametros_verdad.json').read_text(encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=out[0])"
+      ]
+    },
+    {
+      "script": "examen_3/verificar_auditoria_matematica.py",
+      "imports": [
+        "consistencia",
+        "estimadores",
+        "numpy",
+        "scipy.special"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "examen_3/verificar_balance_intervalos.py",
+      "imports": [
+        "filtrar_balance_intervalos",
+        "importlib.util",
+        "intervalos_predictivos",
+        "numpy",
+        "pathlib",
+        "sys"
+      ],
+      "rutas_literales": [
+        "gemelo_calibracion.npz"
+      ],
+      "operaciones_entrada_salida": [
+        "np.load(P / 'gemelo_calibracion.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/verificar_campana.py",
+      "imports": [
+        "campana",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "consistencia_gaussiana.json",
+        "consistencia_p0_anterior.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(root / 'consistencia_gaussiana.json').read_text(encoding='utf-8')",
+        "(root / 'consistencia_p0_anterior.json').read_text(encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/verificar_cierre.py",
+      "imports": [
+        "campana",
+        "cierre_independiente",
+        "estimadores",
+        "json",
+        "numpy"
+      ],
+      "rutas_literales": [
+        ".json",
+        "_estimaciones.npz",
+        "_mediciones.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / f'detalle_{grupo}.json').read_text(encoding='utf-8')",
+        "np.load(OUT / f'{caso}_{seed}_estimaciones.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/verificar_comparacion_controlada.py",
+      "imports": [
+        "comparacion_controlada",
+        "numpy",
+        "random"
+      ],
+      "rutas_literales": [
+        "gemelo_fijo.npz",
+        "gemelo_variable.npz"
+      ],
+      "operaciones_entrada_salida": [
+        "np.load(OUT / 'gemelo_fijo.npz')",
+        "np.load(OUT / 'gemelo_variable.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/verificar_convergencia_pf.py",
+      "imports": [
+        "collections",
+        "csv",
+        "hashlib",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "congelacion.json",
+        "gauss_detalle.csv",
+        "independiente_detalle.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'congelacion.json').read_text(encoding='utf-8')",
+        "(P / 'gauss_detalle.csv').open(newline='', encoding='utf-8')",
+        "(P / 'independiente_detalle.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)"
+      ]
+    },
+    {
+      "script": "examen_3/verificar_detector_puerta_fisica.py",
+      "imports": [
+        "campana",
+        "detector_puerta_fisica",
+        "numpy"
+      ],
+      "rutas_literales": [
+        "datos/nominal_501_mediciones.csv",
+        "datos/perdida_501_mediciones.csv"
+      ],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "examen_3/verificar_estres.py",
+      "imports": [
+        "campana",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "estimaciones.npz",
+        "mediciones.csv",
+        "resumen.json",
+        "verdad.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(D / 'resumen.json').read_text(encoding='utf-8')",
+        "np.load(D / 'estimaciones.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/verificar_estudio_remuestreo.py",
+      "imports": [
+        "collections",
+        "csv",
+        "hashlib",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "congelacion.json",
+        "gauss_detalle.csv",
+        "independiente_detalle.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'congelacion.json').read_text(encoding='utf-8')",
+        "csv.DictReader(f)",
+        "path.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "examen_3/verificar_final_optimizacion.py",
+      "imports": [
+        "campana",
+        "estimadores",
+        "evaluar_optimizacion",
+        "json",
+        "numpy"
+      ],
+      "rutas_literales": [
+        ".json",
+        ".npz",
+        "_mediciones.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(OUT / f'detalle_{grupo}.json').read_text(encoding='utf-8')",
+        "np.load(OUT / f'{grupo}_{caso}_{seed}.npz')"
+      ]
+    },
+    {
+      "script": "examen_3/verificar_indicadores_adaptativo.py",
+      "imports": [
+        "calibracion_adaptativa",
+        "consistencia",
+        "estimadores",
+        "numpy"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "examen_3/verificar_optimizacion.py",
+      "imports": [
+        "consistencia",
+        "estimadores",
+        "numpy",
+        "scipy.special",
+        "scipy.stats"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "examen_3/verificar_pf_integral.py",
+      "imports": [
+        "consistencia",
+        "convergencia_pf",
+        "estimadores",
+        "numpy",
+        "scipy.special"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "examen_3/verificar_puerta_probabilistica.py",
+      "imports": [
+        "consistencia",
+        "estimadores",
+        "evaluar_optimizacion",
+        "numpy",
+        "puerta_probabilistica_experimental"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "examen_3/verificar_remuestreo_avanzado.py",
+      "imports": [
+        "consistencia",
+        "estudio_remuestreo",
+        "numpy"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "examen_3/verificar_resultados.py",
+      "imports": [
+        "campana",
+        "csv",
+        "estimadores",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        "_estimaciones.npz",
+        "_mediciones.csv",
+        "datos/nominal_101_mediciones.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "np.load(OUT / f'{caso}_{seed}_estimaciones.npz')"
+      ]
+    },
+    {
+      "script": "modelo_termico/calibracion.py",
+      "imports": [
+        "csv",
+        "instrumentacion",
+        "json",
+        "math",
+        "matplotlib.pyplot",
+        "ntc",
+        "numpy",
+        "random",
+        "rtd"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "banos_calibracion_validacion.csv",
+        "cerrada.csv",
+        "incertidumbre_analitica_monte_carlo.png",
+        "monte_carlo_100.csv",
+        "resumen_calibracion_incertidumbre.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / 'banos_calibracion_validacion.csv').open('w', newline='', encoding='utf-8')",
+        "(CARPETA / 'cerrada.csv').open(newline='', encoding='utf-8')",
+        "(CARPETA / 'monte_carlo_100.csv').open('w', newline='', encoding='utf-8')",
+        "(CARPETA / 'resumen_calibracion_incertidumbre.json').open('w', encoding='utf-8')",
+        "(CARPETA / f'mediciones_calibradas_{escenario}.csv').open('w', newline='', encoding='utf-8')",
+        "(CARPETA / f'mediciones_no_ideales_{escenario}.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "csv.DictWriter(f, fieldnames=filas[0].keys())",
+        "fig.savefig(CARPETA / 'incertidumbre_analitica_monte_carlo.png', dpi=150)"
+      ]
+    },
+    {
+      "script": "modelo_termico/campana.py",
+      "imports": [
+        "calibracion",
+        "congelador",
+        "csv",
+        "instrumentacion",
+        "json",
+        "math",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib",
+        "random",
+        "scipy.stats"
+      ],
+      "rutas_literales": [
+        "convergencia.csv",
+        "convergencia.png",
+        "limites_fijados_desarrollo.json",
+        "metricas.json",
+        "trayectorias_resumen.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(SALIDA / 'limites_fijados_desarrollo.json').open('w', encoding='utf-8')",
+        "(SALIDA / 'metricas.json').open('w', encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=filas[0].keys())",
+        "fig.savefig(SALIDA / 'convergencia.png', dpi=150)",
+        "ruta.open('w', newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "modelo_termico/congelador.py",
+      "imports": [
+        "csv",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib",
+        "random"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "comportamiento.png",
+        "eventos_aleatorios.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(carpeta / 'eventos_aleatorios.csv').open('w', newline='', encoding='utf-8')",
+        "(carpeta / f'{nombre}.csv').open('w', newline='', encoding='utf-8')",
+        "fig.savefig(carpeta / 'comportamiento.png', dpi=160)"
+      ]
+    },
+    {
+      "script": "modelo_termico/graficar_campana.py",
+      "imports": [
+        "campana",
+        "csv",
+        "json",
+        "matplotlib.pyplot"
+      ],
+      "rutas_literales": [
+        "comparacion_escenarios.png",
+        "convergencia.csv",
+        "metricas.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(SALIDA / 'convergencia.csv').open(newline='', encoding='utf-8')",
+        "(SALIDA / 'metricas.json').open(encoding='utf-8')",
+        "csv.DictReader(f)",
+        "fig.savefig(SALIDA / 'comparacion_escenarios.png', dpi=150)",
+        "json.load(f)"
+      ]
+    },
+    {
+      "script": "modelo_termico/instrumentacion.py",
+      "imports": [
+        "csv",
+        "json",
+        "math",
+        "matplotlib.pyplot",
+        "ntc",
+        "numpy",
+        "random",
+        "rtd"
+      ],
+      "rutas_literales": [
+        ".csv",
+        ".png",
+        "resumen_instrumentacion_no_ideal.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / 'resumen_instrumentacion_no_ideal.json').open('w', encoding='utf-8')",
+        "(CARPETA / f'mediciones_ideales_{escenario}.csv').open(newline='', encoding='utf-8')",
+        "(CARPETA / f'mediciones_no_ideales_{escenario}.csv').open('w', newline='', encoding='utf-8')",
+        "(CARPETA / f'{escenario}.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "fig.savefig(CARPETA / f'mediciones_no_ideales_{escenario}.png', dpi=150)"
+      ]
+    },
+    {
+      "script": "modelo_termico/ntc.py",
+      "imports": [
+        "csv",
+        "math",
+        "matplotlib.pyplot",
+        "numpy",
+        "rtd"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "mediciones_ideales_manual.png"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / f'mediciones_ideales_{escenario}.csv').open('w', newline='', encoding='utf-8')",
+        "(CARPETA / f'{escenario}.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "fig.savefig(CARPETA / 'mediciones_ideales_manual.png', dpi=160)"
+      ]
+    },
+    {
+      "script": "modelo_termico/rtd.py",
+      "imports": [
+        "csv",
+        "math",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "rtd_manual.png"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / f'rtd_{escenario}.csv').open('w', newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "fig.savefig(CARPETA / 'rtd_manual.png', dpi=160)",
+        "fuente.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "modelo_termico/validar_banos_campana.py",
+      "imports": [
+        "calibracion",
+        "campana",
+        "csv",
+        "instrumentacion",
+        "numpy",
+        "random"
+      ],
+      "rutas_literales": [
+        "validacion_banos_800.csv"
+      ],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "modelo_termico/verificar.py",
+      "imports": [
+        "congelador",
+        "numpy"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "modelo_termico/verificar_alarmas_e2.py",
+      "imports": [
+        "csv",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "alarmas_aire_complementarias.json",
+        "campana/limites_fijados_desarrollo.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'alarmas_aire_complementarias.json').write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding='utf8')",
+        "(P / 'campana/limites_fijados_desarrollo.json').read_text(encoding='utf8')",
+        "(P / f'mediciones_calibradas_{scenario}.csv').open(encoding='utf8', newline='')",
+        "csv.DictReader(f)"
+      ]
+    },
+    {
+      "script": "modelo_termico/verificar_calibracion.py",
+      "imports": [
+        "calibracion",
+        "csv",
+        "instrumentacion",
+        "math",
+        "numpy",
+        "random"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "cerrada.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / 'cerrada.csv').open(newline='', encoding='utf-8')",
+        "(CARPETA / f'mediciones_calibradas_{escenario}.csv').open(newline='', encoding='utf-8')",
+        "(CARPETA / f'mediciones_no_ideales_{escenario}.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)"
+      ]
+    },
+    {
+      "script": "modelo_termico/verificar_campana.py",
+      "imports": [
+        "campana",
+        "csv",
+        "json",
+        "numpy"
+      ],
+      "rutas_literales": [
+        "limites_fijados_desarrollo.json",
+        "trayectorias_resumen.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(SALIDA / 'limites_fijados_desarrollo.json').open(encoding='utf-8')",
+        "(SALIDA / 'trayectorias_resumen.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "json.load(f)"
+      ]
+    },
+    {
+      "script": "modelo_termico/verificar_instrumentacion.py",
+      "imports": [
+        "csv",
+        "hashlib",
+        "instrumentacion",
+        "math",
+        "numpy"
+      ],
+      "rutas_literales": [
+        ".csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / f'mediciones_no_ideales_{escenario}.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "ruta.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "modelo_termico/verificar_ntc.py",
+      "imports": [
+        "csv",
+        "math",
+        "ntc",
+        "numpy",
+        "rtd"
+      ],
+      "rutas_literales": [
+        ".csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / nombre).open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)"
+      ]
+    },
+    {
+      "script": "modelo_termico/verificar_rtd.py",
+      "imports": [
+        "csv",
+        "math",
+        "numpy",
+        "rtd"
+      ],
+      "rutas_literales": [
+        ".csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / f'rtd_{nombre}.csv').open(newline='', encoding='utf-8')",
+        "(CARPETA / f'{nombre}.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)"
+      ]
+    }
+  ]
+}

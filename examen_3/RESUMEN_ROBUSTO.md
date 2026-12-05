@@ -59,4 +59,4 @@ python examen_3/robusto_grafica.py
 python examen_3/robusto_verificar.py
 ```
 
-La ejecución utilizada se paralelizó por diez grupos; cada trayectoria conserva su propia semilla. `manifiesto.json` identifica los archivos exactos congelados. No se modificaron los modelos ni se publicó GitHub.
+La ejecución utilizada se paralelizó por diez grupos; cada trayectoria conserva su propia semilla. `manifiesto.json` identifica los archivos exactos congelados. En esa etapa no se modificaron los modelos ni se había publicado en GitHub; la publicación se realizó posteriormente.

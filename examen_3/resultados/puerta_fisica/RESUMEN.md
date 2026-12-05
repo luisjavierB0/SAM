@@ -37,4 +37,4 @@ En 501–505, las medias de error por trayectoria de RTD/NTC/pared y la covarian
 
 El PF sigue subrepresentando la posterior aun con puerta conocida; la estimación dura del modo tampoco incorpora incertidumbre de clasificación. Ninguna de estas pruebas establece la meta conjunta de cobertura y ancho. Se recomienda conservar el experimento y continuar investigando estas limitaciones sin presentar el detector como solución definitiva.
 
-Pruebas: diez verificaciones de E3 aprobadas, incluida causalidad por prefijos, aislamiento de verdad, ausencia de mediciones, puerta conocida y pruebas previas de filtros. Ver `../puerta_fisica_pruebas.log`. No se modificaron los estimadores ni el simulador; no se realizó publicación ni commit.
+Pruebas: diez verificaciones de E3 aprobadas, incluida causalidad por prefijos, aislamiento de verdad, ausencia de mediciones, puerta conocida y pruebas previas de filtros. Ver `../puerta_fisica_pruebas.log`. No se modificaron los estimadores ni el simulador; en esa etapa no se realizó publicación ni commit; la publicación y los commits de conservación se realizaron posteriormente.

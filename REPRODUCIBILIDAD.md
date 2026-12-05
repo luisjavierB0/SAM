@@ -12,7 +12,7 @@ Instalación propuesta desde la raíz:
 python -m pip install -r requirements.txt
 ```
 
-La instalación desde cero y la compatibilidad de todas las dependencias deben confirmarse en la validación local posterior.
+El 5 de diciembre se comprobó con `pip install --dry-run --ignore-installed --no-cache-dir -r requirements.txt` la resolución de versiones para Python 3.13 de Windows. No se instaló un entorno desde cero ni se certificaron otras plataformas.
 
 E2, rama `examen-2` (cierre `c5dca05`): desarrollo 610000–610099, prueba 710000–710799. E3, rama `examen-3`: desarrollo inicial 101–105 y prueba 201–205; calibración robusta 620001–620040, prueba 630001–630040; estrés separado 580001–580003. No utilizar semillas de prueba para selección.
 
@@ -53,7 +53,7 @@ La última prueba integra dos semillas con pasos 1/0,5 s. El registro versionado
 
 ## Reproducción completa opcional
 
-E2: `python modelo_termico/campana.py`, seguido de `validar_banos_campana.py` y `graficar_campana.py` en `modelo_termico/`. E3: seguir `examen_3/RESUMEN_ROBUSTO.md`: generar y filtrar calibración, ejecutar `robusto_ajustar.py) y congelar sus parámetros; solo después generar y filtrar prueba y ejecutar `robusto_evaluar.py`. Los NPZ grandes son regenerables y no todos están versionados. Ejecutar campañas en un clon o copia de trabajo porque pueden sobrescribir salidas. No ajustar con las semillas de prueba.
+E2: `python modelo_termico/campana.py`, seguido de `validar_banos_campana.py` y `graficar_campana.py` en `modelo_termico/`. E3: seguir `examen_3/RESUMEN_ROBUSTO.md`: generar y filtrar calibración, ejecutar `robusto_ajustar.py` y congelar sus parámetros; solo después generar y filtrar prueba y ejecutar `robusto_evaluar.py`. Los NPZ grandes son regenerables y no todos están versionados. Ejecutar campañas en un clon o copia de trabajo porque pueden sobrescribir salidas. No ajustar con las semillas de prueba.
 
 ## Estado Git
 

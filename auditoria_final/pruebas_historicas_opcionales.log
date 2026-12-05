@@ -1,0 +1,50 @@
+=== examen_3/verificar_balance_intervalos.py ===
+Traceback (most recent call last):
+  File "<ARBOL_E3>\examen_3\verificar_balance_intervalos.py", line 37, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "<ARBOL_E3>\examen_3\verificar_balance_intervalos.py", line 23, in main
+    with np.load(P/'gemelo_calibracion.npz') as f:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON>\Lib\site-packages\numpy\lib\_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<ARBOL_E3>\\examen_3\\resultados\\balance_intervalos\\gemelo_calibracion.npz'
+CODIGO 1
+=== examen_3/verificar_analisis_balance.py ===
+Traceback (most recent call last):
+  File "<ARBOL_E3>\examen_3\verificar_analisis_balance.py", line 55, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "<ARBOL_E3>\examen_3\verificar_analisis_balance.py", line 14, in main
+    for file,h in params['sha256'].items():assert hashlib.sha256((ROOT/file).read_bytes()).hexdigest()==h,file
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: puerta_probabilistica_experimental.py
+CODIGO 1
+=== examen_3/verificar_comparacion_controlada.py ===
+Traceback (most recent call last):
+  File "<ARBOL_E3>\examen_3\verificar_comparacion_controlada.py", line 4, in <module>
+    with np.load(OUT/'gemelo_fijo.npz') as f:d={k:f[k] for k in f.files}
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON>\Lib\site-packages\numpy\lib\_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<ARBOL_E3>\\examen_3\\resultados\\comparacion_controlada\\gemelo_fijo.npz'
+CODIGO 1
+=== examen_3/verificar_adaptativo_final.py ===
+Traceback (most recent call last):
+  File "<ARBOL_E3>\examen_3\verificar_adaptativo_final.py", line 23, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "<ARBOL_E3>\examen_3\verificar_adaptativo_final.py", line 10, in main
+    for name,digest in man.items():assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,name
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: generar_adaptativo.py
+CODIGO 1
+=== examen_3/robusto_verificar.py ===
+Traceback (most recent call last):
+  File "<ARBOL_E3>\examen_3\robusto_verificar.py", line 5, in <module>
+    for name,h in manifest.items():assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==h,name
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: PROTOCOLO_ROBUSTO.md
+CODIGO 1

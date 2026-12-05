@@ -37,3 +37,7 @@ Ejecutar los verificadores desde la raíz del repositorio y seguir las instrucci
 ## Alcance y limitaciones
 
 La ausencia de excursiones en una campaña simulada no demuestra riesgo nulo. Los resultados de estrés se mantienen separados de los escenarios oficiales. Las métricas de cobertura son empíricas y no certifican desempeño físico ni garantía poblacional.
+
+## Auditoría de mantenimiento
+
+Consulte [INFORME_AUDITORIA_FINAL.md](INFORME_AUDITORIA_FINAL.md) y [MAPA_DEPENDENCIAS.json](MAPA_DEPENDENCIAS.json) para las pruebas, los resultados conservados y las limitaciones de verificadores históricos.

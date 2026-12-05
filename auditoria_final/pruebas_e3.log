@@ -1,0 +1,34 @@
+
+=== examen_3/verificar.py EXIT 0 ===
+Observabilidad nominal: rango 3, singulares: [2.40557889 1.72680385 0.00999204]
+nominal autovalor mínimo P: 0.0024176971057783972 remuestreos: 1153
+perdida autovalor mínimo P: 0.0024177192707323524 remuestreos: 1288
+Aislamiento de verdad, canales parciales, pérdida completa, pesos y Joseph: aprobados
+
+
+=== examen_3/verificar_campana.py EXIT 0 ===
+Estabilidad por eventos, intervalos, alarmas y convergencia comparativa: aprobadas
+La cobertura PF de 200/1000 en la prueba gaussiana permanece deficiente
+
+
+=== examen_3/verificar_pf_integral.py EXIT 0 ===
+original 100 pasos; observaciones completas, parciales y ausentes; remuestreos: 26
+orden_tp 100 pasos; observaciones completas, parciales y ausentes; remuestreos: 24
+Covarianza ponderada, cuantiles antes de remuestrear y descendientes esperados: aprobados
+
+
+=== examen_3/verificar_indicadores_adaptativo.py EXIT 0 ===
+Prefijos causales, NIS, ausencia de verdad/etiqueta, datos ausentes y no recorte: aprobados
+
+
+=== verificar_cierre.py EXIT 0 ===
+Contenido Git congelado, semillas, 4320 filas, 108 resúmenes y límites de alarma: aprobados
+
+
+=== verificar_reproduccion_muestra.py EXIT 0 ===
+nominal reproducido
+puerta_oculta reproducido
+perdida reproducido
+falla reproducido
+Semilla 630001: escenarios, tres estimadores y tres intervalos reproducidos; costo no es determinista
+
