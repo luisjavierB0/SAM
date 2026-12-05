@@ -40,7 +40,7 @@ python verificar_cierre.py
 python verificar_reproduccion_muestra.py
 ```
 
-La verificación histórica `robusto_verificar.py` puede fallar al comparar hashes crudos por la normalización LF/CRLF de Git. Para la comprobación en un clon se documentó `verificar_cierre.py`, que compara contenido normalizado contra el commit congelado. La reproducción de semilla 630001 es una comprobación representativa; no equivale a regenerar toda la campaña.
+Tres verificadores históricos opcionales (`verificar_analisis_balance.py`, `verificar_adaptativo_final.py` y `robusto_verificar.py`) pueden fallar antes de sus comprobaciones específicas porque comparan SHA-256 de bytes de texto y Git puede normalizar LF/CRLF en un clon. Sus manifiestos se conservaron sin cambios. No forman parte de la secuencia corta de entrega; `verificar_cierre.py` valida los resultados definitivos y `verificar_reproduccion_muestra.py` reproduce una trayectoria representativa. La semilla 630001 no equivale a regenerar toda la campaña.
 
 La regeneración completa de las campañas es costosa y puede sobrescribir resultados. Debe realizarse en un clon o copia de trabajo, conservando la separación entre semillas de calibración y prueba. Nunca seleccionar parámetros usando las semillas 630001–630040.
 
