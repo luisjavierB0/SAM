@@ -1,6 +1,6 @@
 # Evidencias de sustentación: secuencia demostrable
 
-Repositorio público: https://github.com/luisjavierB0/SAM. Las ramas académicas originales son `examen-2` y `examen-3`; las ramas de mantenimiento contienen correcciones en revisión.
+Repositorio público: https://github.com/luisjavierB0/SAM. Las ramas académicas para la entrega son `examen-2` y `examen-3`; incorporan la documentación auditada. Las ramas `maintenance/*` se conservan como referencias de trazabilidad.
 
 Los videos siguen pendientes y deben mostrar aportes reales de todos; no recrear grabaciones ni atribuciones no verificadas. Pueden mostrarse historial, código, gráficas y registros, explicando fecha y configuración de cada resultado. El enunciado exige máximo 10 minutos, todos en cámara y con voz real, YouTube no listado desde cuenta institucional.
 
