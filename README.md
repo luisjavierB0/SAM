@@ -6,7 +6,7 @@ Repositorio académico: https://github.com/luisjavierB0/SAM
 
 - **Rama `examen-2`:** modelo térmico del congelador, instrumentación, calibración, incertidumbre y campaña simulada.
 - **Rama `examen-3`:** estimación de la temperatura del producto mediante Kalman lineal y filtro de partículas bootstrap, con evaluación de intervalos predictivos.
-- **Ramas de mantenimiento:** contienen correcciones documentales en revisión; no sustituyen las ramas de examen hasta completar las pruebas locales.
+- **Ramas de mantenimiento:** se conservan como referencias de auditoría. Sus cambios documentales se incorporan a las ramas académicas mediante avance rápido; para la entrega y revisión del curso se utilizan `examen-2` y `examen-3`.
 
 ## Estado técnico
 
