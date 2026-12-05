@@ -6,7 +6,7 @@ Fecha de comprobación: 5 de diciembre de 2026. Alcance: ramas de mantenimiento;
 
 - `examen-2` académico inicial: `c5dca05`; `examen-3`: `13b7800`.
 - Mantenimiento E2: `b0aef9c` al inicio; mantenimiento E3: `7db3138` al inicio. Las referencias locales `refs/auditoria/maintenance-e2-inicial` y `refs/auditoria/maintenance-e3-inicial` preservan esas puntas.
-- La punta final de cada rama se obtiene mediante `git rev-parse HEAD`; no se altera ni reescribe la historia. La publicación se verifica tras el commit en GitHub.
+- Commits de auditoría y registro: E2 `02599c4`, `3ef085d`; E3 `96148a6`, `9176ab1`; la punta final de cada rama se obtiene mediante `git rev-parse HEAD`. No se altera ni reescribe la historia. La publicación se verifica tras el commit en GitHub.
 - [Rama mantenimiento E2](https://github.com/luisjavierB0/SAM/tree/maintenance/e2-documentation-cleanup-20261205) y [rama mantenimiento E3](https://github.com/luisjavierB0/SAM/tree/maintenance/e3-documentation-cleanup-20261205).
 
 ## Dependencias, estructura y conservación
@@ -74,4 +74,4 @@ Estos anchos de E2 son constantes por canal y escenario; el máximo coincide con
 
 La exploración de enlaces Markdown relativa al árbol encontró inicialmente un enlace local roto en E2 y ninguno en E3; se corrigió el E2 creando el documento. Los resultados históricos permanecen indicados como tales. Los informes finales y los videos siguen pendientes. El repositorio está publicado; se deben verificar los commits remotos de mantenimiento con `git ls-remote --heads origin`.
 
-Tamaño aproximado del contenido versionado inicial: E2 **15,57 MiB**, E3 **291,64 MiB**; la documentación y los registros añadidos solo aumentan una pequeña fracción. No se pretende reducir el historial Git remoto eliminando archivos en un commit nuevo. No se hizo reescritura ni force push.
+Tamaño final aproximado medido con `git ls-tree -rl HEAD` (sin contar `.git` ni copias no versionadas): E2 **15,512 MiB** y E3 **290,779 MiB**. La última actualización de este informe añade solo unos bytes. Los tamaños iniciales del árbol en disco fueron 15,57 y 291,64 MiB, afectados por finales de línea. No se pretende reducir el historial Git remoto eliminando archivos en un commit nuevo. No se hizo reescritura ni force push.
