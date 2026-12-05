@@ -1,2 +1,41 @@
+# Python
 __pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Entornos virtuales
+.venv/
+venv/
+.env/
 .entorno/
+
+# Variables y secretos locales (no versionar)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporales y respaldos
+*.tmp
+*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Entornos y cachés de herramientas
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# No ignorar de forma global CSV, JSON, PNG, LOG o NPZ.
+# Los resultados académicos se excluyen selectivamente después
+# de verificar sus dependencias y conservar la evidencia requerida.
