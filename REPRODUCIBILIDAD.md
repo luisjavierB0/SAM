@@ -32,7 +32,7 @@ python verificar_reproduccion_muestra.py
 
 `verificar_cierre.py` recalcula medias, desviaciones, máximos y cobertura de los 108 resúmenes a partir de 4320 filas registradas, compara fuentes y parámetros con Git `60233e5` normalizando finales de línea y comprueba separación de semillas y fronteras de alarma. `verificar_reproduccion_muestra.py` simula la semilla 630001 y reproduce RMSE, sesgo, cobertura y anchos en cuatro escenarios, tres métodos y tres intervalos; es una muestra, no la campaña completa.
 
-En un clon limpio, `examen_3/robusto_verificar.py` puede fallar al comparar SHA crudos debido a finales LF/CRLF mixtos normalizados por Git. No se reescribió el manifiesto histórico. Para la comprobación del clon se documentó `verificar_cierre.py`. La comparación normalizada no recupera el SHA original de bytes.
+Tres verificadores históricos opcionales (`examen_3/verificar_analisis_balance.py`, `examen_3/verificar_adaptativo_final.py` y `examen_3/robusto_verificar.py`) comparan SHA-256 de bytes de archivos de texto incluidos en manifiestos antiguos. En clones con normalización LF/CRLF pueden fallar en esa precondición, antes de ejecutar sus comprobaciones específicas. No se modificaron los manifiestos. No forman parte de la secuencia corta de validación de entrega; la integridad de los resultados definitivos se comprueba con `verificar_cierre.py` y la reproducción representativa con `verificar_reproduccion_muestra.py`, ambos aprobados. La limitación histórica queda registrada y no se presenta como una prueba aprobada.
 
 ## Comprobación corta E2
 
@@ -57,9 +57,4 @@ E2: `python modelo_termico/campana.py`, seguido de `validar_banos_campana.py` y 
 
 ## Estado Git
 
-La rama E2 auditada es `c5dca05`; E3 auditada `13b7800`. Ambas ramas académicas existen en GitHub. Se crearon ramas separadas para preparar correcciones documentales:
-
-- `maintenance/e2-documentation-cleanup-20261205`
-- `maintenance/e3-documentation-cleanup-20261205`
-
-Estas ramas de mantenimiento aún requieren validación local antes de integrarse. No se reescribieron los commits originales ni los históricos de calibración y evaluación.
+Las ramas académicas `examen-2` y `examen-3` incorporan la documentación auditada mediante avance rápido. Las referencias `maintenance/e2-documentation-cleanup-20261205` y `maintenance/e3-documentation-cleanup-20261205` se conservan para trazabilidad y apuntan al mismo contenido auditado. No se reescribieron los commits originales ni los históricos de calibración y evaluación.
