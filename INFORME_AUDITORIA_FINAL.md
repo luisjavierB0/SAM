@@ -72,6 +72,6 @@ Estos anchos de E2 son constantes por canal y escenario; el máximo coincide con
 
 ## Enlaces, tamaño y situación
 
-La exploración de enlaces Markdown relativa al árbol encontró inicialmente un enlace local roto en E2 y ninguno en E3; se corrigió el E2 creando el documento. Los resultados históricos permanecen indicados como tales. Los informes finales y los videos siguen pendientes. El repositorio está publicado; se deben verificar los commits remotos de mantenimiento con `git ls-remote --heads origin`.
+La exploración de enlaces Markdown relativa al árbol encontró inicialmente un enlace local roto en E2 y ninguno en E3; se corrigió el E2 creando el documento. Los resultados históricos permanecen indicados como tales. Los informes finales y los videos siguen pendientes. El repositorio está publicado. Las ramas académicas `examen-2` y `examen-3` incorporan los cambios documentales auditados mediante avance rápido; las ramas `maintenance/*` se conservan como referencias de trazabilidad. Para la revisión del curso se deben utilizar las ramas académicas.
 
 Tamaño final aproximado medido con `git ls-tree -rl HEAD` (sin contar `.git` ni copias no versionadas): E2 **15,512 MiB** y E3 **290,779 MiB**. La última actualización de este informe añade solo unos bytes. Los tamaños iniciales del árbol en disco fueron 15,57 y 291,64 MiB, afectados por finales de línea. No se pretende reducir el historial Git remoto eliminando archivos en un commit nuevo. No se hizo reescritura ni force push.
