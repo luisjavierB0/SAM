@@ -1,6 +1,6 @@
 # Cierre verificable del examen 2
 
-Repositorio académico: https://github.com/luisjavierB0/SAM. La rama académica E2 es `examen-2`; la rama de mantenimiento `maintenance/e2-documentation-cleanup-20261205` contiene correcciones documentales que deben superar validación local antes de integrarse.
+Repositorio académico: https://github.com/luisjavierB0/SAM. La rama académica de entrega para E2 es `examen-2`. Incorpora el cierre técnico y la auditoría documental mediante avance rápido, conservando el historial original y sin modificar los resultados científicos.
 
 La rama conserva el gemelo y la campaña de `43e916f`; la auditoría posterior `3f53755` se incorporó sin cambiar sus resultados mediante cherry-pick `e2583f6`. El documento del profesor está en `EXAMEN 2/Enunciado_Examen_2_SAM_2026_2.pdf` y la separata en esa misma carpeta.
 
