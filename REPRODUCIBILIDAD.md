@@ -1,6 +1,6 @@
 # Reproducibilidad — examen 2
 
-El repositorio público es [SAM](https://github.com/luisjavierB0/SAM); la rama académica `examen-2` y esta rama de mantenimiento conservan los originales del examen. Los resultados son simulados; no constituyen validación física.
+El repositorio público es [SAM](https://github.com/luisjavierB0/SAM). La rama académica de entrega es `examen-2`; contiene el código, los resultados y la documentación auditada. Los resultados son simulados; no constituyen validación física.
 
 Entorno observado: Python 3.13.9, NumPy 2.5.1, SciPy 1.18.1 y Matplotlib 3.11.2. Las tres dependencias externas están fijadas en `requirements.txt`; el 5 de diciembre de 2026 `pip install --dry-run --ignore-installed --no-cache-dir -r requirements.txt` resolvió las versiones para Python 3.13 de Windows. Esto no sustituye una instalación limpia ni garantiza otras plataformas.
 
