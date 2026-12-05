@@ -29,3 +29,7 @@ python modelo_termico/verificar_alarmas_e2.py
 Las campañas completas pueden sobrescribir resultados y requieren más tiempo; ejecutarlas en un clon o copia de trabajo. Las instrucciones y pruebas comunes están en [REPRODUCIBILIDAD.md](REPRODUCIBILIDAD.md).
 
 Los originales del enunciado y la separata se conservan en `EXAMEN 2/`. La rama E3 reutiliza el modelo térmico para estimar Tp y se mantiene separada.
+
+## Auditoría de mantenimiento
+
+Consulte [INFORME_AUDITORIA_FINAL.md](INFORME_AUDITORIA_FINAL.md) y [MAPA_DEPENDENCIAS.json](MAPA_DEPENDENCIAS.json) para las pruebas, los resultados conservados y las limitaciones de verificadores históricos.

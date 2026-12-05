@@ -1,0 +1,327 @@
+{
+  "metodo": "Análisis estático AST; las rutas dinámicas necesitan verificación de ejecución. Las operaciones no infieren direccionalidad automáticamente.",
+  "scripts": [
+    {
+      "script": "EXAMEN 3/simulador_referencia_examen_3.py",
+      "imports": [
+        "argparse",
+        "csv",
+        "math",
+        "pathlib",
+        "random"
+      ],
+      "rutas_literales": [
+        ".csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(p / f'{stem}_{suffix}.csv').open('w', newline='')"
+      ]
+    },
+    {
+      "script": "modelo_termico/calibracion.py",
+      "imports": [
+        "csv",
+        "instrumentacion",
+        "json",
+        "math",
+        "matplotlib.pyplot",
+        "ntc",
+        "numpy",
+        "random",
+        "rtd"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "banos_calibracion_validacion.csv",
+        "cerrada.csv",
+        "incertidumbre_analitica_monte_carlo.png",
+        "monte_carlo_100.csv",
+        "resumen_calibracion_incertidumbre.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / 'banos_calibracion_validacion.csv').open('w', newline='', encoding='utf-8')",
+        "(CARPETA / 'cerrada.csv').open(newline='', encoding='utf-8')",
+        "(CARPETA / 'monte_carlo_100.csv').open('w', newline='', encoding='utf-8')",
+        "(CARPETA / 'resumen_calibracion_incertidumbre.json').open('w', encoding='utf-8')",
+        "(CARPETA / f'mediciones_calibradas_{escenario}.csv').open('w', newline='', encoding='utf-8')",
+        "(CARPETA / f'mediciones_no_ideales_{escenario}.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "csv.DictWriter(f, fieldnames=filas[0].keys())",
+        "fig.savefig(CARPETA / 'incertidumbre_analitica_monte_carlo.png', dpi=150)"
+      ]
+    },
+    {
+      "script": "modelo_termico/campana.py",
+      "imports": [
+        "calibracion",
+        "congelador",
+        "csv",
+        "instrumentacion",
+        "json",
+        "math",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib",
+        "random",
+        "scipy.stats"
+      ],
+      "rutas_literales": [
+        "convergencia.csv",
+        "convergencia.png",
+        "limites_fijados_desarrollo.json",
+        "metricas.json",
+        "trayectorias_resumen.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(SALIDA / 'limites_fijados_desarrollo.json').open('w', encoding='utf-8')",
+        "(SALIDA / 'metricas.json').open('w', encoding='utf-8')",
+        "csv.DictWriter(f, fieldnames=filas[0].keys())",
+        "fig.savefig(SALIDA / 'convergencia.png', dpi=150)",
+        "ruta.open('w', newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "modelo_termico/congelador.py",
+      "imports": [
+        "csv",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib",
+        "random"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "comportamiento.png",
+        "eventos_aleatorios.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(carpeta / 'eventos_aleatorios.csv').open('w', newline='', encoding='utf-8')",
+        "(carpeta / f'{nombre}.csv').open('w', newline='', encoding='utf-8')",
+        "fig.savefig(carpeta / 'comportamiento.png', dpi=160)"
+      ]
+    },
+    {
+      "script": "modelo_termico/graficar_campana.py",
+      "imports": [
+        "campana",
+        "csv",
+        "json",
+        "matplotlib.pyplot"
+      ],
+      "rutas_literales": [
+        "comparacion_escenarios.png",
+        "convergencia.csv",
+        "metricas.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(SALIDA / 'convergencia.csv').open(newline='', encoding='utf-8')",
+        "(SALIDA / 'metricas.json').open(encoding='utf-8')",
+        "csv.DictReader(f)",
+        "fig.savefig(SALIDA / 'comparacion_escenarios.png', dpi=150)",
+        "json.load(f)"
+      ]
+    },
+    {
+      "script": "modelo_termico/instrumentacion.py",
+      "imports": [
+        "csv",
+        "json",
+        "math",
+        "matplotlib.pyplot",
+        "ntc",
+        "numpy",
+        "random",
+        "rtd"
+      ],
+      "rutas_literales": [
+        ".csv",
+        ".png",
+        "resumen_instrumentacion_no_ideal.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / 'resumen_instrumentacion_no_ideal.json').open('w', encoding='utf-8')",
+        "(CARPETA / f'mediciones_ideales_{escenario}.csv').open(newline='', encoding='utf-8')",
+        "(CARPETA / f'mediciones_no_ideales_{escenario}.csv').open('w', newline='', encoding='utf-8')",
+        "(CARPETA / f'{escenario}.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "fig.savefig(CARPETA / f'mediciones_no_ideales_{escenario}.png', dpi=150)"
+      ]
+    },
+    {
+      "script": "modelo_termico/ntc.py",
+      "imports": [
+        "csv",
+        "math",
+        "matplotlib.pyplot",
+        "numpy",
+        "rtd"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "mediciones_ideales_manual.png"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / f'mediciones_ideales_{escenario}.csv').open('w', newline='', encoding='utf-8')",
+        "(CARPETA / f'{escenario}.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "fig.savefig(CARPETA / 'mediciones_ideales_manual.png', dpi=160)"
+      ]
+    },
+    {
+      "script": "modelo_termico/rtd.py",
+      "imports": [
+        "csv",
+        "math",
+        "matplotlib.pyplot",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "rtd_manual.png"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / f'rtd_{escenario}.csv').open('w', newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "fig.savefig(CARPETA / 'rtd_manual.png', dpi=160)",
+        "fuente.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "modelo_termico/validar_banos_campana.py",
+      "imports": [
+        "calibracion",
+        "campana",
+        "csv",
+        "instrumentacion",
+        "numpy",
+        "random"
+      ],
+      "rutas_literales": [
+        "validacion_banos_800.csv"
+      ],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "modelo_termico/verificar.py",
+      "imports": [
+        "congelador",
+        "numpy"
+      ],
+      "rutas_literales": [],
+      "operaciones_entrada_salida": []
+    },
+    {
+      "script": "modelo_termico/verificar_alarmas_e2.py",
+      "imports": [
+        "csv",
+        "json",
+        "numpy",
+        "pathlib"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "alarmas_aire_complementarias.json",
+        "campana/limites_fijados_desarrollo.json"
+      ],
+      "operaciones_entrada_salida": [
+        "(P / 'alarmas_aire_complementarias.json').write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding='utf8')",
+        "(P / 'campana/limites_fijados_desarrollo.json').read_text(encoding='utf8')",
+        "(P / f'mediciones_calibradas_{scenario}.csv').open(encoding='utf8', newline='')",
+        "csv.DictReader(f)"
+      ]
+    },
+    {
+      "script": "modelo_termico/verificar_calibracion.py",
+      "imports": [
+        "calibracion",
+        "csv",
+        "instrumentacion",
+        "math",
+        "numpy",
+        "random"
+      ],
+      "rutas_literales": [
+        ".csv",
+        "cerrada.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / 'cerrada.csv').open(newline='', encoding='utf-8')",
+        "(CARPETA / f'mediciones_calibradas_{escenario}.csv').open(newline='', encoding='utf-8')",
+        "(CARPETA / f'mediciones_no_ideales_{escenario}.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)"
+      ]
+    },
+    {
+      "script": "modelo_termico/verificar_campana.py",
+      "imports": [
+        "campana",
+        "csv",
+        "json",
+        "numpy"
+      ],
+      "rutas_literales": [
+        "limites_fijados_desarrollo.json",
+        "trayectorias_resumen.csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(SALIDA / 'limites_fijados_desarrollo.json').open(encoding='utf-8')",
+        "(SALIDA / 'trayectorias_resumen.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "json.load(f)"
+      ]
+    },
+    {
+      "script": "modelo_termico/verificar_instrumentacion.py",
+      "imports": [
+        "csv",
+        "hashlib",
+        "instrumentacion",
+        "math",
+        "numpy"
+      ],
+      "rutas_literales": [
+        ".csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / f'mediciones_no_ideales_{escenario}.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)",
+        "ruta.open(newline='', encoding='utf-8')"
+      ]
+    },
+    {
+      "script": "modelo_termico/verificar_ntc.py",
+      "imports": [
+        "csv",
+        "math",
+        "ntc",
+        "numpy",
+        "rtd"
+      ],
+      "rutas_literales": [
+        ".csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / nombre).open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)"
+      ]
+    },
+    {
+      "script": "modelo_termico/verificar_rtd.py",
+      "imports": [
+        "csv",
+        "math",
+        "numpy",
+        "rtd"
+      ],
+      "rutas_literales": [
+        ".csv"
+      ],
+      "operaciones_entrada_salida": [
+        "(CARPETA / f'rtd_{nombre}.csv').open(newline='', encoding='utf-8')",
+        "(CARPETA / f'{nombre}.csv').open(newline='', encoding='utf-8')",
+        "csv.DictReader(f)"
+      ]
+    }
+  ]
+}
