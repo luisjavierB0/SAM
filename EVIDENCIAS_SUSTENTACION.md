@@ -2,7 +2,7 @@
 
 Repositorio público: https://github.com/luisjavierB0/SAM. Las ramas académicas para la entrega son `examen-2` y `examen-3`; incorporan la documentación auditada. Las ramas `maintenance/*` se conservan como referencias de trazabilidad.
 
-Los videos siguen pendientes y deben mostrar aportes reales de todos; no recrear grabaciones ni atribuciones no verificadas. Pueden mostrarse historial, código, gráficas y registros, explicando fecha y configuración de cada resultado. El enunciado exige máximo 10 minutos, todos en cámara y con voz real, YouTube no listado desde cuenta institucional.
+Los videos siguen pendientes. El autor declara haber desarrollado el trabajo individualmente; debe aparecer en cámara y explicar con voz propia el código, las decisiones y los resultados. El enunciado menciona grupos de 2–3 integrantes, por lo que conviene confirmar con el profesor que admite la modalidad individual. No inventar participantes ni atribuciones. Pueden mostrarse historial, código, gráficas y registros, indicando la fecha y configuración de cada resultado. El enunciado exige máximo 10 minutos y YouTube no listado desde la cuenta institucional.
 
 ## E2
 
