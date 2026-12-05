@@ -53,4 +53,3 @@ Parámetros, semillas, puertas, emparejamiento, intervalos y CSV: aprobados
 
 === modelo_termico/verificar_alarmas_e2.py EXIT 0 ===
 Alarmas sintéticas y tres trayectorias de aire: 6 canales evaluados; no son alarmas de Tp
-
