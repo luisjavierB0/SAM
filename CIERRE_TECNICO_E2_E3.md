@@ -1,6 +1,6 @@
 # Cierre técnico E2/E3
 
-Estado de referencia: 5 de diciembre de 2026. Repositorio publicado y accesible en https://github.com/luisjavierB0/SAM. Las ramas académicas originales son `examen-2` y `examen-3`; las ramas `maintenance/*` contienen correcciones documentales en revisión y no deben considerarse ramas de entrega hasta completar las pruebas locales.
+Estado de referencia: 5 de diciembre de 2026. Repositorio publicado y accesible en https://github.com/luisjavierB0/SAM. Las ramas académicas de entrega son `examen-2` y `examen-3`; ambas incorporan la documentación de auditoría mediante avance rápido, sin reescribir el historial ni modificar los resultados científicos. Las ramas `maintenance/*` se conservan como referencias de trazabilidad.
 
 Las fuentes originales se conservan en `EXAMEN 2/` y `EXAMEN 3/`; sus requisitos se cotejan en `MATRIZ_CUMPLIMIENTO_E2_E3.md`. Los datos y resultados son simulados; no existe validación física.
 
