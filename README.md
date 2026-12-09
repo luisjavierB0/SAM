@@ -5,6 +5,10 @@ Repositorio académico: https://github.com/luisjavierB0/SAM
 La rama `examen-2` contiene el desarrollo del gemelo térmico de un congelador, la cadena simulada de medición RTD/NTC y pared, instrumentación no ideal, calibración, presupuesto de incertidumbre y campaña Monte Carlo.
 
 
+## Informe final — Examen 2
+
+- [Abrir informe final del Examen 2](EXAMEN%202/Informe_Examen_2_SAM.pdf)
+
 ## Video de sustentación — Examen 2
 
 - [Ver video de sustentación del Examen 2 en YouTube](https://youtu.be/ypN8gXpuKfc)
