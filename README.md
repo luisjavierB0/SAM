@@ -3,6 +3,10 @@
 Repositorio académico: https://github.com/luisjavierB0/SAM
 
 
+## Informe final — Examen 3
+
+- [Abrir informe final del Examen 3](EXAMEN%203/Informe_Examen_3_SAM.pdf)
+
 ## Video de sustentación — Examen 3
 
 - [Ver video de sustentación del Examen 3 en YouTube](https://youtu.be/WL-4L3r3XnM)
