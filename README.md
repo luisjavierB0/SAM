@@ -2,6 +2,11 @@
 
 Repositorio académico: https://github.com/luisjavierB0/SAM
 
+
+## Video de sustentación — Examen 3
+
+- [Ver video de sustentación del Examen 3 en YouTube](https://youtu.be/WL-4L3r3XnM)
+
 ## Organización
 
 - **Rama `examen-2`:** modelo térmico del congelador, instrumentación, calibración, incertidumbre y campaña simulada.
